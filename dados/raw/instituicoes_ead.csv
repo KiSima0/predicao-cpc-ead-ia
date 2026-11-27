@@ -1,0 +1,780 @@
+codigo_ies,nome,sigla,organizacao_academica,categoria_administrativa,uf,municipio_sede,igc_ano,igc_faixa,igc_continuo,matriculas_ead_censo_2024,url_escolaead
+1,Universidade Federal de Mato Grosso,UFMT,Universidade,Pública Federal,MT,Cuiabá,2023,4,3.554,1903,https://escolaead.com.br/faculdade/ufmt/
+2,Universidade de Brasília,UNB,Universidade,Pública Federal,DF,Brasília,2023,5,4.29,986,https://escolaead.com.br/faculdade/unb/
+3,Universidade Federal de Sergipe,UFS,Universidade,Pública Federal,SE,São Cristóvão,2023,4,3.717,1569,https://escolaead.com.br/faculdade/ufs/
+4,Universidade Federal do Amazonas,UFAM,Universidade,Pública Federal,AM,Manaus,2023,4,3.234,1206,https://escolaead.com.br/faculdade/ufam/
+5,Universidade Federal do Piauí,UFPI,Universidade,Pública Federal,PI,Teresina,2023,4,3.428,2168,https://escolaead.com.br/faculdade/ufpi/
+6,Universidade Federal de Ouro Preto,UFOP,Universidade,Pública Federal,MG,Ouro Preto,2023,4,3.883,844,https://escolaead.com.br/faculdade/ufop/
+7,Universidade Federal de São Carlos,UFSCAR,Universidade,Pública Federal,SP,São Carlos,2023,5,4.274,560,https://escolaead.com.br/faculdade/ufscar/
+9,Universidade Estadual de Londrina,UEL,Universidade,Pública Estadual,PR,Londrina,2023,4,3.902,280,https://escolaead.com.br/faculdade/uel/
+10,Pontifícia Universidade Católica do Paraná,PUCPR,Universidade,Privada sem fins lucrativos,PR,Curitiba,2023,4,3.745,10882,https://escolaead.com.br/faculdade/pucpr/
+11,Universidade Católica de Pernambuco,UNICAP,Universidade,Comunitária/Confessional,PE,Recife,2023,3,2.851,335,https://escolaead.com.br/faculdade/unicap/
+12,Universidade Federal do Rio Grande,FURG,Universidade,Pública Federal,RS,Rio Grande,2023,4,3.834,337,https://escolaead.com.br/faculdade/furg/
+13,Universidade de Caxias do Sul,UCS,Universidade,Privada sem fins lucrativos,RS,Caxias do Sul,2023,4,3.183,2498,https://escolaead.com.br/faculdade/ucs/
+14,Universidade do Vale do Rio dos Sinos,UNISINOS,Universidade,Privada sem fins lucrativos,RS,São Leopoldo,2023,4,3.906,9062,https://escolaead.com.br/faculdade/unisinos/
+15,Universidade Católica de Petrópolis,UCP,Universidade,Privada sem fins lucrativos,RJ,Petrópolis,2023,4,3.138,357,https://escolaead.com.br/faculdade/ucp/
+17,Universidade Federal de Uberlândia,UFU,Universidade,Pública Federal,MG,Uberlândia,2023,5,3.953,351,https://escolaead.com.br/faculdade/ufu/
+18,Universidade Católica de Pelotas,UCPEL,Universidade,Privada sem fins lucrativos,RS,Pelotas,2023,4,3.127,1093,https://escolaead.com.br/faculdade/ucpel/
+20,Universidade de Passo Fundo,UPF,Universidade,Comunitária/Confessional,RS,Passo Fundo,2023,4,3.522,248,https://escolaead.com.br/faculdade/upf/
+21,Pontifícia Universidade Católica do Rio Grande do Sul,PUCRS,Universidade,Comunitária/Confessional,RS,Porto Alegre,2023,5,4.116,2025,https://escolaead.com.br/faculdade/pucrs/
+22,Universidade Presbiteriana Mackenzie,MACKENZIE,Universidade,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.17,3274,https://escolaead.com.br/faculdade/mackenzie/
+23,Universidade Feevale,FEEVALE,Universidade,Privada sem fins lucrativos,RS,Novo Hamburgo,2023,4,3.568,1003,https://escolaead.com.br/faculdade/feevale/
+24,Universidade Estadual de Santa Cruz,UESC,Universidade,Pública Estadual,BA,Ilhéus,2023,4,3.66,697,https://escolaead.com.br/faculdade/uesc/
+27,Centro Universitário Vale do Rio Verde,UninCor,Universidade,Privada sem fins lucrativos,MG,Três Corações,2023,3,2.929,99,https://escolaead.com.br/faculdade/unincor/
+29,Universidade Estadual do Ceará,UECE,Universidade,Pública Estadual,CE,Fortaleza,2023,4,3.606,2825,https://escolaead.com.br/faculdade/uece/
+30,Universidade Professor Edson Antônio Velano,UNIFENAS,Universidade,Privada sem fins lucrativos,MG,Alfenas,2023,4,3.398,399,https://escolaead.com.br/faculdade/unifenas/
+32,Universidade Estadual de Ciências da Saúde de Alagoas - Uncisal,UNCISAL,Universidade,Pública Estadual,AL,Maceió,2023,4,2.99,239,https://escolaead.com.br/faculdade/uncisal/
+34,Faculdade de Tecnologia de São Paulo,FATEC-SP,Faculdade,Pública Estadual,SP,São Paulo,2023,4,3.023,7124,https://escolaead.com.br/faculdade/fatec-sp/
+38,Universidade do Estado do Pará,UEPA,,,PA,Belém,,,,884,https://escolaead.com.br/faculdade/uepa/
+40,Universidade do Estado da Bahia,UNEB,Universidade,Pública Estadual,BA,Salvador,2023,4,3.261,1053,https://escolaead.com.br/faculdade/uneb/
+43,Fundação Universidade do Estado de Santa Catarina,UDESC,Universidade,Pública Estadual,SC,Florianópolis,2023,5,4.053,628,https://escolaead.com.br/faculdade/udesc/
+47,Universidade Estadual de Goiás,UEG,Universidade,Pública Estadual,GO,Anápolis,2023,3,2.795,902,https://escolaead.com.br/faculdade/ueg/
+56,Universidade Estadual Paulista Júlio de Mesquita Filho,UNESP,Universidade,Pública Estadual,SP,São Paulo,2023,5,4.226,455,https://escolaead.com.br/faculdade/unesp/
+57,Universidade Estadual de Maringá,UEM,Universidade,Pública Estadual,PR,Maringá,2023,5,3.946,1106,https://escolaead.com.br/faculdade/uem/
+71,Universidade do Estado do Rio Grande do Norte,UERN,Universidade,Pública Estadual,RN,Mossoró,2023,4,3.23,2282,https://escolaead.com.br/faculdade/uern/
+76,Universidade Regional de Blumenau,FURB,Universidade,Pública Municipal,SC,Blumenau,2023,4,3.291,24,https://escolaead.com.br/faculdade/furb/
+80,Centro Universitário para o Desenvolvimento do Alto Vale do Itajaí,UNIDAVI,Centro Universitário,Comunitária/Confessional,SC,Rio do Sul,2023,4,3.304,553,https://escolaead.com.br/faculdade/unidavi/
+81,Universidade da Região de Joinville,UNIVILLE,Universidade,Privada sem fins lucrativos,SC,Joinville,2023,4,3.017,1230,https://escolaead.com.br/faculdade/univille/
+82,Universidade do Oeste de Santa Catarina,UNOESC,Universidade,Privada sem fins lucrativos,SC,Joaçaba,2023,4,3.569,667,https://escolaead.com.br/faculdade/unoesc/
+83,Universidade do Vale do Itajaí,UNIVALI,Universidade,Privada sem fins lucrativos,SC,Itajaí,2023,4,3.408,2114,https://escolaead.com.br/faculdade/univali/
+87,Centro Universitário de Brusque,UNIFEBE,Centro Universitário,Especial,SC,Brusque,2023,4,3.253,36,https://escolaead.com.br/faculdade/unifebe/
+95,Universidade Estadual Vale do Acaraú,UVA,Universidade,Pública Estadual,CE,Sobral,2023,3,2.816,1302,https://escolaead.com.br/faculdade/uva-95/
+107,Universidade Federal de São João Del Rei,UFSJ,Universidade,Pública Federal,MG,São João del Rei,2023,4,3.715,713,https://escolaead.com.br/faculdade/ufsj/
+124,Universidade de Araraquara,UNIARA,Universidade,Privada sem fins lucrativos,SP,Araraquara,2023,3,2.723,318,https://escolaead.com.br/faculdade/uniara/
+125,Centro Universitário de Araras -,UNAR,Centro Universitário,Privada sem fins lucrativos,SP,Araras,2023,3,2.285,1431,https://escolaead.com.br/faculdade/unar/
+135,Claretiano - Centro Universitário,CLARETIANOBT,Centro Universitário,Privada sem fins lucrativos,SP,Batatais,2023,3,2.846,9952,https://escolaead.com.br/faculdade/claretianobt/
+137,Centro Universitário Sagrado Coração,UNISAGRADO,Centro Universitário,Privada sem fins lucrativos,SP,Bauru,2023,4,2.971,695,https://escolaead.com.br/faculdade/unisagrado/
+138,Centro Universitário Barão de Mauá,CBM,Centro Universitário,Privada sem fins lucrativos,SP,Ribeirão Preto,2023,4,3.476,34,https://escolaead.com.br/faculdade/cbm/
+140,Universidade de Vassouras,UNIVASSOURAS,Universidade,Privada sem fins lucrativos,RJ,Vassouras,2023,4,3.179,1770,https://escolaead.com.br/faculdade/univassouras/
+143,Universidade de Uberaba,UNIUBE,Universidade,Privada sem fins lucrativos,MG,Uberaba,2023,4,2.945,27731,https://escolaead.com.br/faculdade/uniube/
+146,Centro Universitário de Rio Preto,UNIRP,Centro Universitário,Privada com fins lucrativos,SP,São José do Rio Preto,2023,3,2.457,598,https://escolaead.com.br/faculdade/unirp/
+150,Universidade de Sorocaba,UNISO,Universidade,Comunitária/Confessional,SP,Sorocaba,2023,3,2.893,564,https://escolaead.com.br/faculdade/uniso/
+162,Centro Universitário Belas Artes de São Paulo,FEBASP,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.433,1141,https://escolaead.com.br/faculdade/febasp/
+163,Universidade Estácio de Sá,UNESA,Universidade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,3,2.404,357747,https://escolaead.com.br/faculdade/unesa/
+165,Universidade Veiga de Almeida,UVA,Universidade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,4,3.35,22154,https://escolaead.com.br/faculdade/uva/
+167,Universidade Metodista de São Paulo,UMESP,Universidade,Privada sem fins lucrativos,SP,São Bernardo do Campo,2023,3,2.802,2911,https://escolaead.com.br/faculdade/umesp/
+176,Universidade Castelo Branco,UCB,Universidade,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.424,12,https://escolaead.com.br/faculdade/ucb-176/
+192,Faculdade de Filosofia Ciências e Letras Souza Marques,FFCLSM,Faculdade,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.539,67,https://escolaead.com.br/faculdade/ffclsm/
+197,Faculdade de Educação Superior do Paraná,FESPPR,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.205,2,https://escolaead.com.br/faculdade/fesppr/
+203,Universidade São Judas Tadeu,USJT,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.488,15493,https://escolaead.com.br/faculdade/usjt/
+206,Centro Universitário Ítalo-brasileiro,UNIÍTALO,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.29,9362,https://escolaead.com.br/faculdade/uniitalo/
+208,Universidade de Ribeirão Preto,UNAERP,Universidade,Privada sem fins lucrativos,SP,Ribeirão Preto,2023,4,3.636,,https://escolaead.com.br/faculdade/unaerp/
+214,Faculdade de Engenharia de Minas Gerais - Feamig,FEAMIG,Faculdade,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,1.969,110,https://escolaead.com.br/faculdade/feamig/
+221,Universidade Cruzeiro do Sul,UNICSUL,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.491,154260,https://escolaead.com.br/faculdade/unicsul/
+222,Centro Universitário de Votuporanga,UNIFEV,Centro Universitário,Comunitária/Confessional,SP,Votuporanga,2023,3,2.484,224,https://escolaead.com.br/faculdade/unifev/
+227,Universidade Católica de Santos,UNISANTOS,Universidade,Comunitária/Confessional,SP,Santos,2023,4,3.349,2049,https://escolaead.com.br/faculdade/unisantos/
+242,Centro Universitário Anhanguera Pitágoras Ampli,,Centro Universitário,Privada com fins lucrativos,SP,Santo André,2023,3,2.694,38140,https://escolaead.com.br/faculdade/centro-universitario-anhanguera-pitagoras-ampli/
+244,Centro Universitário Fieo,UNIFIEO,Centro Universitário,Privada sem fins lucrativos,SP,Osasco,2023,3,2.391,118,https://escolaead.com.br/faculdade/unifieo/
+263,Faculdades Integradas Campos Salles,FICS,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.282,0,https://escolaead.com.br/faculdade/fics/
+265,Centro Universitário das Faculdades Integradas de Ourinhos,Unifio,Centro Universitário,Privada sem fins lucrativos,SP,Ourinhos,2023,4,3.245,193,https://escolaead.com.br/faculdade/unifio/
+267,Centro Universitário Espírito-santense/faesa,,Centro Universitário,Privada sem fins lucrativos,ES,Vitória,2023,4,3.365,1388,https://escolaead.com.br/faculdade/centro-universitario-espirito-santense-faesa/
+271,Universidade do Oeste Paulista,UNOESTE,Universidade,Privada sem fins lucrativos,SP,Presidente Prudente,2023,5,3.952,2082,https://escolaead.com.br/faculdade/unoeste/
+275,Universidade do Vale do Paraíba,UNIVAP,Universidade,Comunitária/Confessional,SP,São José dos Campos,2023,3,2.942,319,https://escolaead.com.br/faculdade/univap/
+277,Centro Universitário Augusto Motta,UNISUAM,Centro Universitário,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.33,10068,https://escolaead.com.br/faculdade/unisuam/
+295,Universidade de Santa Cruz do Sul,UNISC,Universidade,Privada sem fins lucrativos,RS,Santa Cruz do Sul,2023,4,3.585,758,https://escolaead.com.br/faculdade/unisc/
+296,Centro Universitário da Região da Campanha,,Centro Universitário,Comunitária/Confessional,RS,Bagé,2023,3,2.275,335,https://escolaead.com.br/faculdade/centro-universitario-da-regiao-da-campanha/
+298,Universidade Pitágoras Unopar Anhanguera,Unopar,Universidade,Privada com fins lucrativos,PR,Londrina,2023,3,2.326,836889,https://escolaead.com.br/faculdade/unopar/
+308,Centro Universitário Presidente Antônio Carlos,UNIPAC,Centro Universitário,Privada sem fins lucrativos,MG,Barbacena,2023,3,2.647,148,https://escolaead.com.br/faculdade/unipac/
+316,Universidade Nove de Julho,UNINOVE,Universidade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.542,76677,https://escolaead.com.br/faculdade/uninove/
+319,Universidade Brasil,UB,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.11,367,https://escolaead.com.br/faculdade/universidade-brasil/
+322,Universidade Paulista,UNIP,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.311,163209,https://escolaead.com.br/faculdade/unip/
+330,Universidade Iguaçu,UNIG,Universidade,Privada sem fins lucrativos,RJ,Nova Iguaçu,2023,3,2.513,4796,https://escolaead.com.br/faculdade/unig/
+338,Pontifícia Universidade Católica de Minas Gerais,PUC MINAS,Universidade,Privada sem fins lucrativos,MG,Belo Horizonte,2023,4,3.216,5976,https://escolaead.com.br/faculdade/puc-minas/
+343,Centro Universitário Newton Paiva,NEWTON PAIVA,Centro Universitário,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.746,4750,https://escolaead.com.br/faculdade/newton-paiva/
+344,Centro Universitário Una,UNA,Centro Universitário,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.729,12379,https://escolaead.com.br/faculdade/una/
+349,Centro Universitário de Belo Horizonte,UNI-BH,Centro Universitário,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.529,160,https://escolaead.com.br/faculdade/uni-bh/
+352,Centro Universitário de João Pessoa,UNIPÊ,Centro Universitário,Privada com fins lucrativos,PB,João Pessoa,2023,3,2.571,3637,https://escolaead.com.br/faculdade/unipe/
+355,Universidade Tuiuti do Paraná,UTP,Universidade,Privada com fins lucrativos,PR,Curitiba,2023,4,3.251,500,https://escolaead.com.br/faculdade/utp/
+362,Faculdade Primum,Primum,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,4,3.591,9,https://escolaead.com.br/faculdade/primum/
+367,Universidade Estadual de Montes Claros,UNIMONTES,Universidade,Pública Estadual,MG,Montes Claros,2023,4,3.201,1222,https://escolaead.com.br/faculdade/unimontes/
+368,Faculdade de Educação Física da Associação Cristã de Moços de Sorocaba,FEFISO,Faculdade,Privada sem fins lucrativos,SP,Sorocaba,2023,4,3.19,9,https://escolaead.com.br/faculdade/fefiso/
+373,Escola de Sociologia e Política de São Paulo,ESP,,,SP,São Paulo,,,,9,https://escolaead.com.br/faculdade/esp-373/
+374,Centro Universitário das Faculdades Metropolitanas Unidas,FMU,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,3,2.274,40911,https://escolaead.com.br/faculdade/fmu/
+375,Universidade Santo Amaro,UNISA,Universidade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.5,22095,https://escolaead.com.br/faculdade/unisa/
+383,Universidade da Amazônia,UNAMA,Universidade,Privada com fins lucrativos,PA,Belém,2023,3,2.482,17100,https://escolaead.com.br/faculdade/unama/
+384,Universidade Evangélica de Goiás,UniEVANGÉLICA,Universidade,Privada sem fins lucrativos,GO,Anápolis,2023,4,3.46,904,https://escolaead.com.br/faculdade/unievangelica/
+385,Universidade Salvador,UNIFACS,Universidade,Privada com fins lucrativos,BA,Salvador,2023,3,2.85,11931,https://escolaead.com.br/faculdade/unifacs/
+386,Centro Universitário de Goiás,UNIGOIÁS,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,3,2.552,1980,https://escolaead.com.br/faculdade/unigoias/
+387,Universidade Católica Dom Bosco,UCDB,Universidade,Privada sem fins lucrativos,MS,Campo Grande,2023,4,3.277,1547,https://escolaead.com.br/faculdade/ucdb/
+398,Universidade Tiradentes,UNIT,Universidade,Privada com fins lucrativos,SE,Aracaju,2023,3,2.754,5399,https://escolaead.com.br/faculdade/unit/
+402,Centro Universitário de Brasília,UNICEUB,Centro Universitário,Privada sem fins lucrativos,DF,Brasília,2023,4,3.003,2172,https://escolaead.com.br/faculdade/uniceub/
+403,Universidade Católica de Brasília,UCB,Universidade,Privada sem fins lucrativos,DF,Brasília,2023,4,3.667,8954,https://escolaead.com.br/faculdade/ucb/
+405,Focca - Faculdade de Olinda,FOCCA,Faculdade,Privada sem fins lucrativos,PE,Olinda,2023,2,1.642,24,https://escolaead.com.br/faculdade/focca/
+409,Universidade de Pernambuco,UPE,Universidade,Pública Estadual,PE,Recife,2023,4,3.289,1056,https://escolaead.com.br/faculdade/upe/
+417,Universidade Cidade de São Paulo,UNICID,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.546,87031,https://escolaead.com.br/faculdade/unicid/
+420,Universidade de Marília,UNIMAR,Universidade,Privada com fins lucrativos,SP,Marília,2023,4,3.138,11963,https://escolaead.com.br/faculdade/unimar/
+423,Universidade Regional Integrada do Alto Uruguai e das Missões,URI,Universidade,Privada sem fins lucrativos,RS,Erechim,2023,3,2.811,731,https://escolaead.com.br/faculdade/uri/
+426,Universidade Franciscana,UFN,Universidade,Privada sem fins lucrativos,RS,Santa Maria,2023,4,3.563,22,https://escolaead.com.br/faculdade/ufn/
+430,Centro Universitário Filadélfia,UNIFIL,Centro Universitário,Privada sem fins lucrativos,PR,Londrina,2023,3,2.521,3783,https://escolaead.com.br/faculdade/unifil/
+434,Faculdade Santa Marcelina,FASM,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.918,90,https://escolaead.com.br/faculdade/fasm/
+437,Universidade Paranaense,UNIPAR,Universidade,Privada sem fins lucrativos,PR,Umuarama,2023,3,2.86,7854,https://escolaead.com.br/faculdade/unipar/
+438,Faculdade de Filosofia Ciências e Letras de Ituverava,FFCL,Faculdade,Privada sem fins lucrativos,SP,Ituverava,2023,3,2.099,78,https://escolaead.com.br/faculdade/ffcl/
+441,Universidade do Contestado,UNC,Universidade,Privada sem fins lucrativos,SC,Mafra,2023,3,2.287,144,https://escolaead.com.br/faculdade/unc/
+448,Centro Universitário Ritter dos Reis,UNIRITTER,Centro Universitário,Privada com fins lucrativos,RS,Porto Alegre,2023,3,2.732,11656,https://escolaead.com.br/faculdade/uniritter/
+449,Universidade Luterana do Brasil,ULBRA,Universidade,Privada com fins lucrativos,RS,Canoas,2023,4,3.008,5071,https://escolaead.com.br/faculdade/ulbra/
+456,Centro Universitário Sant¿anna,UNISANT'ANNA,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.566,188,https://escolaead.com.br/faculdade/unisant-anna/
+466,Universidade Anhembi Morumbi,UAM,Universidade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.662,63904,https://escolaead.com.br/faculdade/uam/
+472,Universidade do Grande Rio Professor José de Souza Herdy,UNIGRANRIO,Universidade,Privada com fins lucrativos,RJ,Duque de Caxias,2023,3,2.925,9967,https://escolaead.com.br/faculdade/unigranrio/
+480,Centro Universitário Serra dos Órgãos,UNIFESO,Centro Universitário,Privada sem fins lucrativos,RJ,Teresópolis,2023,4,3.475,908,https://escolaead.com.br/faculdade/unifeso/
+481,Universidade Universus Veritas Guarulhos,Univeritas UNG,Universidade,Privada com fins lucrativos,SP,Guarulhos,2023,3,2.625,5975,https://escolaead.com.br/faculdade/univeritas-ung/
+482,Universidade do Extremo Sul Catarinense,UNESC,Universidade,Privada sem fins lucrativos,SC,Criciúma,2023,4,3.019,1990,https://escolaead.com.br/faculdade/unesc/
+483,Centro Universitário Metropolitano de São Paulo,UNIMESP,Centro Universitário,Privada sem fins lucrativos,SP,Guarulhos,2023,2,1.882,20,https://escolaead.com.br/faculdade/unimesp/
+489,Centro Universitário de Volta Redonda,UNIFOA,Centro Universitário,Privada sem fins lucrativos,RJ,Volta Redonda,2023,4,3.186,131,https://escolaead.com.br/faculdade/unifoa/
+490,Centro Universitário de Valença,UNIFAA,Centro Universitário,Privada sem fins lucrativos,RJ,Valença,2023,4,3.8,2529,https://escolaead.com.br/faculdade/unifaa/
+491,Centro Universitário Don Domênico,UNIDON,Centro Universitário,Privada sem fins lucrativos,SP,Guarujá,2023,3,2.353,199,https://escolaead.com.br/faculdade/unidon/
+494,Universidade do Sul de Santa Catarina,UNISUL,Universidade,Privada sem fins lucrativos,SC,Tubarão,2023,3,2.93,5354,https://escolaead.com.br/faculdade/unisul/
+496,Universidade de Franca,UNIFRAN,Universidade,Privada com fins lucrativos,SP,Franca,2023,3,2.515,51913,https://escolaead.com.br/faculdade/unifran/
+502,Centro Universitário São Judas Tadeu,CSJT,Centro Universitário,Privada com fins lucrativos,SP,Santos,2023,3,2.449,121,https://escolaead.com.br/faculdade/csjt/
+513,Universidade Vale do Rio Doce,UNIVALE,Universidade,Privada sem fins lucrativos,MG,Governador Valadares,2023,3,2.704,241,https://escolaead.com.br/faculdade/univale/
+514,Centro Universitário de Barra Mansa,UBM,Centro Universitário,Privada sem fins lucrativos,RJ,Barra Mansa,2023,3,2.248,563,https://escolaead.com.br/faculdade/ubm/
+515,Centro Universitário Anhanguera Pitágoras Unopar de Niterói,UNIAN-RJ,Centro Universitário,Privada com fins lucrativos,RJ,Niterói,2023,3,2.504,19455,https://escolaead.com.br/faculdade/unian-rj/
+517,Faculdade de Educação São Luís,FESL,Faculdade,Privada sem fins lucrativos,SP,Jaboticabal,2023,3,2.247,346,https://escolaead.com.br/faculdade/fesl/
+519,Universidade Católica do Salvador,UCSAL,Universidade,Privada sem fins lucrativos,BA,Salvador,2023,4,3.048,693,https://escolaead.com.br/faculdade/ucsal/
+521,Universidade de Mogi das Cruzes,UMC,Universidade,Privada com fins lucrativos,SP,Mogi das Cruzes,2023,3,2.506,1275,https://escolaead.com.br/faculdade/umc/
+522,Centro Universitário Celso Lisboa,UCL,Centro Universitário,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.361,14670,https://escolaead.com.br/faculdade/ucl/
+526,Centro Universitário Braz Cubas,,Centro Universitário,Privada com fins lucrativos,SP,Mogi das Cruzes,2023,3,2.49,18940,https://escolaead.com.br/faculdade/centro-universitario-braz-cubas/
+527,Pontifícia Universidade Católica de Goiás,PUC GOIÁS,Universidade,Privada sem fins lucrativos,GO,Goiânia,2023,3,2.661,2365,https://escolaead.com.br/faculdade/puc-goias/
+532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,UNIJUI,Universidade,Privada sem fins lucrativos,RS,Ijuí,2023,4,3.606,487,https://escolaead.com.br/faculdade/unijui/
+534,Escola Bahiana de Medicina e Saúde Pública,EBMSP,Faculdade,Privada sem fins lucrativos,BA,Salvador,2023,4,3.379,39,https://escolaead.com.br/faculdade/ebmsp/
+547,Universidade do Estado do Rio de Janeiro,UERJ,Universidade,Pública Estadual,RJ,Rio de Janeiro,2023,4,3.897,3548,https://escolaead.com.br/faculdade/uerj/
+548,Universidade Federal do Maranhão,UFMA,Universidade,Pública Federal,MA,São Luís,2023,4,3.287,5174,https://escolaead.com.br/faculdade/ufma/
+549,Universidade Federal do Acre,UFAC,Universidade,Pública Federal,AC,Rio Branco,2023,4,3.08,315,https://escolaead.com.br/faculdade/ufac/
+550,Universidade Estadual da Paraíba,UEPB,Universidade,Pública Estadual,PB,Campina Grande,2023,3,2.872,1024,https://escolaead.com.br/faculdade/uepb/
+555,Universidade de Fortaleza,UNIFOR,Universidade,Privada sem fins lucrativos,CE,Fortaleza,2023,4,3.497,3453,https://escolaead.com.br/faculdade/unifor/
+568,Universidade Estadual do Maranhão,UEMA,Universidade,Pública Estadual,MA,São Luís,2023,3,2.655,4329,https://escolaead.com.br/faculdade/uema/
+569,Universidade Federal do Pará,UFPA,Universidade,Pública Federal,PA,Belém,2023,4,3.934,1756,https://escolaead.com.br/faculdade/ufpa/
+570,Universidade Federal do Rio Grande do Norte,UFRN,Universidade,Pública Federal,RN,Natal,2023,5,4.036,1455,https://escolaead.com.br/faculdade/ufrn/
+571,Universidade Federal do Paraná,UFPR,Universidade,Pública Federal,PR,Curitiba,2023,5,4.292,571,https://escolaead.com.br/faculdade/ufpr/
+572,Universidade Federal Fluminense,UFF,Universidade,Pública Federal,RJ,Niterói,2023,4,3.87,6612,https://escolaead.com.br/faculdade/uff/
+573,Universidade Federal do Espírito Santo,UFES,Universidade,Pública Federal,ES,Vitória,2023,4,3.944,1514,https://escolaead.com.br/faculdade/ufes/
+574,Universidade Federal Rural do Rio de Janeiro,UFRRJ,Universidade,Pública Federal,RJ,Seropédica,2023,4,3.497,5899,https://escolaead.com.br/faculdade/ufrrj/
+575,Universidade Federal de Minas Gerais,UFMG,Universidade,Pública Federal,MG,Belo Horizonte,2023,5,4.465,16,https://escolaead.com.br/faculdade/ufmg/
+576,Universidade Federal de Juiz de Fora,UFJF,Universidade,Pública Federal,MG,Juiz de Fora,2023,5,4.056,873,https://escolaead.com.br/faculdade/ufjf/
+577,Universidade Federal de Alagoas,UFAL,Universidade,Pública Federal,AL,Maceió,2023,4,3.375,678,https://escolaead.com.br/faculdade/ufal/
+578,Universidade Federal da Bahia,UFBA,Universidade,Pública Federal,BA,Salvador,2023,5,4.188,1396,https://escolaead.com.br/faculdade/ufba/
+579,Universidade Federal da Paraíba,UFPB,Universidade,Pública Federal,PB,João Pessoa,2023,4,3.873,582,https://escolaead.com.br/faculdade/ufpb/
+580,Universidade Federal de Pernambuco,UFPE,Universidade,Pública Federal,PE,Recife,2023,5,4.087,891,https://escolaead.com.br/faculdade/ufpe/
+581,Universidade Federal do Rio Grande do Sul,UFRGS,Universidade,Pública Federal,RS,Porto Alegre,2023,5,4.523,275,https://escolaead.com.br/faculdade/ufrgs/
+582,Universidade Federal de Santa Maria,UFSM,Universidade,Pública Federal,RS,Santa Maria,2023,5,4.149,1561,https://escolaead.com.br/faculdade/ufsm/
+583,Universidade Federal do Ceará,UFC,Universidade,Pública Federal,CE,Fortaleza,2023,5,4.023,379,https://escolaead.com.br/faculdade/ufc/
+584,Universidade Federal de Goiás,UFG,Universidade,Pública Federal,GO,Goiânia,2023,5,4.008,150,https://escolaead.com.br/faculdade/ufg/
+585,Universidade Federal de Santa Catarina,UFSC,Universidade,Pública Federal,SC,Florianópolis,2023,5,4.416,1055,https://escolaead.com.br/faculdade/ufsc/
+586,Universidade Federal do Rio de Janeiro,UFRJ,Universidade,Pública Federal,RJ,Rio de Janeiro,2023,5,4.233,3028,https://escolaead.com.br/faculdade/ufrj/
+587,Universidade Federal Rural de Pernambuco,UFRPE,Universidade,Pública Federal,PE,Recife,2023,4,3.872,2126,https://escolaead.com.br/faculdade/ufrpe/
+588,Universidade Tecnológica Federal do Paraná,UTFPR,Universidade,Pública Federal,PR,Curitiba,2023,4,3.751,512,https://escolaead.com.br/faculdade/utfpr/
+589,Universidade Federal Rural do Semi-árido,UFERSA,Universidade,Pública Federal,RN,Mossoró,2023,4,3.705,1359,https://escolaead.com.br/faculdade/ufersa/
+590,Universidade Federal Rural da Amazônia,UFRA,Universidade,Pública Federal,PA,Belém,2023,4,3.148,576,https://escolaead.com.br/faculdade/ufra/
+591,Universidade Federal de São Paulo,UNIFESP,Universidade,Pública Federal,SP,São Paulo,2023,5,4.321,50,https://escolaead.com.br/faculdade/unifesp/
+592,Universidade Federal de Lavras,UFLA,Universidade,Pública Federal,MG,Lavras,2023,5,4.144,226,https://escolaead.com.br/faculdade/ufla/
+593,Centro Federal de Educação Tecnológica Celso Suckow da Fonseca,CEFET/RJ,Centro Federal de Educação Tecnológica,Pública Federal,RJ,Rio de Janeiro,2023,4,3.232,1327,https://escolaead.com.br/faculdade/cefet-rj/
+595,Universidade Federal de Alfenas,UNIFAL-MG,Universidade,Pública Federal,MG,Alfenas,2023,4,3.706,137,https://escolaead.com.br/faculdade/unifal-mg/
+596,Universidade Federal dos Vales do Jequitinhonha e Mucuri,UFVJM,Universidade,Pública Federal,MG,Diamantina,2023,4,3.487,813,https://escolaead.com.br/faculdade/ufvjm/
+597,Universidade Federal do Triângulo Mineiro,UFTM,Universidade,Pública Federal,MG,Uberaba,2023,4,3.749,504,https://escolaead.com.br/faculdade/uftm/
+598,Universidade Federal de Itajubá - Unifei,UNIFEI,Universidade,Pública Federal,MG,Itajubá,2023,4,3.708,105,https://escolaead.com.br/faculdade/unifei/
+599,"Instituto Federal de Educação, Ciência e Tecnologia da Bahia",IFBA,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,BA,Salvador,2023,4,3.069,416,https://escolaead.com.br/faculdade/ifba/
+600,"Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",IFMA,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MA,São Luís,2023,3,2.643,693,https://escolaead.com.br/faculdade/ifma/
+605,Universidade Municipal de São Caetano do Sul,USCS,Universidade,Pública Municipal,SP,São Caetano do Sul,2023,3,2.82,794,https://escolaead.com.br/faculdade/uscs/
+609,Universidade Estadual do Oeste do Paraná,UNIOESTE,Universidade,Pública Estadual,PR,Cascavel,2023,5,4.091,2531,https://escolaead.com.br/faculdade/unioeste/
+621,Centro Universitário Cesmac,CESMAC,Centro Universitário,Privada sem fins lucrativos,AL,Maceió,2023,3,2.803,964,https://escolaead.com.br/faculdade/cesmac/
+626,Centro Universitário Cenecista de Osório,UNICNEC,Centro Universitário,Privada sem fins lucrativos,RS,Osório,2023,3,2.314,275,https://escolaead.com.br/faculdade/unicnec/
+634,Universidade Federal de Pelotas,UFPEL,Universidade,Pública Federal,RS,Pelotas,2023,4,3.821,1077,https://escolaead.com.br/faculdade/ufpel/
+641,Universidade La Salle,UNILASALLE,Universidade,Privada sem fins lucrativos,RS,Canoas,2023,4,3.425,9219,https://escolaead.com.br/faculdade/unilasalle/
+645,Centro Universitário - Católica de Santa Catarina em Jaraguá do Sul,Católica em Jaraguá,Centro Universitário,Privada sem fins lucrativos,SC,Jaraguá do Sul,2023,3,2.77,1096,https://escolaead.com.br/faculdade/catolica-em-jaragua/
+648,Faculdades Associadas de Uberaba - Fazu,FAZU,Faculdade,Privada sem fins lucrativos,MG,Uberaba,2023,3,2.589,11,https://escolaead.com.br/faculdade/fazu/
+649,Centro Universitário de União da Vitória,UNIUV,Centro Universitário,Pública Municipal,PR,União da Vitória,2023,3,2.418,485,https://escolaead.com.br/faculdade/uniuv/
+663,Universidade Salgado de Oliveira,UNIVERSO,Universidade,Privada sem fins lucrativos,RJ,São Gonçalo,2023,3,2.36,3246,https://escolaead.com.br/faculdade/universo/
+664,Universidade Vila Velha,UVV,Universidade,Privada com fins lucrativos,ES,Vila Velha,2023,4,3.679,4882,https://escolaead.com.br/faculdade/uvv/
+665,Universidade de Taubaté,UNITAU,Universidade,Pública Municipal,SP,Taubaté,2023,3,2.607,1335,https://escolaead.com.br/faculdade/unitau/
+666,Universidade Estadual de Feira de Santana,UEFS,Universidade,Pública Estadual,BA,Feira de Santana,2023,4,3.575,597,https://escolaead.com.br/faculdade/uefs/
+669,Universidade Nilton Lins,UNINILTONLINS,Universidade,Privada sem fins lucrativos,AM,Manaus,2023,3,2.042,729,https://escolaead.com.br/faculdade/uniniltonlins/
+670,Universidade São Francisco,USF,Universidade,Privada sem fins lucrativos,SP,Bragança Paulista,2023,3,2.812,9209,https://escolaead.com.br/faculdade/usf/
+671,Universidade Anhanguera,UNIDERP,Universidade,Privada com fins lucrativos,MS,Campo Grande,2023,3,2.427,11657,https://escolaead.com.br/faculdade/uniderp/
+672,Centro Universitário Facens,UniFACENS,Centro Universitário,Privada sem fins lucrativos,SP,Sorocaba,2023,4,3.462,564,https://escolaead.com.br/faculdade/unifacens/
+673,Centro Universitário da Grande Dourados,UNIGRAN,Centro Universitário,Privada sem fins lucrativos,MS,Dourados,2023,4,3.173,13635,https://escolaead.com.br/faculdade/unigran/
+682,Faculdade do Noroeste de Minas,FINOM,Faculdade,Privada com fins lucrativos,MG,Paracatu,2023,3,2.784,5,https://escolaead.com.br/faculdade/finom/
+693,Universidade Federal do Estado do Rio de Janeiro,UNIRIO,Universidade,Pública Federal,RJ,Rio de Janeiro,2023,4,3.696,3093,https://escolaead.com.br/faculdade/unirio/
+694,Universidade Federal de Mato Grosso do Sul,UFMS,Universidade,Pública Federal,MS,Campo Grande,2023,4,3.579,7445,https://escolaead.com.br/faculdade/ufms/
+699,Fundação Universidade Federal de Rondônia,UNIR,Universidade,Pública Federal,RO,Porto Velho,2023,4,3.251,4,https://escolaead.com.br/faculdade/unir/
+705,Centro Universitário São José,UNISJ,Centro Universitário,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,4,3.305,1623,https://escolaead.com.br/faculdade/unisj/
+707,Centro Universitário Central Paulista,UNICEP,Centro Universitário,Privada com fins lucrativos,SP,São Carlos,2023,3,2.855,485,https://escolaead.com.br/faculdade/unicep/
+712,Centro Universitário Ibmr,,Centro Universitário,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,3,2.73,13773,https://escolaead.com.br/faculdade/centro-universitario-ibmr/
+715,Fae Centro Universitário,,Centro Universitário,Privada sem fins lucrativos,PR,Curitiba,2023,4,3.378,100,https://escolaead.com.br/faculdade/fae-centro-universitario/
+718,Universidade Potiguar,UNP,Universidade,Privada com fins lucrativos,RN,Natal,2023,3,2.693,9864,https://escolaead.com.br/faculdade/unp/
+719,Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado - Unemat,UNEMAT,Universidade,Pública Estadual,MT,Cáceres,2023,3,2.786,1249,https://escolaead.com.br/faculdade/unemat/
+724,Centro Universitário Facex,UNIFACEX,Centro Universitário,Privada sem fins lucrativos,RN,Natal,2023,3,2.877,377,https://escolaead.com.br/faculdade/unifacex/
+730,Universidade Estadual de Ponta Grossa,UEPG,Universidade,Pública Estadual,PR,Ponta Grossa,2023,4,3.592,1810,https://escolaead.com.br/faculdade/uepg/
+737,Centro Universitário São Camilo,SAO CAMILO,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.567,676,https://escolaead.com.br/faculdade/sao-camilo/
+738,Centro Universitário Teresa D'ávila,FATEA,Centro Universitário,Privada sem fins lucrativos,SP,Lorena,2023,3,2.592,54,https://escolaead.com.br/faculdade/fatea/
+752,Faculdade de Pará de Minas,FAPAM,Faculdade,Privada sem fins lucrativos,MG,Pará de Minas,2023,3,2.932,54,https://escolaead.com.br/faculdade/fapam/
+756,Universidade Estadual do Piauí,UESPI,Universidade,Pública Estadual,PI,Teresina,2023,3,2.828,6665,https://escolaead.com.br/faculdade/uespi/
+785,Faculdade de Educação de Tangará da Serra,,Faculdade,Privada com fins lucrativos,MT,Tangará da Serra,2023,3,2.307,7,https://escolaead.com.br/faculdade/faculdade-de-educacao-de-tangara-da-serra/
+789,Universidade Federal de Roraima,UFRR,Universidade,Pública Federal,RR,Boa Vista,2023,4,3.25,285,https://escolaead.com.br/faculdade/ufrr/
+794,Centro Universitário de Várzea Grande,UNIVAG,Centro Universitário,Privada sem fins lucrativos,MT,Várzea Grande,2023,4,3.557,653,https://escolaead.com.br/faculdade/univag/
+802,Centro Universitário Unicarioca,UNICARIOCA,Centro Universitário,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,4,3.319,813,https://escolaead.com.br/faculdade/unicarioca/
+823,Universidade Ceuma,UNICEUMA,Universidade,Privada sem fins lucrativos,MA,São Luís,2023,3,2.912,1143,https://escolaead.com.br/faculdade/uniceuma/
+829,Universidade Estadual do Tocantins,UNITINS,Universidade,Pública Estadual,TO,Palmas,2023,3,2.753,1972,https://escolaead.com.br/faculdade/unitins/
+830,Universidade Federal do Amapá,UNIFAP,Universidade,Pública Federal,AP,Macapá,2023,3,2.911,1272,https://escolaead.com.br/faculdade/unifap/
+849,Faculdade Jesuíta de Filosofia e Teologia,FAJE,Faculdade,Comunitária/Confessional,MG,Belo Horizonte,2023,5,4.344,60,https://escolaead.com.br/faculdade/faje/
+852,Fiap - Centro Universitário,,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,4,3.44,5538,https://escolaead.com.br/faculdade/fiap-centro-universitario/
+918,Centro Universitário Univel,,Centro Universitário,Privada com fins lucrativos,PR,Cascavel,2023,4,3.079,957,https://escolaead.com.br/faculdade/centro-universitario-univel/
+923,Centro Universitário São Roque,UNISÃO ROQUE,Centro Universitário,Privada sem fins lucrativos,SP,São Roque,2023,3,2.578,188,https://escolaead.com.br/faculdade/unisao-roque/
+926,Centro Universitário Anhanguera Pitágoras Unopar de Campo Grande,,Centro Universitário,Privada com fins lucrativos,MS,Campo Grande,2023,3,2.504,33910,https://escolaead.com.br/faculdade/centro-universitario-anhanguera-pitagoras-unopar-de-campo-grande/
+940,Faculdades Magsul,FAMAG,Faculdade,Privada sem fins lucrativos,MS,Ponta Porã,2023,3,2.547,6,https://escolaead.com.br/faculdade/famag/
+952,Universidade Santa Cecília,UNISANTA,Universidade,Privada sem fins lucrativos,SP,Santos,2023,3,2.822,7513,https://escolaead.com.br/faculdade/unisanta/
+953,Universidade Metropolitana de Santos,UNIMES,Universidade,Privada sem fins lucrativos,SP,Santos,2023,3,2.6,7419,https://escolaead.com.br/faculdade/unimes/
+954,Faculdade Sna Digital,SNA Digital,,,RJ,Rio de Janeiro,,,,10,https://escolaead.com.br/faculdade/sna-digital/
+997,Centro Universitário de Bauru,,Centro Universitário,Privada sem fins lucrativos,SP,Bauru,2023,4,3.148,186,https://escolaead.com.br/faculdade/centro-universitario-de-bauru/
+1027,Universidade Estadual do Norte Fluminense Darcy Ribeiro,UENF,Universidade,Pública Estadual,RJ,Campos dos Goytacazes,2023,5,3.963,2864,https://escolaead.com.br/faculdade/uenf/
+1028,Universidade Estadual de Mato Grosso do Sul,UEMS,Universidade,Pública Estadual,MS,Dourados,2023,3,2.873,806,https://escolaead.com.br/faculdade/uems/
+1032,Centro Universitário Salesiano de São Paulo,UNISAL,Centro Universitário,Privada sem fins lucrativos,SP,Americana,2023,3,2.858,298,https://escolaead.com.br/faculdade/unisal/
+1036,Universidade do Estado de Minas Gerais,UEMG,Universidade,Pública Estadual,MG,Belo Horizonte,2023,3,2.708,774,https://escolaead.com.br/faculdade/uemg/
+1041,Universidade do Vale do Taquari,UNIVATES,Universidade,Privada sem fins lucrativos,RS,Lajeado,2023,4,3.727,2191,https://escolaead.com.br/faculdade/univates/
+1042,Universidade Positivo,UP,Universidade,Privada com fins lucrativos,PR,Curitiba,2023,3,2.858,20157,https://escolaead.com.br/faculdade/universidade-positivo/
+1043,Centro Universitário da Fundação Herminio Ometto,FHO,Centro Universitário,Privada sem fins lucrativos,SP,Araras,2023,3,2.838,,https://escolaead.com.br/faculdade/fho/
+1046,União das Faculdades dos Grandes Lagos,UNILAGO,Faculdade,Privada sem fins lucrativos,SP,São José do Rio Preto,2023,3,2.856,133,https://escolaead.com.br/faculdade/unilago/
+1048,Faculdade Campos Elíseos,FCE,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.179,1018,https://escolaead.com.br/faculdade/fce/
+1053,Centro Universitário de Excelência,UNEX,Centro Universitário,Privada com fins lucrativos,BA,Feira de Santana,2023,4,3.262,4,https://escolaead.com.br/faculdade/unex/
+1060,Centro Universitário do Instituto de Educação Superior de Brasília - Iesb,IESB,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,3,2.527,11083,https://escolaead.com.br/faculdade/iesb/
+1067,Faculdade de Jussara,FAJ,Faculdade,Privada com fins lucrativos,GO,Jussara,2023,3,2.748,7,https://escolaead.com.br/faculdade/faj/
+1075,Centro Universitário - Uniesp,UNIESP,Centro Universitário,Privada com fins lucrativos,PB,Cabedelo,2023,3,2.745,1094,https://escolaead.com.br/faculdade/uniesp/
+1078,Centro Universitário Integrado de Campo Mourão,INTEGRADO,Centro Universitário,Privada com fins lucrativos,PR,Campo Mourão,2023,4,3.631,1490,https://escolaead.com.br/faculdade/integrado/
+1079,Faculdade Maringá,CESPAR,Faculdade,Privada sem fins lucrativos,PR,Maringá,2023,3,2.288,1,https://escolaead.com.br/faculdade/cespar/
+1082,"Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",IFRN,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,RN,Natal,2023,4,3.129,548,https://escolaead.com.br/faculdade/ifrn/
+1087,Centro Universitário Aparício Carvalho,FIMCA,Centro Universitário,Privada sem fins lucrativos,RO,Porto Velho,2023,4,3.264,380,https://escolaead.com.br/faculdade/fimca/
+1100,Centro Universitário Carlos Drummond de Andrade,UniDrummond,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.575,579,https://escolaead.com.br/faculdade/unidrummond/
+1113,Centro Universitário Euro-americano,UNIEURO,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,4,3.407,5,https://escolaead.com.br/faculdade/unieuro/
+1126,Universidade Estadual do Centro Oeste,UNICENTRO,Universidade,Pública Estadual,PR,Guarapuava,2023,4,3.747,892,https://escolaead.com.br/faculdade/unicentro/
+1131,Centro Universitário Santo Agostinho,UNIFSA,Centro Universitário,Privada com fins lucrativos,PI,Teresina,2023,3,2.943,352,https://escolaead.com.br/faculdade/unifsa/
+1141,Centro Universitário Gama e Souza,,Centro Universitário,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.773,2295,https://escolaead.com.br/faculdade/centro-universitario-gama-e-souza/
+1151,Faculdade de Administração e Negócios de Sergipe,FANESE,Faculdade,Privada com fins lucrativos,SE,Aracaju,2023,3,2.002,13,https://escolaead.com.br/faculdade/fanese/
+1153,Universidade Cândido Mendes,UCAM,Universidade,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,3,2.192,11619,https://escolaead.com.br/faculdade/ucam/
+1157,Escola Superior São Francisco de Assis,ESFA,Faculdade,Privada sem fins lucrativos,ES,Santa Teresa,2023,3,2.445,31,https://escolaead.com.br/faculdade/esfa/
+1160,Centro Universitário Cambury,UniCambury,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,2,1.63,120,https://escolaead.com.br/faculdade/unicambury/
+1162,Faculdade de Alta Floresta,FAF,Faculdade,Privada sem fins lucrativos,MT,Alta Floresta,2023,3,2.415,144,https://escolaead.com.br/faculdade/faf-1162/
+1166,"Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",IFPB,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,PB,João Pessoa,2023,4,2.977,635,https://escolaead.com.br/faculdade/ifpb/
+1174,Faculdade de Sabará,SOECS,Faculdade,Privada sem fins lucrativos,MG,Sabará,2023,3,2.274,12,https://escolaead.com.br/faculdade/soecs/
+1185,Centro Universitário Jorge Amado,UNIJORGE,Centro Universitário,Privada com fins lucrativos,BA,Salvador,2023,4,3.348,7288,https://escolaead.com.br/faculdade/unijorge/
+1189,Universidade do Planalto Catarinense,UNIPLAC,Universidade,Privada sem fins lucrativos,SC,Lages,2023,3,2.563,69,https://escolaead.com.br/faculdade/uniplac/
+1196,Universidade Cesumar,UNICESUMAR,Universidade,Privada com fins lucrativos,PR,Maringá,2023,3,2.581,476525,https://escolaead.com.br/faculdade/unicesumar/
+1205,Centro Universitário Fael,UNIFAEL,Faculdade,Privada com fins lucrativos,PR,Lapa,2023,3,2.289,55428,https://escolaead.com.br/faculdade/unifael/
+1224,Centro Universitário de Jales,UNIJALES,Centro Universitário,Privada sem fins lucrativos,SP,Jales,2023,3,2.033,142,https://escolaead.com.br/faculdade/unijales/
+1225,Centro Universitário Amparense,UNIFIA,Centro Universitário,Privada com fins lucrativos,SP,Amparo,2023,3,2.549,65,https://escolaead.com.br/faculdade/unifia/
+1232,Centro Universitário Campos de Andrade,UNIANDRADE,Centro Universitário,Privada sem fins lucrativos,PR,Curitiba,2023,4,2.986,445,https://escolaead.com.br/faculdade/uniandrade/
+1255,Centro Universitário Fbv Wyden,UniFBV Wyden,Centro Universitário,Privada com fins lucrativos,PE,Recife,2023,3,2.526,3314,https://escolaead.com.br/faculdade/unifbv-wyden/
+1270,Centro Universitário Estácio de Ribeirão Preto,ESTÁCIO RIBEIRÃO PRE,Centro Universitário,Privada com fins lucrativos,SP,Ribeirão Preto,2023,3,2.514,99164,https://escolaead.com.br/faculdade/estacio-ribeirao-pre/
+1273,Centro Universitário Campo Limpo Paulista,UNIFACCAMP,Centro Universitário,Privada com fins lucrativos,SP,Campo Limpo Paulista,2023,2,1.912,662,https://escolaead.com.br/faculdade/unifaccamp/
+1294,Centro Universitário das Américas,CAM,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,3,2.627,25194,https://escolaead.com.br/faculdade/cam/
+1303,"Instituto Federal de Educação, Ciência e Tecnologia Goiano",IF Goiano,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,GO,Goiânia,2023,4,3.171,592,https://escolaead.com.br/faculdade/if-goiano/
+1310,Faculdade de Americana,FAM,Faculdade,Privada sem fins lucrativos,SP,Americana,2023,3,2.56,453,https://escolaead.com.br/faculdade/fam/
+1311,Trevisan Escola Superior de Negócios,TREVISAN,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,4,3.047,810,https://escolaead.com.br/faculdade/trevisan/
+1326,Faculdade Multivix Serra,MULTIVIX SERRA,Faculdade,Privada com fins lucrativos,ES,Serra,2023,3,2.834,19890,https://escolaead.com.br/faculdade/multivix-serra/
+1334,Centro Universitário Facisa,UNIFACISA,Centro Universitário,Privada com fins lucrativos,PB,Campina Grande,2023,3,2.729,92,https://escolaead.com.br/faculdade/unifacisa/
+1336,Centro Universitário Assis Gurgacz,FAG,Centro Universitário,Privada sem fins lucrativos,PR,Cascavel,2023,4,3.217,1453,https://escolaead.com.br/faculdade/fag/
+1337,Centro Universitário Mater Dei,,Centro Universitário,Privada com fins lucrativos,PR,Pato Branco,2023,4,2.997,153,https://escolaead.com.br/faculdade/centro-universitario-mater-dei/
+1346,Faculdade Batista de Minas Gerais,FBMG,Faculdade,Privada com fins lucrativos,MG,Belo Horizonte,2023,2,1.81,590,https://escolaead.com.br/faculdade/fbmg/
+1350,Centro Universitário Multiversa do Jaguaribe- Unijaguaribe,UNIJAGUARIBE,Centro Universitário,Privada com fins lucrativos,CE,Aracati,2023,3,2.37,183,https://escolaead.com.br/faculdade/unijaguaribe/
+1351,Centro Universitário Sociesc,,Centro Universitário,Privada com fins lucrativos,SC,Joinville,2023,3,2.74,2723,https://escolaead.com.br/faculdade/centro-universitario-sociesc/
+1355,Faculdades Integradas de Jahu,FIJ,Faculdade,Privada sem fins lucrativos,SP,Jaú,2023,3,2.848,9,https://escolaead.com.br/faculdade/fij/
+1359,Faculdade Multivix Nova Venécia,MULTIVIX NOVA VENÉCI,Faculdade,Privada com fins lucrativos,ES,Nova Venécia,2023,4,3.931,149,https://escolaead.com.br/faculdade/multivix-nova-veneci/
+1363,Faculdade Visconde de Cairú,FAVIC,Faculdade,Privada sem fins lucrativos,BA,Salvador,2023,3,2.545,525,https://escolaead.com.br/faculdade/favic/
+1365,Centro Universitário Adventista de São Paulo,UNASP,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.186,5132,https://escolaead.com.br/faculdade/unasp/
+1382,Faculdades Est,EST,Faculdade,Comunitária/Confessional,RS,São Leopoldo,2023,5,4.701,96,https://escolaead.com.br/faculdade/est/
+1388,Centro Universitário Sumaré,,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,3,2.052,5722,https://escolaead.com.br/faculdade/centro-universitario-sumare/
+1396,Centro Universitário Dinâmica das Cataratas,UDC,Centro Universitário,Privada com fins lucrativos,PR,Foz do Iguaçu,2023,3,2.901,216,https://escolaead.com.br/faculdade/udc/
+1400,Centro Universitário da Indústria,Unindus,Centro Universitário,Privada sem fins lucrativos,PR,São José dos Pinhais,2023,3,2.806,185,https://escolaead.com.br/faculdade/unindus/
+1404,Faculdade de Piracanjuba,FAP,Faculdade,Privada com fins lucrativos,GO,Piracanjuba,2023,3,2.163,17,https://escolaead.com.br/faculdade/fap/
+1409,Faculdade do Centro Leste,UCL,Faculdade,Privada com fins lucrativos,ES,Serra,2023,4,3.145,161,https://escolaead.com.br/faculdade/ucl-1409/
+1414,Centro Universitário São Lucas,UniSL,Centro Universitário,Privada com fins lucrativos,RO,Porto Velho,2023,3,2.932,97,https://escolaead.com.br/faculdade/unisl/
+1418,Centro Universitário Toledo Wyden,Unitoledo Wyden,Centro Universitário,Privada com fins lucrativos,SP,Araçatuba,2023,4,2.976,575,https://escolaead.com.br/faculdade/unitoledo-wyden/
+1419,Centro Universitário Curitiba,UNICURITIBA,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,4,3.353,298,https://escolaead.com.br/faculdade/unicuritiba/
+1422,Centro Universitário do Norte,UNINORTE,Centro Universitário,Privada sem fins lucrativos,AM,Manaus,2023,3,2.33,2369,https://escolaead.com.br/faculdade/uninorte/
+1427,Centro Universitário da Serra Gaúcha,FSG,Centro Universitário,Privada com fins lucrativos,RS,Caxias do Sul,2023,3,2.84,6889,https://escolaead.com.br/faculdade/fsg/
+1429,Faculdade Batista do Rio de Janeiro,FABAT,,,RJ,Rio de Janeiro,,,,1318,https://escolaead.com.br/faculdade/fabat/
+1430,Centro Universitário Ingá,UNINGÁ,Centro Universitário,Privada com fins lucrativos,PR,Maringá,2023,3,2.412,27294,https://escolaead.com.br/faculdade/uninga/
+1444,Faculdades Integradas Einstein de Limeira,FIEL,Faculdade,Privada sem fins lucrativos,SP,Limeira,2023,3,2.708,68,https://escolaead.com.br/faculdade/fiel/
+1446,Centro Universitário Planalto do Distrito Federal - Uniplan,UNIPLAN,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,2,1.884,46553,https://escolaead.com.br/faculdade/uniplan/
+1469,Faculdade Cesusc,Unicesusc,Faculdade,Privada com fins lucrativos,SC,Florianópolis,2023,4,3.301,42,https://escolaead.com.br/faculdade/unicesusc/
+1472,Centro Universitário Leonardo da Vinci,UNIASSELVI,Centro Universitário,Privada com fins lucrativos,SC,Indaial,2023,3,2.345,579750,https://escolaead.com.br/faculdade/uniasselvi/
+1487,Centro Universitário Unidom - Bosco,UNIDOM - BOSCO,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,3,2.317,15143,https://escolaead.com.br/faculdade/unidom-bosco/
+1490,Centro Universitário de Jaguariúna,UniFAJ,Centro Universitário,Privada com fins lucrativos,SP,Jaguariúna,2023,3,2.498,776,https://escolaead.com.br/faculdade/unifaj/
+1491,Centro Universitário Internacional,UNINTER,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,3,2.816,284521,https://escolaead.com.br/faculdade/uninter/
+1493,Centro Universitário Alves Faria,UNIALFA,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,3,2.419,237,https://escolaead.com.br/faculdade/unialfa/
+1494,Centro Universitário Salesiano,UniSales,Centro Universitário,Privada sem fins lucrativos,ES,Vitória,2023,3,2.821,301,https://escolaead.com.br/faculdade/unisales/
+1508,Centro Universitário Metropolitano de Maringá,UNIFAMMA,Centro Universitário,Privada com fins lucrativos,PR,Maringá,2023,3,2.11,4129,https://escolaead.com.br/faculdade/unifamma/
+1510,Centro Universitário Estácio de Santa Catarina - Estácio Santa Catarina,,Centro Universitário,Privada com fins lucrativos,SC,São José,2023,3,2.523,95532,https://escolaead.com.br/faculdade/centro-universitario-estacio-de-santa-catarina-estacio-santa-catarina/
+1514,Centro Universitário Vale do Cricaré,UNIVC,Centro Universitário,Privada com fins lucrativos,ES,São Mateus,2023,4,2.982,28,https://escolaead.com.br/faculdade/univc/
+1523,Centro de Ensino Superior Cesul,CESUL,Faculdade,Privada com fins lucrativos,PR,Francisco Beltrão,2023,4,3.908,16,https://escolaead.com.br/faculdade/cesul/
+1524,Faculdade Olga Mettig,FAMETTIG,Faculdade,Privada com fins lucrativos,BA,Salvador,2023,3,1.966,3,https://escolaead.com.br/faculdade/famettig/
+1536,Centro Universitário Unifateb,,Faculdade,Privada com fins lucrativos,PR,Telêmaco Borba,2023,3,2.012,421,https://escolaead.com.br/faculdade/centro-universitario-unifateb/
+1538,Centro Universitario Projeção,UNIPROJEÇÃO,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,4,3.108,2307,https://escolaead.com.br/faculdade/uniprojecao/
+1541,Faculdade Flamingo,,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.208,307,https://escolaead.com.br/faculdade/faculdade-flamingo/
+1554,Centro Universitário do Vale do Ribeira,UNIVR,Centro Universitário,Privada com fins lucrativos,SP,Registro,2023,3,2.539,3257,https://escolaead.com.br/faculdade/univr/
+1557,Universidade Fumec,FUMEC,Universidade,Privada sem fins lucrativos,MG,Belo Horizonte,2023,4,2.947,977,https://escolaead.com.br/faculdade/fumec/
+1559,Centro Universitário do Espírito Santo,UNESC,Centro Universitário,Privada sem fins lucrativos,ES,Colatina,2023,4,3.515,616,https://escolaead.com.br/faculdade/unesc-1559/
+1575,Centro Universitário do Planalto de Araxá,UNIARAXÁ,Centro Universitário,Privada sem fins lucrativos,MG,Araxá,2023,3,2.272,1298,https://escolaead.com.br/faculdade/uniaraxa/
+1578,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense",IFSul,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,RS,Pelotas,2023,4,3.243,1331,https://escolaead.com.br/faculdade/ifsul/
+1580,Faculdade de Ciências e Educação Sena Aires,FACESA,Faculdade,Privada com fins lucrativos,GO,Valparaíso de Goiás,2023,3,2.883,23,https://escolaead.com.br/faculdade/facesa/
+1640,Centro Universitário Ages,UniAGES,Centro Universitário,Privada com fins lucrativos,BA,Paripiranga,2023,3,2.813,240,https://escolaead.com.br/faculdade/uniages/
+1643,Faculdade Anísio Teixeira de Feira de Santana,FAT,Faculdade,Privada sem fins lucrativos,BA,Feira de Santana,2023,4,3.177,34,https://escolaead.com.br/faculdade/fat/
+1652,Faculdade de Vitória,,,,ES,Vitória,,,,25,https://escolaead.com.br/faculdade/faculdade-de-vitoria/
+1658,Centro Universitário da Grande Fortaleza,UNIGRANDE,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,4,3.277,24847,https://escolaead.com.br/faculdade/unigrande/
+1660,Centro Universitário Estácio de Brasília - Estácio Brasília,ESTÁCIO BRASÍLIA,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,3,2.385,12428,https://escolaead.com.br/faculdade/estacio-brasilia/
+1663,Centro Universitário Araguaia,UNIARAGUAIA,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,3,2.537,1355,https://escolaead.com.br/faculdade/uniaraguaia/
+1666,Centro Universitário Unihorizontes,,Centro Universitário,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.756,231,https://escolaead.com.br/faculdade/centro-universitario-unihorizontes/
+1676,Centro Universitário São Miguel,UNISÃOMIGUEL,Centro Universitário,Privada com fins lucrativos,PE,Recife,2023,3,2.11,5,https://escolaead.com.br/faculdade/unisaomiguel/
+1690,Faculdade de São Vicente,FSV,Faculdade,Privada com fins lucrativos,SP,São Vicente,2023,3,2.092,455,https://escolaead.com.br/faculdade/fsv/
+1713,Faculdade de Tecnologia de São Vicente,FATEF,Faculdade,Privada com fins lucrativos,SP,São Vicente,2023,3,2.48,3,https://escolaead.com.br/faculdade/fatef/
+1714,Escola Superior de Gestão Comercial e Marketing,ESIC,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.673,66,https://escolaead.com.br/faculdade/esic/
+1716,Centro Universitário União das Américas Descomplica,UNIAMÉRICA,Centro Universitário,Privada com fins lucrativos,PR,Foz do Iguaçu,2023,4,2.977,19518,https://escolaead.com.br/faculdade/uniamerica/
+1718,Centro Universitário Nobre de Feira de Santana,,Centro Universitário,Privada com fins lucrativos,BA,Feira de Santana,2023,4,3.573,1389,https://escolaead.com.br/faculdade/centro-universitario-nobre-de-feira-de-santana/
+1720,Faculdade Minas Gerais,FAMIG,Faculdade,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.86,8,https://escolaead.com.br/faculdade/famig/
+1721,Faculdade de Viçosa,FDV,Faculdade,Privada com fins lucrativos,MG,Viçosa,2023,3,2.825,3,https://escolaead.com.br/faculdade/fdv/
+1723,Strong Business School,,Faculdade,Privada sem fins lucrativos,SP,Santo André,2023,3,2.843,87,https://escolaead.com.br/faculdade/strong-business-school/
+1726,Centro Universitário Santa Amélia,SECAL,Centro Universitário,Privada com fins lucrativos,PR,Ponta Grossa,2023,3,2.065,206,https://escolaead.com.br/faculdade/secal/
+1742,Centro Universitário de Tecnologia Carlos Drummond de Andrade,,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,4,3.352,271,https://escolaead.com.br/faculdade/centro-universitario-de-tecnologia-carlos-drummond-de-andrade/
+1759,Centro Universitário Padre João Bagozzi,UNIBAGOZZI,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.794,26722,https://escolaead.com.br/faculdade/unibagozzi/
+1762,Centro Universitário de Tecnologia e Negócios Carlos Drummond de Andrade,UniTen CDA,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,3,2.921,66,https://escolaead.com.br/faculdade/uniten-cda/
+1772,Centro Universitário Fanor Wyden,UniFanor Wyden,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,3,2.725,4687,https://escolaead.com.br/faculdade/unifanor-wyden/
+1773,Centro Universitário Fai,,Centro Universitário,Privada com fins lucrativos,SC,Itapiranga,2023,3,2.273,1288,https://escolaead.com.br/faculdade/centro-universitario-fai/
+1775,Centro Universitário Favip Wyden,UniFavip Wyden,Centro Universitário,Privada com fins lucrativos,PE,Caruaru,2023,3,2.504,14128,https://escolaead.com.br/faculdade/unifavip-wyden/
+1777,Centro Universitário Uniasselvi de Guaramirim,,Centro Universitário,Privada com fins lucrativos,SC,Guaramirim,2023,3,2.45,27,https://escolaead.com.br/faculdade/centro-universitario-uniasselvi-de-guaramirim/
+1779,Faculdade Aiec,AIEC / FAAB,Faculdade,Privada com fins lucrativos,DF,Brasília,2023,3,2.117,42,https://escolaead.com.br/faculdade/aiec-faab/
+1805,Centro Universitário dos Guararapes,UNIFG,Centro Universitário,Privada com fins lucrativos,PE,Jaboatão dos Guararapes,2023,3,2.372,2615,https://escolaead.com.br/faculdade/unifg/
+1807,"Instituto Federal de Educação, Ciência e Tecnologia do Ceará",IFCE,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,CE,Fortaleza,2023,3,2.793,519,https://escolaead.com.br/faculdade/ifce/
+1808,"Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo",IFES,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,ES,Vitória,2023,4,3.376,810,https://escolaead.com.br/faculdade/ifes/
+1809,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",IFPE,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,PE,Recife,2023,3,2.939,461,https://escolaead.com.br/faculdade/ifpe/
+1810,"Instituto Federal de Educação, Ciência e Tecnologia de São Paulo",IFSP,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,SP,São Paulo,2023,4,3.172,970,https://escolaead.com.br/faculdade/ifsp/
+1811,"Instituto Federal de Educação, Ciência e Tecnologia de Goiás",IFG,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,GO,Goiânia,2023,3,2.915,156,https://escolaead.com.br/faculdade/ifg/
+1812,"Instituto Federal de Educação, Ciência e Tecnologia do Amazonas",IFAM,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,AM,Manaus,2023,3,2.935,713,https://escolaead.com.br/faculdade/ifam/
+1819,Centro Universitário Farias Brito,,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,4,3.392,87,https://escolaead.com.br/faculdade/centro-universitario-farias-brito/
+1820,"Instituto Federal de Educação, Ciência e Tecnologia do Piauí",IFPI,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,PI,Teresina,2023,3,2.579,551,https://escolaead.com.br/faculdade/ifpi/
+1822,Centro Universitário Sul-americana,UNIFASAM,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,2,1.885,225,https://escolaead.com.br/faculdade/unifasam/
+1834,Faculdade de Agudos,FAAG,Faculdade,Privada sem fins lucrativos,SP,Agudos,2023,3,2.649,44,https://escolaead.com.br/faculdade/faag/
+1836,Centro Universitário Fundação de Ensino Octávio Bastos - Feob,UNIFEOB,Centro Universitário,Privada sem fins lucrativos,SP,São João da Boa Vista,2023,4,3.163,1240,https://escolaead.com.br/faculdade/unifeob/
+1841,Centro Universitário Antônio Eufrásio de Toledo de Presidente Prudente - Toledo Prudente,TOLEDO PRUDENTE,Centro Universitário,Privada sem fins lucrativos,SP,Presidente Prudente,2023,4,3.51,498,https://escolaead.com.br/faculdade/toledo-prudente/
+1846,Centro Universitário de Lins,UNILINS,Centro Universitário,Privada sem fins lucrativos,SP,Lins,2023,3,2.274,4761,https://escolaead.com.br/faculdade/unilins/
+1850,Centro Universitário Santa Maria da Glória,UNISMG,Centro Universitário,Privada sem fins lucrativos,PR,Maringá,2023,3,2.652,13,https://escolaead.com.br/faculdade/unismg/
+1851,Escola Brasileira de Administração Pública e de Empresas,EBAPE,Faculdade,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,5,4.988,,https://escolaead.com.br/faculdade/ebape/
+1853,Centro Universitário Unibta,,Centro Universitário,Privada com fins lucrativos,SP,São Paulo,2023,3,2.171,18102,https://escolaead.com.br/faculdade/centro-universitario-unibta/
+1856,Faculdade do Norte Novo de Apucarana,FACNOPAR,Faculdade,Privada sem fins lucrativos,PR,Apucarana,2023,3,2.18,233,https://escolaead.com.br/faculdade/facnopar/
+1872,Centro Universitário Santa Cruz de Curitiba,UNI SANTA CRUZ,Centro Universitário,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.85,2600,https://escolaead.com.br/faculdade/uni-santa-cruz/
+1879,Centro Universitário Unifacear,Unifacear,Centro Universitário,Privada com fins lucrativos,PR,Araucária,2023,3,2.586,1409,https://escolaead.com.br/faculdade/unifacear/
+1892,Centro Universitário de Excelência Eniac,ENIAC,Centro Universitário,Privada com fins lucrativos,SP,Guarulhos,2023,3,2.737,4500,https://escolaead.com.br/faculdade/eniac/
+1895,Centro Universitário Christus,UNICHRISTUS,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,5,4.169,100,https://escolaead.com.br/faculdade/unichristus/
+1900,"Centro Universitário de Ensino, Ciência e Tecnologia do Paraná",UniEnsino,Centro Universitário,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.396,2082,https://escolaead.com.br/faculdade/uniensino/
+1908,Escola de Ensino Superior Fabra,FABRA,Faculdade,Privada sem fins lucrativos,ES,Serra,2023,3,2.369,421,https://escolaead.com.br/faculdade/fabra/
+1917,Centro Universitário Unifacimed,UNIFACIMED,Centro Universitário,Privada com fins lucrativos,RO,Cacoal,2023,3,2.455,,https://escolaead.com.br/faculdade/unifacimed/
+1918,Centro Universitário Univinte,,Faculdade,Privada com fins lucrativos,SC,Capivari de Baixo,2023,3,2.32,1006,https://escolaead.com.br/faculdade/centro-universitario-univinte/
+1923,Faculdade Arnaldo Janssen,FAJANSSEN,Faculdade,Privada sem fins lucrativos,MG,Belo Horizonte,2023,3,2.76,875,https://escolaead.com.br/faculdade/fajanssen/
+1927,Ugv Centro Universitário,,Centro Universitário,Privada com fins lucrativos,PR,União da Vitória,2023,4,3.153,192,https://escolaead.com.br/faculdade/ugv-centro-universitario/
+1931,Instituto de Ensino Superior Franciscano,IESF,Faculdade,Privada com fins lucrativos,MA,Paço do Lumiar,2023,3,2.524,351,https://escolaead.com.br/faculdade/iesf/
+1946,Faculdade Legale,LEGALE,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.329,57,https://escolaead.com.br/faculdade/legale/
+1949,Centro Universitário de Paulínia,UNIFACP,Centro Universitário,Privada com fins lucrativos,SP,Paulínia,2023,3,2.114,126,https://escolaead.com.br/faculdade/unifacp/
+1952,Centro Universitário Cathedral,,Centro Universitário,Privada com fins lucrativos,MT,Barra do Garças,2023,4,3.068,835,https://escolaead.com.br/faculdade/centro-universitario-cathedral/
+1958,Centro Universitário Senai Blumenau,UNISENAI,Centro Universitário,Privada sem fins lucrativos,SC,Blumenau,2023,3,2.35,333,https://escolaead.com.br/faculdade/unisenai/
+1965,Centro Universitário Mario Pontes Jucá,UMJ,Centro Universitário,Privada sem fins lucrativos,AL,Maceió,2023,3,2.602,644,https://escolaead.com.br/faculdade/umj/
+1978,Centro Universitário Fametro,Unifametro,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,4,3.701,593,https://escolaead.com.br/faculdade/unifametro/
+1984,Centro Universitário Unifacig,,Centro Universitário,Privada com fins lucrativos,MG,Manhuaçu,2023,3,2.939,440,https://escolaead.com.br/faculdade/centro-universitario-unifacig/
+1988,Centro Universitario Avantis,UNIAVAN,Centro Universitário,Privada com fins lucrativos,SC,Balneário Camboriú,2023,3,2.258,2900,https://escolaead.com.br/faculdade/uniavan/
+2040,Faculdade do Futuro,FAF,Faculdade,Privada com fins lucrativos,MG,Manhuaçu,2023,3,2.636,128,https://escolaead.com.br/faculdade/faf/
+2067,Centro Universitário de Ciências e Empreendedorismo,UNIFACEMP,Centro Universitário,Privada com fins lucrativos,BA,Santo Antônio de Jesus,2023,3,2.489,166,https://escolaead.com.br/faculdade/unifacemp/
+2069,Faculdade de Teologia e Ciências Humanas,FATECH,,,AP,Macapá,,,,304,https://escolaead.com.br/faculdade/fatech/
+2076,Centro Universitário Unirb,UNIRB,Centro Universitário,Privada com fins lucrativos,BA,Salvador,2023,3,2.271,267,https://escolaead.com.br/faculdade/unirb/
+2111,Centro Universitário Inta,UNINTA,Centro Universitário,Privada sem fins lucrativos,CE,Sobral,2023,3,2.578,10583,https://escolaead.com.br/faculdade/uninta/
+2113,Faculdade Dom Bosco de Porto Alegre,FDB,Faculdade,Comunitária/Confessional,RS,Porto Alegre,2023,3,2.839,81,https://escolaead.com.br/faculdade/fdb/
+2123,Centro Universitário Max Planck,UniMAX,Centro Universitário,Privada com fins lucrativos,SP,Indaiatuba,2023,3,2.805,26,https://escolaead.com.br/faculdade/unimax/
+2132,Centro Universitário Uninorte,,Centro Universitário,Privada com fins lucrativos,AC,Rio Branco,2023,2,1.793,772,https://escolaead.com.br/faculdade/centro-universitario-uninorte/
+2133,"Faculdade de Ciências, Educação e Teologia do Norte do Brasil",FACETEN,Faculdade,Privada com fins lucrativos,RR,Boa Vista,2023,3,2.292,825,https://escolaead.com.br/faculdade/faceten/
+2134,Faculdade Assembleiana do Brasil,,Faculdade,Privada sem fins lucrativos,GO,Goiânia,2023,3,2.748,171,https://escolaead.com.br/faculdade/faculdade-assembleiana-do-brasil/
+2135,Centro Universitário Católica de Quixadá,UNICATÓLICA,Centro Universitário,Privada sem fins lucrativos,CE,Quixadá,2023,4,3.238,97,https://escolaead.com.br/faculdade/unicatolica/
+2141,Faculdades Batista do Paraná,FABAPAR,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.152,769,https://escolaead.com.br/faculdade/fabapar/
+2147,Centro Universitário Ceuni - Fametro,FAMETRO,Centro Universitário,Privada com fins lucrativos,AM,Manaus,2023,4,3.041,8490,https://escolaead.com.br/faculdade/fametro/
+2158,Centro Universitário Santa Maria,Unifsm,Centro Universitário,Privada com fins lucrativos,PB,Cajazeiras,2023,4,3.037,484,https://escolaead.com.br/faculdade/unifsm/
+2175,Centro Universitário Uniasselvi de Blumenau,,Centro Universitário,Privada com fins lucrativos,SC,Blumenau,2023,3,2.566,39,https://escolaead.com.br/faculdade/centro-universitario-uniasselvi-de-blumenau/
+2183,Centro Universitário Fundação Santo André,CUFSA,Centro Universitário,Privada sem fins lucrativos,SP,Santo André,2023,3,2.641,214,https://escolaead.com.br/faculdade/cufsa/
+2189,Faculdade do Maranhão,FACAM-MA,Faculdade,Privada com fins lucrativos,MA,São Luís,2023,3,2.35,1551,https://escolaead.com.br/faculdade/facam-ma/
+2222,Centro Universitário do Rio São Francisco Unirios,UNIRIOS,Centro Universitário,Privada com fins lucrativos,BA,Paulo Afonso,2023,4,3.117,667,https://escolaead.com.br/faculdade/unirios/
+2279,Centro Universitário Metrocamp Wyden,UniMetrocamp Wyden,Centro Universitário,Privada com fins lucrativos,SP,Campinas,2023,3,2.7,1740,https://escolaead.com.br/faculdade/unimetrocamp-wyden/
+2297,Faculdade de Direito de Santa Maria,FADISMA,Faculdade,Privada com fins lucrativos,RS,Santa Maria,2023,3,2.434,230,https://escolaead.com.br/faculdade/fadisma/
+2320,Instituto Superior de Educação Ateneu,ISEAT,Faculdade,Privada com fins lucrativos,ES,Vila Velha,2023,2,1.648,10,https://escolaead.com.br/faculdade/iseat/
+2332,Faculdade Ibero Americana de São Paulo,FIASP,,,SP,Piraju,,,,37,https://escolaead.com.br/faculdade/fiasp/
+2336,Centro Universitário Brasília do Estado de Goiás,UniBRASÍLIA,Centro Universitário,Privada com fins lucrativos,GO,São Luís de Montes Belos,2023,3,2.217,59,https://escolaead.com.br/faculdade/unibrasilia/
+2343,Centro Universitário U:verse,UniVOLTAIRE,Centro Universitário,Privada com fins lucrativos,AC,Rio Branco,2023,3,2.354,75,https://escolaead.com.br/faculdade/univoltaire/
+2413,Faculdade de Ensino Superior de Floriano,FAESF,Faculdade,Privada com fins lucrativos,PI,Floriano,2023,3,2.772,52,https://escolaead.com.br/faculdade/faesf/
+2440,Faculdade Cidade de João Pinheiro,FCJP,Faculdade,Privada sem fins lucrativos,MG,João Pinheiro,2023,3,2.32,80,https://escolaead.com.br/faculdade/fcjp/
+2484,Centro Universitário Processus,UNIPROCESSUS,Centro Universitário,Privada sem fins lucrativos,DF,Brasília,2023,3,2.483,67,https://escolaead.com.br/faculdade/uniprocessus/
+2485,Faculdade Católica de Fortaleza,FCF,Faculdade,Privada sem fins lucrativos,CE,Fortaleza,2023,3,2.391,8,https://escolaead.com.br/faculdade/fcf/
+2494,Centro Universitário Funvic,UNIFUNVIC,Centro Universitário,Privada sem fins lucrativos,SP,Pindamonhangaba,2023,3,2.73,158,https://escolaead.com.br/faculdade/unifunvic/
+2497,Centro Universitário Ateneu,UniAteneu,Centro Universitário,Privada com fins lucrativos,CE,Fortaleza,2023,3,2.85,3052,https://escolaead.com.br/faculdade/uniateneu/
+2536,Instituto de Educação e Inovação,IEDi,Faculdade,Privada com fins lucrativos,RR,Boa Vista,2023,2,1.877,333,https://escolaead.com.br/faculdade/iedi/
+2548,"Faculdade de Teologia, Filosofia e Ciências Humanas Gamaliel",FATEFIG,Faculdade,Privada com fins lucrativos,PA,Tucuruí,2023,3,2.374,800,https://escolaead.com.br/faculdade/fatefig/
+2556,Fiam-faam - Centro Universitário,UNIFIAM-FAAM,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.155,2029,https://escolaead.com.br/faculdade/unifiam-faam/
+2560,Faculdade de Ensino Superior da Cidade de Feira de Santana,FAESF/UNEF,Faculdade,Privada com fins lucrativos,BA,Feira de Santana,2023,4,3.349,2434,https://escolaead.com.br/faculdade/faesf-unef/
+2565,Abeu - Centro Universitário,UNIABEU,Centro Universitário,Privada sem fins lucrativos,RJ,Belford Roxo,2023,3,2.197,80,https://escolaead.com.br/faculdade/uniabeu/
+2569,Faculdade de Tecnologia Faesa,CET-FAESA,Faculdade,Privada com fins lucrativos,ES,Vitória,2023,3,2.697,522,https://escolaead.com.br/faculdade/cet-faesa/
+2571,Centro Universitário Redentor,FACREDENTOR,Centro Universitário,Privada com fins lucrativos,RJ,Itaperuna,2023,3,2.712,34,https://escolaead.com.br/faculdade/facredentor/
+2573,Faculdade Teológica Sul Americana,FTSA,Faculdade,Privada sem fins lucrativos,PR,Londrina,2023,4,3.214,1589,https://escolaead.com.br/faculdade/ftsa/
+2579,Centro Universitário Atenas,UniAtenas,Centro Universitário,Privada com fins lucrativos,MG,Paracatu,2023,3,2.9,205,https://escolaead.com.br/faculdade/uniatenas/
+2625,Centro Universitário Ufbra,UFBRA,Centro Universitário,Privada com fins lucrativos,SP,São José dos Campos,2023,3,2.466,11864,https://escolaead.com.br/faculdade/ufbra/
+2652,Faculdade Unida de Vitória,FACULDADE UNIDA,Faculdade,Privada sem fins lucrativos,ES,Vitória,2023,5,4.06,381,https://escolaead.com.br/faculdade/faculdade-unida/
+2687,Faculdade Dom Alberto,FDA,Faculdade,Privada com fins lucrativos,RS,Santa Cruz do Sul,2023,3,2.704,1433,https://escolaead.com.br/faculdade/fda/
+2688,Faculdade Inesp - Instituto Nacional de Ensino e Pesquisa,INESP,Faculdade,Privada com fins lucrativos,SP,Jacareí,2023,4,3.629,9,https://escolaead.com.br/faculdade/inesp/
+2753,Faculdade de Ciências Educacionais de Capim Grosso,FCG,Faculdade,Privada com fins lucrativos,BA,Capim Grosso,2023,3,2.432,337,https://escolaead.com.br/faculdade/fcg/
+2766,Faculdade Empresarial de Chapecó,FAEM,Faculdade,Privada com fins lucrativos,SC,Chapecó,2023,3,2.03,69,https://escolaead.com.br/faculdade/faem/
+2770,Centro Universitário Facunicamps,FACUNICAMPS,Centro Universitário,Privada com fins lucrativos,GO,Goiânia,2023,4,3.076,1103,https://escolaead.com.br/faculdade/facunicamps/
+2787,Faculdades Pequeno Príncipe,FPP,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,4,3.398,27,https://escolaead.com.br/faculdade/fpp/
+2808,Faculdades Itecne de Cascavel,ITECNE,,,PR,Cascavel,,,,4,https://escolaead.com.br/faculdade/itecne/
+2821,Faculdade Meridional Rs,IMED,Faculdade,Privada com fins lucrativos,RS,Porto Alegre,2023,4,3.298,52,https://escolaead.com.br/faculdade/imed/
+2827,Faculdade de Educação do Piauí,FAEPI,,,PI,Teresina,,,,160,https://escolaead.com.br/faculdade/faepi/
+2835,Centro Universitário Maurício de Nassau,UNINASSAU,Centro Universitário,Privada com fins lucrativos,PE,Recife,2023,3,2.275,84099,https://escolaead.com.br/faculdade/uninassau/
+2855,Faculdade São Francisco de Assis,FSFA,Faculdade,Privada com fins lucrativos,RS,Porto Alegre,2023,3,2.746,245,https://escolaead.com.br/faculdade/fsfa/
+2910,Faculdade Verde Norte,FAVENORTE,Faculdade,Privada com fins lucrativos,MG,Mato Verde,2023,3,2.454,18,https://escolaead.com.br/faculdade/favenorte/
+2915,Faculdade Cidade de Patos de Minas,FPM,Faculdade,Privada sem fins lucrativos,MG,Patos de Minas,2023,3,2.367,37,https://escolaead.com.br/faculdade/fpm/
+2949,Faculdade do Baixo Parnaíba,FAP,Faculdade,Privada com fins lucrativos,MA,Chapadinha,2023,4,3.074,4,https://escolaead.com.br/faculdade/fap-2949/
+2950,Centro Universitário Fadergs,FADERGS,Centro Universitário,Privada com fins lucrativos,RS,Porto Alegre,2023,3,2.722,2165,https://escolaead.com.br/faculdade/fadergs/
+3012,Fajopa - Faculdade João Paulo Ii,FAJOPA,Faculdade,Privada sem fins lucrativos,SP,Marília,2023,3,2.887,191,https://escolaead.com.br/faculdade/fajopa/
+3020,Faculdade Santa Rita de Cássia,IFASC,Faculdade,Privada com fins lucrativos,GO,Itumbiara,2023,3,2.3,4,https://escolaead.com.br/faculdade/ifasc/
+3099,Faculdade Internacional da Paraíba,FPB,Faculdade,Privada com fins lucrativos,PB,João Pessoa,2023,3,2.461,482,https://escolaead.com.br/faculdade/fpb/
+3151,Universidade Comunitária da Região de Chapecó,UNOCHAPECÓ,Universidade,Privada sem fins lucrativos,SC,Chapecó,2023,4,3.319,532,https://escolaead.com.br/faculdade/unochapeco/
+3160,"Instituto Federal de Educação, Ciência e Tecnologia de Alagoas",IFAL,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,AL,Maceió,2023,3,2.749,923,https://escolaead.com.br/faculdade/ifal/
+3161,"Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano",IF Sertão,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,PE,Petrolina,2023,3,2.641,132,https://escolaead.com.br/faculdade/if-sertao/
+3162,"Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina",IFSC,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,SC,Florianópolis,2023,4,3.379,120,https://escolaead.com.br/faculdade/ifsc/
+3164,"Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",IFMT,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MT,Cuiabá,2023,3,2.076,1577,https://escolaead.com.br/faculdade/ifmt/
+3165,"Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro",IFTM,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MG,Uberaba,2023,4,3.022,296,https://escolaead.com.br/faculdade/iftm/
+3184,"Instituto Federal de Educação, Ciência e Tecnologia de Roraima",IFRR,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,RR,Boa Vista,2023,3,2.421,889,https://escolaead.com.br/faculdade/ifrr/
+3188,"Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais",IFNMG,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MG,Montes Claros,2023,3,2.901,974,https://escolaead.com.br/faculdade/ifnmg/
+3193,Faculdades Integradas dos Campos Gerais,CESCAGE,Faculdade,Privada com fins lucrativos,PR,Ponta Grossa,2023,3,2.614,1,https://escolaead.com.br/faculdade/cescage/
+3232,Fi - Faculdade Iguaçu,FI,Faculdade,Privada com fins lucrativos,PR,Capanema,2023,2,1.347,82,https://escolaead.com.br/faculdade/fi-faculdade-iguacu/
+3279,"Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais",IFSEMG,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MG,Juiz de Fora,2023,4,3.016,97,https://escolaead.com.br/faculdade/ifsemg/
+3294,Centro Universitário Faveni,UNIFAVENI,Centro Universitário,Privada com fins lucrativos,SP,Guarulhos,2023,3,2.296,14081,https://escolaead.com.br/faculdade/unifaveni/
+3303,Faculdade Invest de Ciências e Tecnologia,INVEST,Faculdade,Privada sem fins lucrativos,MT,Cuiabá,2023,3,2.261,425,https://escolaead.com.br/faculdade/invest/
+3333,Centro Universitário Uniftec,UNIFTEC,Centro Universitário,Privada com fins lucrativos,RS,Caxias do Sul,2023,3,2.82,4013,https://escolaead.com.br/faculdade/uniftec/
+3337,Faculdade de Tecnologia de Teresina,FACULDADE CET,Faculdade,Privada com fins lucrativos,PI,Teresina,2023,3,2.319,49,https://escolaead.com.br/faculdade/faculdade-cet/
+3339,Centro Universitário Ideau,UNIDEAU,Centro Universitário,Privada com fins lucrativos,RS,Getúlio Vargas,2023,3,2.652,773,https://escolaead.com.br/faculdade/unideau/
+3368,Centro Universitário do Sul de Minas,UNIS-MG,Centro Universitário,Privada sem fins lucrativos,MG,Varginha,2023,3,2.714,3537,https://escolaead.com.br/faculdade/unis-mg/
+3371,Centro Universitário de Patos de Minas,UNIPAM,Centro Universitário,Privada sem fins lucrativos,MG,Patos de Minas,2023,4,3.612,847,https://escolaead.com.br/faculdade/unipam/
+3372,Centro Universitário de Lavras,UNILAVRAS,Centro Universitário,Privada sem fins lucrativos,MG,Lavras,2023,4,3.341,808,https://escolaead.com.br/faculdade/unilavras/
+3375,Instituto de Ensino Superior Múltiplo,IESM,Faculdade,Privada com fins lucrativos,MA,Timon,2023,3,2.793,816,https://escolaead.com.br/faculdade/iesm/
+3376,Faculdade de Teologia Integrada,FATIN,Faculdade,Privada sem fins lucrativos,PE,Igarassu,2023,2,1.775,623,https://escolaead.com.br/faculdade/fatin/
+3388,Centro Universitário Paraíso,,Centro Universitário,Privada com fins lucrativos,CE,Juazeiro do Norte,2023,4,3.863,434,https://escolaead.com.br/faculdade/centro-universitario-paraiso/
+3396,Centro Universitário Ls,UNILS,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,4,3.0,16,https://escolaead.com.br/faculdade/unils/
+3397,"Faculdade Boas Novas de Ciências Teológicas, Sociais e Biotecnológicas",FBNCTSB,Faculdade,Privada sem fins lucrativos,AM,Manaus,2023,3,2.182,368,https://escolaead.com.br/faculdade/fbnctsb/
+3495,Faculdade Pinhalzinho,HORUS,Faculdade,Privada com fins lucrativos,SC,Pinhalzinho,2023,3,2.439,23,https://escolaead.com.br/faculdade/horus/
+3529,Centro Universitário Eurípedes de Marília,UNIVEM,Centro Universitário,Privada sem fins lucrativos,SP,Marília,2023,3,2.52,248,https://escolaead.com.br/faculdade/univem/
+3588,Centro Universitário Dom Pedro Ii,UNIDOMPEDRO,Centro Universitário,Privada com fins lucrativos,BA,Salvador,2023,3,2.125,977,https://escolaead.com.br/faculdade/unidompedro/
+3602,Centro Universitário Autônomo do Brasil,UNIBRASIL,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,4,3.235,1926,https://escolaead.com.br/faculdade/unibrasil/
+3607,Escola Superior Associada de Goiânia,ESUP,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,3,2.425,23,https://escolaead.com.br/faculdade/esup/
+3610,Centro Universitário Icesp,Unicesp,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,3,2.833,238,https://escolaead.com.br/faculdade/unicesp/
+3625,Faculdade do Complexo Educacional Santo André,FACESA,Faculdade,Privada com fins lucrativos,RN,Açu,2023,3,2.103,772,https://escolaead.com.br/faculdade/facesa-3625/
+3649,Centro Universitário Cidade Verde,UniCV,Centro Universitário,Privada com fins lucrativos,PR,Maringá,2023,3,2.45,43096,https://escolaead.com.br/faculdade/unicv/
+3657,Faculdade Única de Montes Claros,ÚNICA,Faculdade,Privada com fins lucrativos,MG,Montes Claros,2023,3,2.685,15,https://escolaead.com.br/faculdade/unica/
+3710,Escola Superior Nacional de Seguros,ESNS,,,RJ,Rio de Janeiro,,,,826,https://escolaead.com.br/faculdade/esns/
+3756,Faculdade Alfaunipac de Almenara,,Faculdade,Privada com fins lucrativos,MG,Almenara,2023,3,2.494,7218,https://escolaead.com.br/faculdade/faculdade-alfaunipac-de-almenara/
+3757,Faculdade Serra da Mesa,FASEM,Faculdade,Privada com fins lucrativos,GO,Uruaçu,2023,4,3.105,54,https://escolaead.com.br/faculdade/fasem/
+3770,Faculdade Teológica Batista de São Paulo,FTBSP,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.227,462,https://escolaead.com.br/faculdade/ftbsp/
+3797,Centro Universitário Guairacá,UNIGUAIRACÁ,Centro Universitário,Privada com fins lucrativos,PR,Guarapuava,2023,4,3.258,998,https://escolaead.com.br/faculdade/uniguairaca/
+3840,Centro Universitário Facvest,UNIFACVEST,Centro Universitário,Privada com fins lucrativos,SC,Lages,2023,4,3.013,41747,https://escolaead.com.br/faculdade/unifacvest/
+3849,Fundação Universidade Federal do Tocantins,UFT,Universidade,Pública Federal,TO,Palmas,2023,4,3.378,1145,https://escolaead.com.br/faculdade/uft/
+3854,Faculdade Ibra de Brasília,FACULDADE FABRAS,Faculdade,Privada com fins lucrativos,DF,Brasília,2023,2,1.837,268,https://escolaead.com.br/faculdade/faculdade-fabras/
+3862,Faculdade Luciano Feijão,FLF,Faculdade,Privada sem fins lucrativos,CE,Sobral,2023,4,3.399,108,https://escolaead.com.br/faculdade/flf/
+3867,Centro Universitário Mauá de Brasília,UNIMAUÁ,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,3,2.531,193,https://escolaead.com.br/faculdade/unimaua/
+3875,Centro Universitário da Fundação Educacional Guaxupé,UNIFEG,Centro Universitário,Privada sem fins lucrativos,MG,Guaxupé,2023,3,2.027,7,https://escolaead.com.br/faculdade/unifeg/
+3876,Faculdade Unyleya,,Faculdade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,4,3.109,7761,https://escolaead.com.br/faculdade/faculdade-unyleya/
+3933,Faculdade Método de São Paulo,FAMESP,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.383,424,https://escolaead.com.br/faculdade/famesp/
+3962,Centro Universitário Senai Cimatec,SENAI CIMATEC,Centro Universitário,Privada sem fins lucrativos,BA,Salvador,2023,5,4.054,75,https://escolaead.com.br/faculdade/senai-cimatec/
+3966,Centro Universitário de Caratinga,UNEC,Centro Universitário,Privada sem fins lucrativos,MG,Caratinga,2023,3,2.395,2902,https://escolaead.com.br/faculdade/unec/
+3983,Centro Universitário de Formiga,UNIFORMG,Centro Universitário,Privada sem fins lucrativos,MG,Formiga,2023,3,2.586,355,https://escolaead.com.br/faculdade/uniformg/
+3984,Fundação Universidade Federal do Vale do São Francisco,UNIVASF,Universidade,Pública Federal,PE,Petrolina,2023,4,3.498,1490,https://escolaead.com.br/faculdade/univasf/
+3985,Centro Universitário Senac,SENACSP,Centro Universitário,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.904,12033,https://escolaead.com.br/faculdade/senacsp/
+3986,Faculdade Instituto Superior de Educação do Paraná - Fainsep,FAINSEP,Faculdade,Privada sem fins lucrativos,PR,Maringá,2023,3,2.026,58,https://escolaead.com.br/faculdade/fainsep/
+3987,Centro Universitário Goyazes,UniGOYAZES,Centro Universitário,Privada com fins lucrativos,GO,Trindade,2023,3,2.472,582,https://escolaead.com.br/faculdade/unigoyazes/
+3998,Instituto Infnet Rio de Janeiro,INFNET,Faculdade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,3,2.845,1401,https://escolaead.com.br/faculdade/infnet/
+4016,Instituto Nacional de Educação de Surdos,INES,Faculdade,Pública Federal,RJ,Rio de Janeiro,2023,4,3.022,791,https://escolaead.com.br/faculdade/ines/
+4017,Centro Universitário Padre Anchieta,UNIANCHIETA,Centro Universitário,Privada com fins lucrativos,SP,Jundiaí,2023,4,3.109,3805,https://escolaead.com.br/faculdade/unianchieta/
+4077,Faculdade Qi Brasil,FAQI,Faculdade,Privada com fins lucrativos,RS,Gravataí,2023,3,2.743,2317,https://escolaead.com.br/faculdade/faqi/
+4086,Faculdade de Tecnologia Jardim,FATEJ,Faculdade,Privada com fins lucrativos,SP,Santo André,2023,3,2.169,531,https://escolaead.com.br/faculdade/fatej/
+4093,Centro Universitário de Tecnologia de Curitiba,UNIFATEC,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,3,2.713,918,https://escolaead.com.br/faculdade/unifatec/
+4098,"Instituto Federal de Educação, Ciência e Tecnologia Farroupilha",IFFarroupilha,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,RS,Santa Maria,2023,4,3.012,502,https://escolaead.com.br/faculdade/iffarroupilha/
+4123,Faculdade de Gestão e Inovação,FGI,Faculdade,Privada com fins lucrativos,GO,Jataí,2023,3,2.228,330,https://escolaead.com.br/faculdade/fgi/
+4150,Faculdade de Tecnologia de Piracicaba,FATEP,Faculdade,Privada com fins lucrativos,SP,Piracicaba,2023,3,2.358,16,https://escolaead.com.br/faculdade/fatep/
+4153,Centro Universitário Joaquim Nabuco de Recife,UNINABUCO RECIFE,Centro Universitário,Privada com fins lucrativos,PE,Recife,2023,3,2.29,14610,https://escolaead.com.br/faculdade/uninabuco-recife/
+4330,Faculdade Eficaz,EFICAZ,,,PR,Maringá,,,,159,https://escolaead.com.br/faculdade/eficaz/
+4358,"Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",IF SUL DE MINAS,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,MG,Pouso Alegre,2023,4,3.052,1449,https://escolaead.com.br/faculdade/if-sul-de-minas/
+4367,Faculdade Terra Nordeste,FATENE,Faculdade,Privada com fins lucrativos,CE,Caucaia,2023,3,2.867,117,https://escolaead.com.br/faculdade/fatene/
+4399,Faculdade de Balsas,UNIBALSAS,Faculdade,Privada com fins lucrativos,MA,Balsas,2023,5,4.266,10,https://escolaead.com.br/faculdade/unibalsas/
+4420,Centro Universitário Aeso - Barros Melo,Uniaeso,Centro Universitário,Privada com fins lucrativos,PE,Olinda,2023,3,2.283,3,https://escolaead.com.br/faculdade/uniaeso/
+4496,Faculdade de Tecnologia do Vale do Ivaí,FATEC-IVAI,Faculdade,Privada com fins lucrativos,PR,Ivaiporã,2023,3,2.325,174,https://escolaead.com.br/faculdade/fatec-ivai/
+4503,Universidade Federal do Recôncavo da Bahia,UFRB,Universidade,Pública Federal,BA,Cruz das Almas,2023,4,3.469,381,https://escolaead.com.br/faculdade/ufrb/
+4504,Fundação Universidade Federal da Grande Dourados,UFGD,Universidade,Pública Federal,MS,Dourados,2023,4,3.648,322,https://escolaead.com.br/faculdade/ufgd/
+4522,Centro Universitário Católico Salesiano Auxilium,UNISALESIANO,Centro Universitário,Privada sem fins lucrativos,SP,Lins,2023,4,3.687,11,https://escolaead.com.br/faculdade/unisalesiano/
+4594,Faculdade Católica de Rondonia,FCR,Faculdade,Privada sem fins lucrativos,RO,Porto Velho,2023,3,2.816,11,https://escolaead.com.br/faculdade/fcr/
+4597,Faculdade Futura,,Faculdade,Privada sem fins lucrativos,SP,Votuporanga,2023,3,2.129,894,https://escolaead.com.br/faculdade/faculdade-futura/
+4610,Faculdade de Tecnologia Assessoritec,,,,SC,Joinville,,,,184,https://escolaead.com.br/faculdade/faculdade-de-tecnologia-assessoritec/
+4613,Centro Universitário Faema,UNIFAEMA,Centro Universitário,Privada com fins lucrativos,RO,Ariquemes,2023,3,2.379,133,https://escolaead.com.br/faculdade/unifaema/
+4661,Faculdade Unibf,,Faculdade,Privada com fins lucrativos,PR,Paraíso do Norte,2023,2,1.722,2313,https://escolaead.com.br/faculdade/faculdade-unibf/
+4699,Faculdade Noroeste,FAN,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,3,2.534,162,https://escolaead.com.br/faculdade/fan/
+4702,Centro Universitário Brasileiro,UNIBRA,Centro Universitário,Privada com fins lucrativos,PE,Recife,2023,4,3.582,123,https://escolaead.com.br/faculdade/unibra/
+4724,Faculdade de Ciências Humanas do Estado de São Paulo,FACIC,Faculdade,Privada sem fins lucrativos,SP,Cruzeiro,2023,3,2.548,618,https://escolaead.com.br/faculdade/facic/
+4731,Faculdade Messianica,,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.922,35,https://escolaead.com.br/faculdade/faculdade-messianica/
+4751,Centro Universitário Unifatecie,UNIFATECIE,Centro Universitário,Privada com fins lucrativos,PR,Paranavaí,2023,3,2.737,81878,https://escolaead.com.br/faculdade/unifatecie/
+4785,Instituto Federal de Educação Ciência e Tecnologia de Rondônia,IFRO,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,RO,Porto Velho,2023,3,2.773,1994,https://escolaead.com.br/faculdade/ifro/
+4786,"Instituto Federal de Educação, Ciência e Tecnologia do Tocantins",IFTO,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,TO,Palmas,2023,3,2.502,703,https://escolaead.com.br/faculdade/ifto/
+4821,Faculdade Prominas de Montes Claros,PROMINAS,,,MG,Montes Claros,,,,308,https://escolaead.com.br/faculdade/prominas/
+4889,Faculdade Conectada Faconnect,FACONNECT,Faculdade,Privada com fins lucrativos,SP,Conchas,2023,3,2.638,556,https://escolaead.com.br/faculdade/faconnect/
+4902,Faculdade Batista Pioneira,,,,RS,Ijuí,,,,129,https://escolaead.com.br/faculdade/faculdade-batista-pioneira/
+4910,Faculdade do Trabalho,FATRA,Faculdade,Privada com fins lucrativos,MG,Uberlândia,2023,3,2.131,19,https://escolaead.com.br/faculdade/fatra/
+4922,Faculdade Integrada das Cataratas Ejovem,eJOVEM,Faculdade,Privada com fins lucrativos,PR,Foz do Iguaçu,2023,3,2.751,27,https://escolaead.com.br/faculdade/ejovem/
+4962,Centro Universitário de Sete Lagoas,UNIFEMM,Centro Universitário,Privada sem fins lucrativos,MG,Sete Lagoas,2023,3,2.718,83,https://escolaead.com.br/faculdade/unifemm/
+4969,Centro Universitário Itop,UNITOP,Centro Universitário,Privada com fins lucrativos,TO,Palmas,2023,3,2.037,231,https://escolaead.com.br/faculdade/unitop/
+4983,Faculdade Ibra de Tecnologia,FACULDADE FITEC,Faculdade,Privada com fins lucrativos,SP,São José dos Campos,2023,3,2.409,51,https://escolaead.com.br/faculdade/faculdade-fitec/
+4995,Faculdade Educamais,EDUCA+,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.276,153,https://escolaead.com.br/faculdade/educa/
+5025,Faculdade Unina,,Faculdade,Privada com fins lucrativos,PR,Curitiba,2023,3,2.418,9511,https://escolaead.com.br/faculdade/faculdade-unina/
+5036,"Instituto Federal de Educação, Ciência e Tecnologia Catarinense",IF Catarinense,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,SC,Blumenau,2023,4,3.41,91,https://escolaead.com.br/faculdade/if-catarinense/
+5048,Faculdade de Teologia de São Paulo da Igreja Presbiteriana Independente do Brasil,,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.698,259,https://escolaead.com.br/faculdade/faculdade-de-teologia-de-sao-paulo-da-igreja-presbiteriana-independente-do-brasil/
+5077,Universidade Estadual de Roraima,UERR,Universidade,Pública Estadual,RR,Boa Vista,2023,4,2.999,392,https://escolaead.com.br/faculdade/uerr/
+5105,Centro Universitário Internacional Signorelli,UNISIGNORELLI,Faculdade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,2,1.901,65,https://escolaead.com.br/faculdade/unisignorelli/
+5215,Centro Universitário Padre Albino,,Centro Universitário,Privada sem fins lucrativos,SP,Catanduva,2023,4,3.567,289,https://escolaead.com.br/faculdade/centro-universitario-padre-albino/
+5242,Universidade Estadual de Alagoas - Uneal,UNEAL,Universidade,Pública Estadual,AL,Arapiraca,2023,3,2.239,247,https://escolaead.com.br/faculdade/uneal/
+5312,Centro Universitário Unifaat,UNIFAAT,Centro Universitário,Privada com fins lucrativos,SP,Atibaia,2023,3,2.514,147,https://escolaead.com.br/faculdade/unifaat/
+5322,Fundação Universidade Federal do Pampa - Unipampa,UNIPAMPA,Universidade,Pública Federal,RS,Bagé,2023,4,3.475,1354,https://escolaead.com.br/faculdade/unipampa/
+5370,Centro Universitário Doctum de Teófilo Otoni,UNIDOCTUM,Centro Universitário,Privada sem fins lucrativos,MG,Teófilo Otoni,2023,3,2.379,5727,https://escolaead.com.br/faculdade/unidoctum/
+5387,Faculdade Impacta,IMPACTA,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.018,4331,https://escolaead.com.br/faculdade/impacta/
+5403,Centro Universitário Opet,Uniopet,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,3,2.815,2875,https://escolaead.com.br/faculdade/uniopet/
+5439,Centro Universitário do Planalto Central Apparecido dos Santos,UNICEPLAC,Centro Universitário,Privada com fins lucrativos,DF,Brasília,2023,4,3.43,616,https://escolaead.com.br/faculdade/uniceplac/
+5511,Centro Universitário Campo Real,,Centro Universitário,Privada com fins lucrativos,PR,Guarapuava,2023,4,3.253,1270,https://escolaead.com.br/faculdade/centro-universitario-campo-real/
+5520,Faculdade Cathedral,FACES,Faculdade,Privada com fins lucrativos,RR,Boa Vista,2023,3,2.551,107,https://escolaead.com.br/faculdade/faces/
+5600,Faculdades Integradas São Judas Tadeu,SJT,Faculdade,Privada sem fins lucrativos,RS,Porto Alegre,2023,3,2.63,3,https://escolaead.com.br/faculdade/sjt/
+5669,Centro Universitário Etep,,Centro Universitário,Privada com fins lucrativos,SP,São José dos Campos,2023,,,176,https://escolaead.com.br/faculdade/centro-universitario-etep/
+10058,Faculdade da Fraternidade de Valença,FFV,,,BA,Valença,,,,7,https://escolaead.com.br/faculdade/ffv/
+10613,Faculdade Fasup,FASUP,Faculdade,Privada sem fins lucrativos,PE,Paulista,2023,2,1.5,26,https://escolaead.com.br/faculdade/fasup/
+10836,Faculdade União Araruama de Ensino S/s Ltda.,FAC-UNILAGOS,Faculdade,Privada com fins lucrativos,RJ,Araruama,2023,4,3.167,68,https://escolaead.com.br/faculdade/fac-unilagos/
+11818,Faculdade Inspirar,Inspirar,Faculdade,Privada com fins lucrativos,PR,Curitiba,2023,3,2.677,35,https://escolaead.com.br/faculdade/inspirar/
+11841,Faculdade Evolução Alto Oeste Potiguar,FACEP,Faculdade,Privada com fins lucrativos,RN,Pau dos Ferros,2023,3,2.617,63,https://escolaead.com.br/faculdade/facep/
+12430,Faculdade Metropolitana São Carlos Bji,FAMESC-BJI,Faculdade,Privada com fins lucrativos,RJ,Bom Jesus do Itabapoana,2023,3,2.684,171,https://escolaead.com.br/faculdade/famesc-bji/
+12522,Faculdade Mogiana do Estado de São Paulo,FMG,Faculdade,Privada sem fins lucrativos,SP,Mogi Guaçu,2023,3,2.896,19,https://escolaead.com.br/faculdade/fmg/
+12620,Faculdade Sete Lagoas,FACSETE,Faculdade,Privada com fins lucrativos,MG,Sete Lagoas,2023,4,3.196,85,https://escolaead.com.br/faculdade/facsete/
+12723,Faculdade Finaci,FINACI,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,2,1.89,246,https://escolaead.com.br/faculdade/finaci/
+12748,"Fetac - Faculdade de Educação, Tecnologia e Administração de Caarapó",FETAC,Faculdade,Privada com fins lucrativos,MS,Caarapó,2023,3,2.115,160,https://escolaead.com.br/faculdade/fetac/
+12754,Faculdade Cristã de Curitiba,FCC,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,3,2.332,194,https://escolaead.com.br/faculdade/fcc/
+12817,Faculdade Imesp Monitor,IMESP,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.18,11,https://escolaead.com.br/faculdade/imesp/
+12899,Faculdade Ibra de Minas Gerais,FACULDADE FIBMG,Faculdade,Privada com fins lucrativos,MG,Ipatinga,2023,2,1.318,6,https://escolaead.com.br/faculdade/faculdade-fibmg/
+12916,Ipog - Instituto de Pós-graduação & Graduação,IPOG,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,4,3.121,874,https://escolaead.com.br/faculdade/ipog/
+12928,Faculdade Cgesp Goiania,FAC CGESP,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,3,2.727,53,https://escolaead.com.br/faculdade/fac-cgesp/
+13073,Faculdade de Tecnologia Aerotd,AEROTD,,,SC,Florianópolis,,,,174,https://escolaead.com.br/faculdade/aerotd/
+13631,"Faculdade de Ciências, Educação, Saúde, Pesquisa e Gestão",FSF,Faculdade,Privada com fins lucrativos,RJ,São Fidélis,2023,3,2.063,752,https://escolaead.com.br/faculdade/fsf/
+13643,Faculdades Evangélicas Integradas Cantares de Salomão,FEICS,,,MT,Cuiabá,,,,47,https://escolaead.com.br/faculdade/feics/
+13663,Faculdade Iseib de Betim,FISBE,Faculdade,Privada com fins lucrativos,MG,Betim,2023,3,2.232,750,https://escolaead.com.br/faculdade/fisbe/
+13716,Faculdade de Tecnologia Gap,GAP,Faculdade,Privada com fins lucrativos,GO,Anápolis,2023,3,2.719,181,https://escolaead.com.br/faculdade/gap/
+13749,Faculdade Educacional Araucária,Facear,Faculdade,Privada com fins lucrativos,PR,,2023,3,2.302,,https://escolaead.com.br/faculdade/facear/
+13805,Faculdade Adventista da Amazônia,FAAMA,Faculdade,Privada sem fins lucrativos,PA,Benevides,2023,3,2.814,47,https://escolaead.com.br/faculdade/faama/
+13812,Escola Superior Aberta do Brasil,ESAB,Faculdade,Privada com fins lucrativos,ES,,2023,3,2.767,,https://escolaead.com.br/faculdade/esab/
+13897,Faculdade Laboro,Laboro,Faculdade,Privada com fins lucrativos,MA,São Luís,2023,3,2.163,408,https://escolaead.com.br/faculdade/laboro/
+14097,Faculdade Refidim,Refidim,Faculdade,Privada sem fins lucrativos,SC,Joinville,2023,4,3.365,256,https://escolaead.com.br/faculdade/refidim/
+14194,Fatec - Faculdade de Teologia e Ciências de Votuporanga,FATEC,,,SP,Votuporanga,,,,155,https://escolaead.com.br/faculdade/fatec/
+14403,Centro Universitário do Paraná,UNIPA,Centro Universitário,Privada com fins lucrativos,PR,Curitiba,2023,3,2.776,52,https://escolaead.com.br/faculdade/unipa/
+14408,"Instituto Federal de Educação, Ciencia e Tecnologia de Brasilia",IFB,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,DF,Brasília,2023,4,3.098,209,https://escolaead.com.br/faculdade/ifb/
+14622,Faculdade Uniftb,,,,SE,Tobias Barreto,,,,59,https://escolaead.com.br/faculdade/faculdade-uniftb/
+14869,Faculdade Faipe,,Faculdade,Privada com fins lucrativos,MT,Cuiabá,2023,3,2.88,6,https://escolaead.com.br/faculdade/faculdade-faipe/
+14951,Faculdade Feitep,FEITEP,Faculdade,Privada com fins lucrativos,PR,Maringá,2023,4,3.467,213,https://escolaead.com.br/faculdade/feitep/
+15015,Universidade Estadual do Norte do Paraná,UENP,Universidade,Pública Estadual,PR,Jacarezinho,2023,4,3.083,104,https://escolaead.com.br/faculdade/uenp/
+15032,Universidade Alto Vale do Rio do Peixe,UNIARP,Universidade,Privada sem fins lucrativos,SC,Caçador,2023,4,3.288,466,https://escolaead.com.br/faculdade/uniarp/
+15079,Faculdade Master de Parauapebas - Famap,FAMAP,Faculdade,Privada com fins lucrativos,PA,Parauapebas,2023,,,27,https://escolaead.com.br/faculdade/famap/
+15133,Faculdade Jardins,FACJARDINS,Faculdade,Privada com fins lucrativos,SE,Aracaju,2023,3,2.556,1712,https://escolaead.com.br/faculdade/facjardins/
+15236,Faculdade de Tecnologia Alcides Maya,AMTEC,Faculdade,Privada com fins lucrativos,RS,Porto Alegre,2023,3,2.177,20,https://escolaead.com.br/faculdade/amtec/
+15382,Faculdade Ajes,AJES,Faculdade,Privada com fins lucrativos,MT,Juína,2023,,,1152,https://escolaead.com.br/faculdade/ajes/
+15401,Faculdade Fipecafi,FIPECAFI,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.752,1022,https://escolaead.com.br/faculdade/fipecafi/
+15450,Faculdade Única de Ipatinga,FUNIP,Faculdade,Privada com fins lucrativos,MG,Ipatinga,2023,3,2.1,12119,https://escolaead.com.br/faculdade/funip/
+15452,Centro Universitário Una de Bom Despacho,UNA,Centro Universitário,Privada com fins lucrativos,MG,Bom Despacho,2023,3,2.412,31,https://escolaead.com.br/faculdade/una-15452/
+15497,Universidade da Integração Internacional da Lusofonia Afro-brasileira,UNILAB,Universidade,Pública Federal,CE,Redenção,2023,4,3.529,271,https://escolaead.com.br/faculdade/unilab/
+15522,"Instituto Federal de Educação, Ciência e Tecnologia do Amapá",IFAP,"Instituto Federal de Educação, Ciência e Tecnologia",Pública Federal,AP,Macapá,2023,3,2.376,185,https://escolaead.com.br/faculdade/ifap/
+15859,Faculdade Católica Paulista,FACAP,Faculdade,Privada sem fins lucrativos,SP,Marília,2023,3,2.536,10121,https://escolaead.com.br/faculdade/facap/
+15894,Sobresp - Faculdade de Ciências da Saúde,SOBRESP,Faculdade,Privada com fins lucrativos,RS,Santa Maria,2023,3,2.669,182,https://escolaead.com.br/faculdade/sobresp/
+15922,Faculdade Fabad,FABAD,Faculdade,Privada sem fins lucrativos,SP,Pindamonhangaba,2023,2,1.67,419,https://escolaead.com.br/faculdade/fabad/
+15980,Fg Faculdade Global,FG,Faculdade,Privada com fins lucrativos,RS,Porto Alegre,2023,3,2.296,26,https://escolaead.com.br/faculdade/fg-faculdade-global/
+16543,Faculdade Metropolitana do Estado de São Paulo,FAMEESP,Faculdade,Privada com fins lucrativos,SP,Ribeirão Preto,2023,4,3.033,6861,https://escolaead.com.br/faculdade/fameesp/
+16628,Faculdade Anasps,FANASPS,,,DF,Brasília,,,,468,https://escolaead.com.br/faculdade/fanasps/
+16725,Faculdade de Educacao e Tecnologia do para,FAETE,,,PA,Abaetetuba,,,,55,https://escolaead.com.br/faculdade/faete/
+16864,Faculdade Cultura Inglesa,FCI,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,4,3.452,63,https://escolaead.com.br/faculdade/fci/
+16898,Faculdade de Educação e Tecnologia da Amazônia,FAM,Faculdade,Privada com fins lucrativos,PA,Abaetetuba,2023,2,1.706,36,https://escolaead.com.br/faculdade/fam-16898/
+16934,Faculdade Méliès,MÉLIÈS,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,,,474,https://escolaead.com.br/faculdade/melies/
+17115,Faculdade Três Marias,FTM,Faculdade,Privada com fins lucrativos,PB,João Pessoa,2023,3,2.289,5101,https://escolaead.com.br/faculdade/ftm/
+17200,Faculdade Brasileira de Tributação,FBT,,,RS,Porto Alegre,,,,68,https://escolaead.com.br/faculdade/fbt/
+17348,Faculdade Alis de Itabirito,,Faculdade,Privada sem fins lucrativos,MG,Itabirito,2023,3,2.889,361,https://escolaead.com.br/faculdade/faculdade-alis-de-itabirito/
+17352,Faculdade de Educação Memorial Adelaide Franco,FEMAF,Faculdade,Privada com fins lucrativos,MA,Pedreiras,2023,2,1.719,221,https://escolaead.com.br/faculdade/femaf/
+17355,Faculdade de Educação em Ciências da Saúde,FECS,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.192,56,https://escolaead.com.br/faculdade/fecs/
+17394,Faculdade 05 de Julho,F5,Faculdade,Comunitária/Confessional,CE,Sobral,2023,4,3.486,22,https://escolaead.com.br/faculdade/faculdade-05-de-julho/
+17401,Faculdade de Tecnologia Cna,FATECNA,Faculdade,Privada sem fins lucrativos,DF,Brasília,2023,3,2.748,1144,https://escolaead.com.br/faculdade/fatecna/
+17403,Faculdade Ari de Sá,FAS,Faculdade,Privada com fins lucrativos,CE,Fortaleza,2023,4,3.223,306,https://escolaead.com.br/faculdade/fas/
+17420,Faculdade Cesumar de Ponta Grossa,FAC-CESUMAR,Faculdade,Privada com fins lucrativos,PR,Ponta Grossa,2023,4,3.184,7,https://escolaead.com.br/faculdade/fac-cesumar/
+17460,Faculdade Profissional,FAPRO,,,PR,Curitiba,,,,155,https://escolaead.com.br/faculdade/fapro/
+17590,Faculdade Isae Brasil,ISAE,Faculdade,Privada sem fins lucrativos,PR,Curitiba,2023,,,180,https://escolaead.com.br/faculdade/isae/
+17608,Faculdade de Educação Paulistana,FAEP,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.096,41,https://escolaead.com.br/faculdade/faep/
+17628,Faculdade do Maciço do Baturité,FMB,Faculdade,Privada com fins lucrativos,CE,Baturité,2023,3,2.083,3535,https://escolaead.com.br/faculdade/fmb/
+17854,Faculdade Capital Federal,FECAF,Faculdade,Privada com fins lucrativos,SP,Taboão da Serra,2023,4,3.007,27081,https://escolaead.com.br/faculdade/fecaf/
+18009,Faculdade Bssp,,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,2,1.484,6,https://escolaead.com.br/faculdade/faculdade-bssp/
+18035,Escola Brasileira de Medicina Chinesa,EBRAMEC,,,SP,São Paulo,,,,8,https://escolaead.com.br/faculdade/ebramec/
+18165,Fundação Universidade Virtual do Estado de São Paulo,UNIVESP,Universidade,Pública Estadual,SP,São Paulo,2023,3,2.631,69717,https://escolaead.com.br/faculdade/univesp/
+18253,Faculdade Vale do Aço,FAVALE,Faculdade,Privada com fins lucrativos,MA,Açailândia,2023,3,2.056,14,https://escolaead.com.br/faculdade/favale/
+18288,Faculdade Latino-americana,FLAM,Faculdade,Privada sem fins lucrativos,SP,Arujá,2023,4,3.099,73,https://escolaead.com.br/faculdade/flam/
+18463,Faculdade Unifahe,,,,MS,Mundo Novo,,,,1148,https://escolaead.com.br/faculdade/faculdade-unifahe/
+18637,Faculdade Imes,IMES,,,MG,Governador Valadares,,,,3610,https://escolaead.com.br/faculdade/imes/
+18667,Faculdade Santo Antônio,FSA,Faculdade,Privada com fins lucrativos,SP,Caçapava,2023,3,2.277,178,https://escolaead.com.br/faculdade/fsa/
+18681,Faculdade Verbo Educacional,VERBOEDU,,,RS,Porto Alegre,,,,63,https://escolaead.com.br/faculdade/verboedu/
+18711,Faculdade Inova Mais de São Paulo,FIMSP,,,SP,São Paulo,,,,20,https://escolaead.com.br/faculdade/fimsp/
+18751,Faculdade Malta,FACMA,,,PI,Teresina,,,,5259,https://escolaead.com.br/faculdade/facma/
+18759,Universidade Federal do Cariri,UFCA,Universidade,Pública Federal,CE,Juazeiro do Norte,2023,4,3.336,501,https://escolaead.com.br/faculdade/ufca/
+18896,Soberana Faculdade de Saúde de Petrolina,SOBERANA,Faculdade,Privada com fins lucrativos,PE,Petrolina,2023,3,2.3,17,https://escolaead.com.br/faculdade/soberana/
+18952,Faculdade Famart,,Faculdade,Privada com fins lucrativos,MG,Itaúna,2023,3,2.656,1284,https://escolaead.com.br/faculdade/faculdade-famart/
+18978,Faculdade Rebouças de Campina Grande,FRCG,Faculdade,Privada com fins lucrativos,PB,Campina Grande,2023,2,1.769,190,https://escolaead.com.br/faculdade/frcg/
+19207,Faculdade Supremo,Supremo,,,MG,Belo Horizonte,,,,4,https://escolaead.com.br/faculdade/supremo/
+19251,Faculdade Pólis Civitas,,,,PR,Curitiba,,,,18,https://escolaead.com.br/faculdade/faculdade-polis-civitas/
+19281,Faculdade Atame,ATAME,,,DF,Brasília,,,,28,https://escolaead.com.br/faculdade/atame/
+19327,Faculdade Cesar,FCE,Faculdade,Privada sem fins lucrativos,PE,Recife,2023,5,4.074,227,https://escolaead.com.br/faculdade/fce-19327/
+19512,Centro Universitário Imepac - Araguari,,Centro Universitário,Privada com fins lucrativos,MG,Araguari,2023,4,3.438,0,https://escolaead.com.br/faculdade/centro-universitario-imepac-araguari/
+19563,Faculdade Umfg,UMFG,Faculdade,Privada com fins lucrativos,PR,Cianorte,2023,3,2.375,60,https://escolaead.com.br/faculdade/umfg/
+19586,Faculdade Unità,UNITÀ,Faculdade,Privada com fins lucrativos,SP,Campinas,2023,3,2.263,6,https://escolaead.com.br/faculdade/unita/
+19597,Faculdade Via Sapiens,FVS,Faculdade,Privada sem fins lucrativos,CE,Tianguá,2023,3,2.01,232,https://escolaead.com.br/faculdade/fvs/
+19635,Faculdade de Ensino Superior Pelegrino Cipriani,FASPEC,,,MT,Cuiabá,,,,177,https://escolaead.com.br/faculdade/faspec/
+19670,Faculdade de Ciências da Saúde Moinhos de Vento,FACSMV,Faculdade,Privada sem fins lucrativos,RS,Porto Alegre,2023,4,3.02,103,https://escolaead.com.br/faculdade/facsmv/
+19727,Faculdade Republicana,,,,DF,Brasília,,,,11,https://escolaead.com.br/faculdade/faculdade-republicana/
+19859,Faculdade Unifametro Cascavel,,,,CE,Cascavel,,,,3,https://escolaead.com.br/faculdade/faculdade-unifametro-cascavel/
+19909,Faculdade Ictq/pge,ICTQ/PGE,,,GO,Anápolis,,,,72,https://escolaead.com.br/faculdade/ictq-pge/
+19943,Faculdade Sapiens,SAPIENS,Faculdade,Privada com fins lucrativos,RO,Porto Velho,2023,3,2.46,30,https://escolaead.com.br/faculdade/sapiens/
+20053,Faculdade Unimed,,Faculdade,Privada sem fins lucrativos,MG,Belo Horizonte,2023,3,2.478,120,https://escolaead.com.br/faculdade/faculdade-unimed/
+20321,Faculdade Impacto,,,,AL,Maceió,,,,34,https://escolaead.com.br/faculdade/faculdade-impacto/
+20322,Escola de Ensino Superior do Agreste Paraibano,EESAP,Faculdade,Privada com fins lucrativos,PB,Guarabira,2023,3,2.319,11,https://escolaead.com.br/faculdade/eesap/
+20340,Faculdade Paulista de Ciências da Saúde,FPCS,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,,,35,https://escolaead.com.br/faculdade/fpcs/
+20455,Faculdade de Tecnologia Avançada,FAC BSSP,Faculdade,Privada com fins lucrativos,GO,Anápolis,2023,,,10,https://escolaead.com.br/faculdade/fac-bssp/
+20541,Faculdade Unise,,Faculdade,Privada com fins lucrativos,PR,Campo Largo,2023,3,2.669,89,https://escolaead.com.br/faculdade/faculdade-unise/
+20570,Faculdade Alpha,Alpha,Faculdade,Privada com fins lucrativos,PE,Recife,2023,3,2.424,68,https://escolaead.com.br/faculdade/alpha/
+20607,Faculdade de Tecnologia e Ciências - Ftc Petrolina,FTC Petrolina,Faculdade,Privada com fins lucrativos,PE,Petrolina,2023,4,3.371,10,https://escolaead.com.br/faculdade/ftc-petrolina/
+21112,Faculdade Xp Educação - Igti,XPE,,,MG,Belo Horizonte,,,,422,https://escolaead.com.br/faculdade/xpe/
+21200,Faculdade Ismd,ISMD,Faculdade,Privada com fins lucrativos,MG,Belo Horizonte,2023,3,2.277,32,https://escolaead.com.br/faculdade/ismd/
+21224,Faculdade Internacional Cidade Viva,FICV,Faculdade,Privada sem fins lucrativos,PB,João Pessoa,2023,3,2.256,343,https://escolaead.com.br/faculdade/ficv/
+21321,Faculdade Sensu,FAS,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,2,1.498,318,https://escolaead.com.br/faculdade/fas-21321/
+21412,Faculdade Uniguaçu Foz,Multiversa,,,PR,Foz do Iguaçu,,,,2,https://escolaead.com.br/faculdade/multiversa/
+21426,Faculdade Novoeste,NOVOESTE,Faculdade,Privada com fins lucrativos,MS,Campo Grande,2023,3,2.885,16,https://escolaead.com.br/faculdade/novoeste/
+21431,Faculdade Ibeco,IBECO,,,SP,São Paulo,,,,19,https://escolaead.com.br/faculdade/ibeco/
+21502,Faculdades Integradas Potencial,FIP,Faculdade,Privada sem fins lucrativos,SP,Cotia,2023,3,2.907,9,https://escolaead.com.br/faculdade/fip-21502/
+21577,Faculdade Focus,Focus,,,PR,Cascavel,,,,1978,https://escolaead.com.br/faculdade/focus/
+21631,Faculdade Supremo Redentor,FACSUR,Faculdade,Privada com fins lucrativos,MA,Pinheiro,2023,3,2.319,162,https://escolaead.com.br/faculdade/facsur/
+21672,Faculdade Cerrado,FACE,Faculdade,Privada com fins lucrativos,DF,Brasília,2023,2,1.778,1,https://escolaead.com.br/faculdade/face/
+21757,Fasul Educacional Ead,FASUL EDUCACIONAL,,,MG,São Lourenço,,,,2048,https://escolaead.com.br/faculdade/fasul-educacional/
+21814,"Instituto de Pesquisas, Ensino e Gestão em Saúde",IPGS,,,RS,Porto Alegre,,,,13,https://escolaead.com.br/faculdade/ipgs/
+21826,Faculdade Sebrae,,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,5,4.156,71,https://escolaead.com.br/faculdade/faculdade-sebrae/
+21872,Faculdade Cenbrap,CENBRAP,Faculdade,Privada com fins lucrativos,GO,Goiânia,2023,4,3.307,27,https://escolaead.com.br/faculdade/cenbrap/
+21873,Faculdade Tecnológica Falcão,FTF,,,GO,Goiânia,,,,47,https://escolaead.com.br/faculdade/ftf/
+21888,Faculdade Rehagro,Rehagro,,,MG,Belo Horizonte,,,,61,https://escolaead.com.br/faculdade/rehagro/
+21921,Faculdade de Ensino Superior de Parnaíba,FAESPA,,,PI,Parnaíba,,,,186,https://escolaead.com.br/faculdade/faespa/
+21928,Faculdade Grau S Ensino Superior,GRAU,,,PE,Recife,,,,474,https://escolaead.com.br/faculdade/grau/
+21940,Faculdade Phorte de Educação e Tecnologia,,Faculdade,Privada sem fins lucrativos,SP,São Paulo,2023,3,2.436,215,https://escolaead.com.br/faculdade/faculdade-phorte-de-educacao-e-tecnologia/
+21949,Instituto de Educacao Superior Latinoamericano,SIGLA IESLA,Faculdade,Privada sem fins lucrativos,MG,Belo Horizonte,2023,3,2.258,3,https://escolaead.com.br/faculdade/sigla-iesla/
+21998,Faculdade Pan-americana de Administração e Direito,FAPAD,,,PR,Curitiba,,,,14,https://escolaead.com.br/faculdade/fapad/
+21999,Faculdade Prime,Faprime,,,MS,Campo Grande,,,,54,https://escolaead.com.br/faculdade/faprime/
+22017,Faculdade Nossa Senhora Aparecida,FNSA,,,GO,Luziânia,,,,21,https://escolaead.com.br/faculdade/fnsa/
+22084,Faculdade Facuminas de Pós-graduação Ead,FACUMINAS EAD,,,SP,Guarulhos,,,,81,https://escolaead.com.br/faculdade/facuminas-ead/
+22089,Faculdade Insted,,Faculdade,Privada sem fins lucrativos,MS,Campo Grande,2023,3,2.64,202,https://escolaead.com.br/faculdade/faculdade-insted/
+22248,Faculdade Sucesso,FACSU,,,PB,São Bento,,,,1903,https://escolaead.com.br/faculdade/facsu/
+22266,Instituto de Desenvolvimento Tecnológico da Fgv,FGV/IDT,Faculdade,Privada sem fins lucrativos,RJ,Rio de Janeiro,2023,5,4.112,1754,https://escolaead.com.br/faculdade/fgv-idt/
+22326,Faculdade Brasília,FBr,,,DF,Brasília,,,,81,https://escolaead.com.br/faculdade/fbr/
+22437,Faculdade da Amazônia Legal,FAMA,,,MT,Colíder,,,,2,https://escolaead.com.br/faculdade/fama/
+22441,Faculdade Ensin.e,ENSIN.E,,,MG,Juiz de Fora,,,,42,https://escolaead.com.br/faculdade/ensin-e/
+22453,Faculdade Uníntese,,,,RS,Santo Ângelo,,,,2102,https://escolaead.com.br/faculdade/faculdade-unintese/
+22455,Fgw - Faculdade de Gestão Woli,WOLI,Faculdade,Privada com fins lucrativos,MG,Araxá,2023,3,2.726,49,https://escolaead.com.br/faculdade/woli/
+22456,Faculdade Realiza,,Faculdade,Privada com fins lucrativos,GO,Aparecida de Goiânia,2023,2,1.271,1019,https://escolaead.com.br/faculdade/faculdade-realiza/
+22463,Faculdade Impacto de Porangatu,FIP,Faculdade,Privada com fins lucrativos,GO,Porangatu,2023,2,1.769,689,https://escolaead.com.br/faculdade/fip/
+22533,Faculdade Norte-sul,FANS,,,SC,Rio do Sul,,,,66,https://escolaead.com.br/faculdade/fans/
+22578,Faculdade Censupeg,,Faculdade,Privada com fins lucrativos,SC,Joinville,2023,3,2.407,4999,https://escolaead.com.br/faculdade/faculdade-censupeg/
+22592,Faculdades Integradas da América do Sul,FAC INTEGRA,Faculdade,Privada com fins lucrativos,GO,Caldas Novas,2023,3,2.26,18,https://escolaead.com.br/faculdade/fac-integra/
+22627,Faculdade Abrange Abc,FABRANGE,,,SP,São Bernardo do Campo,,,,193,https://escolaead.com.br/faculdade/fabrange/
+22650,Faculdade do Centro Educacional Interdisciplinar do Brasil,FACEIB,,,MT,Cuiabá,,,,252,https://escolaead.com.br/faculdade/faceib/
+22660,Faculdade Unypublica,,,,PR,Curitiba,,,,111,https://escolaead.com.br/faculdade/faculdade-unypublica/
+22748,Faculdades Famep,FAMEP,,,PI,São Pedro do Piauí,,,,30,https://escolaead.com.br/faculdade/famep/
+22771,Faculdade Cristo Rei,FACCREI,,,PR,Cornélio Procópio,,,,41,https://escolaead.com.br/faculdade/faccrei/
+22814,Faculdade Auden Educacional,FAED,,,SP,São Paulo,,,,3204,https://escolaead.com.br/faculdade/faed/
+22862,Franklincovey Business School,FCBS,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,5,4.087,22,https://escolaead.com.br/faculdade/fcbs/
+22866,Faculdade Associada Brasil - Ead,,,,SP,São Paulo,,,,175,https://escolaead.com.br/faculdade/faculdade-associada-brasil-ead/
+22911,Faculdade do Sertão Central Ead,FASEC EAD,,,CE,Milhã,,,,424,https://escolaead.com.br/faculdade/fasec-ead/
+22932,Faculdade Unifamec,FAMEC,,,CE,Crato,,,,9,https://escolaead.com.br/faculdade/famec/
+22966,Faculdade Instituto Brasileiro de Ensino,FACIBE,,,MG,Belo Horizonte,,,,90,https://escolaead.com.br/faculdade/facibe/
+22985,Faculdade Trilógica Nossa Senhora de Todos Os Povos,FATRI EAD,,,SP,São Paulo,,,,343,https://escolaead.com.br/faculdade/fatri-ead/
+23012,Faculdade Liber de Porangatu,FacLiber,,,GO,Porangatu,,,,47,https://escolaead.com.br/faculdade/facliber/
+23022,Faculdade Cetrus Sanar,CETRUS,,,SP,São Paulo,,,,34,https://escolaead.com.br/faculdade/cetrus/
+23023,Faculdade Tecnologica Anthropos,FATAN,,,CE,Tianguá,,,,366,https://escolaead.com.br/faculdade/fatan/
+23025,Faculdade de Ensino Superior Brasileira - Faculdade Febras,FEBRAS,,,ES,Vila Velha,,,,141,https://escolaead.com.br/faculdade/febras/
+23038,Faculdade de Educação e Tecnologia do Espírito Santo,FETES,,,ES,Serra,,,,228,https://escolaead.com.br/faculdade/fetes/
+23107,Faculdade Dom Adelio Tomasin,FADAT,,,CE,Quixadá,,,,16,https://escolaead.com.br/faculdade/fadat/
+23118,Ibptech Faculdade de Ciências Forenses e Tecnologia,,,,SP,São Paulo,,,,30,https://escolaead.com.br/faculdade/ibptech-faculdade-de-ciencias-forenses-e-tecnologia/
+23146,Faculdade Dominius,FAD,,,BA,Guanambi,,,,927,https://escolaead.com.br/faculdade/fad/
+23147,Faculdade do Comércio de São Paulo,FAC-SP,Faculdade,Privada com fins lucrativos,SP,São Paulo,2023,3,2.414,1101,https://escolaead.com.br/faculdade/fac-sp/
+23159,Faculdade Barão de Jequiriça,FBJ DIGITAL,,,BA,Valença,,,,578,https://escolaead.com.br/faculdade/fbj-digital/
+23194,Faculdade Psicolog,FAPSI,,,SP,Ribeirão Preto,,,,5,https://escolaead.com.br/faculdade/fapsi/
+23215,Faculdade do Estado de São Paulo,ESP,,,SP,Araçatuba,,,,34,https://escolaead.com.br/faculdade/esp/
+23280,Faculdade de Educação Superior Iesla,IESLA,,,MG,Belo Horizonte,,,,17,https://escolaead.com.br/faculdade/iesla/
+23331,Alfa - Faculdade de Teófilo Otoni,ALFA - TO,,,MG,Teófilo Otoni,,,,2634,https://escolaead.com.br/faculdade/alfa-to/
+23332,Faculdade Alfa de Teófilo Otoni,ALFA,,,MG,Teófilo Otoni,,,,199,https://escolaead.com.br/faculdade/alfa/
+23333,Faculdade Damásio Educacional,FDE,,,SP,São Paulo,,,,10,https://escolaead.com.br/faculdade/fde/
+23381,"Faculdade de Governança, Engenharia e Educação de São Paulo",FGE-SP,,,SP,Avaré,,,,14,https://escolaead.com.br/faculdade/fge-sp/
+23455,Faculdade Integrada Instituto Souza,FASOUZA,,,MG,Ipatinga,,,,49,https://escolaead.com.br/faculdade/fasouza/
+23723,Faculdade Volpe Miele,FVM,,,SP,Ribeirão Preto,,,,28,https://escolaead.com.br/faculdade/fvm/
+23776,Faculdade de Ensino Superior do Lago,FAESLA,,,MA,Timon,,,,11,https://escolaead.com.br/faculdade/faesla/
+23799,Faculdade Exata Educacional,FEE,,,PR,Curitiba,,,,344,https://escolaead.com.br/faculdade/fee/
+23817,Faculdade de Ciências Médicas Cemepe,CEMEPE,,,MG,Belo Horizonte,,,,15,https://escolaead.com.br/faculdade/cemepe/
+23820,Faculdade Descomplica,FD,Faculdade,Privada com fins lucrativos,RJ,Rio de Janeiro,2023,4,3.171,335,https://escolaead.com.br/faculdade/faculdade-descomplica/
+23866,Faculdade Ebpos,EBPOS,,,MS,Campo Grande,,,,11,https://escolaead.com.br/faculdade/ebpos/
+23912,Faculdade Sinpain,SINPAIN,,,SP,São Paulo,,,,4,https://escolaead.com.br/faculdade/sinpain/
+24046,Faculdade da Associação Médica Paulista,APM,,,SP,São Paulo,,,,8,https://escolaead.com.br/faculdade/apm/
+24074,"Faculdade de Gestão, Educação e de Saúde",FGS,,,MT,Cuiabá,,,,13,https://escolaead.com.br/faculdade/fgs/
+24196,Faculdade Cleber Leite - Ead,FCL - EAD,,,SP,Santo André,,,,5,https://escolaead.com.br/faculdade/fcl-ead/
+24214,Faculdade dos Gênios,FAGENIUS,,,MG,Ipatinga,,,,200,https://escolaead.com.br/faculdade/fagenius/
+24217,Faculdade Brasileira de Negócios Inovadores,FABRANI,,,SP,Jaboticabal,,,,23,https://escolaead.com.br/faculdade/fabrani/
+24245,Faculdade Qualittas - Ead,,,,SP,São Paulo,,,,35,https://escolaead.com.br/faculdade/faculdade-qualittas-ead/
+24275,Faculdade Unificada do Estado de São Paulo,FAUESP - online,,,SP,Mauá,,,,67,https://escolaead.com.br/faculdade/fauesp-online/
+24300,Faculdade Unida de São Paulo - Ead,FAUSP - EAD,,,SP,São Paulo,,,,212,https://escolaead.com.br/faculdade/fausp-ead/
+24325,Faculdade W Educar,Uni W,,,SP,São Paulo,,,,38,https://escolaead.com.br/faculdade/uni-w/
+24326,Faculdade Conquer,CONQUER,,,SP,São Paulo,,,,37,https://escolaead.com.br/faculdade/conquer/
+24356,Faculdade Virtual do Brasil,FVB,,,SP,São Paulo,,,,90,https://escolaead.com.br/faculdade/fvb/
+24365,Faculdade Paschoal Dantas Ead,FPD - EAD,,,SP,São Paulo,,,,3,https://escolaead.com.br/faculdade/fpd-ead/
+24399,Faculdade Escola Sobral de Oliveira,FAESDO,,,CE,Guaiúba,,,,360,https://escolaead.com.br/faculdade/faesdo/
+24412,Faculdade Edufor,EDUFOR,,,MA,São Luís,,,,337,https://escolaead.com.br/faculdade/edufor/
+24437,Faculdade Méritos,MÉRITOS,,,MT,Cuiabá,,,,29,https://escolaead.com.br/faculdade/meritos/
+24463,Faculdade Vitória em Cristo,FVC,,,RJ,Rio de Janeiro,,,,658,https://escolaead.com.br/faculdade/fvc/
+24490,Faculdade Mar Atlântico,FMA,,,CE,Fortaleza,,,,23,https://escolaead.com.br/faculdade/fma/
+24526,Faculdade Endex,Endex,,,MG,Pouso Alegre,,,,47,https://escolaead.com.br/faculdade/endex/
+24553,Faculdade Vincit,VINCIT,,,PR,Maringá,,,,820,https://escolaead.com.br/faculdade/vincit/
+24677,Faculdade Faciencia,FaCiencia,,,PR,Curitiba,,,,38,https://escolaead.com.br/faculdade/faciencia/
+24679,Faculdade Holística,FaHol,,,PR,Curitiba,,,,16,https://escolaead.com.br/faculdade/fahol/
+24689,Faculdade Brasiliana,FABRASI,,,PR,Curitiba,,,,24,https://escolaead.com.br/faculdade/fabrasi/
+24709,Instituto Racine de Educação Superior,Racine,,,SP,São Paulo,,,,12,https://escolaead.com.br/faculdade/racine/
+24864,Instituto de Educação Superior e Inovação Invenio,INVENIO,,,SP,São Paulo,,,,14,https://escolaead.com.br/faculdade/invenio/
+24881,Faculdade Filadelfia de Tecnologia,FAFILTEC,,,SC,Itajaí,,,,673,https://escolaead.com.br/faculdade/fafiltec/
+24989,Faculdade Terceira Visão,F3V,,,RS,Garibaldi,,,,26,https://escolaead.com.br/faculdade/f3v/
+25133,Faculdade de Minas Ead,FACUMINAS,,,DF,Brasília,,,,86,https://escolaead.com.br/faculdade/facuminas/
+25148,Escola Superior de Educação e Negócios,ESN,,,SP,Marília,,,,75,https://escolaead.com.br/faculdade/esn/
+25167,Faculdade Unitbrasil,,,,BA,Ibicaraí,,,,175,https://escolaead.com.br/faculdade/faculdade-unitbrasil/
+25181,Faculdade Alphaville,FAVI,,,SP,Osasco,,,,180,https://escolaead.com.br/faculdade/favi/
+25182,Faculdade Alcance Ensino Superior Ead,FAAL,,,MG,Uberlândia,,,,3,https://escolaead.com.br/faculdade/faal/
+25274,Universidade Federal de Catalão,UFCAT,Universidade,Pública Federal,GO,Catalão,2023,4,3.594,321,https://escolaead.com.br/faculdade/ufcat/
+25352,Universidade Federal de Rondonópolis,UFR,Universidade,Pública Federal,MT,Rondonópolis,2023,4,2.99,141,https://escolaead.com.br/faculdade/ufr/
+25412,Faculdade Metropolitana de Franca,FAMEF,,,SP,Franca,,,,755,https://escolaead.com.br/faculdade/famef/
+25425,Faculdade Telos de Campinas,FATELOS,,,SP,Campinas,,,,106,https://escolaead.com.br/faculdade/fatelos/
+25451,Faculdade Prepara,,,,SP,São José do Rio Preto,,,,28,https://escolaead.com.br/faculdade/faculdade-prepara/
+25466,Faculdade de Ensino Jurídico de Vitória,FEJ,,,ES,Vitória,,,,33,https://escolaead.com.br/faculdade/fej/
+25474,Faculdade Microlins,FAMIC,,,SP,Catanduva,,,,87,https://escolaead.com.br/faculdade/famic/
+25545,Faculdade Centro-oeste,FACEO,,,GO,Goiânia,,,,97,https://escolaead.com.br/faculdade/faceo/
+25575,Faculdade Vp,VP,,,GO,Aparecida de Goiânia,,,,32,https://escolaead.com.br/faculdade/faculdade-vp/
+25576,Faculdade Terzius,TERZIUS,,,SP,Campinas,,,,15,https://escolaead.com.br/faculdade/terzius/
+25611,Faculdade Caduceu,CADUCEU,,,RS,Porto Alegre,,,,49,https://escolaead.com.br/faculdade/caduceu/
+25624,Ceddu - Centro de Ensino Superior,CEDDU,,,AL,Cacimbinhas,,,,1257,https://escolaead.com.br/faculdade/ceddu/
+25640,Faculdade de Ciências Educacionais e Tecnologias Integradas,FACETI,,,ES,Vitória,,,,14,https://escolaead.com.br/faculdade/faceti/
+25647,Faculdade Fanorpi Bandeirantes,FANORPI,,,PR,Bandeirantes,,,,26,https://escolaead.com.br/faculdade/fanorpi/
+25657,Faculdade Ith,ITH,,,GO,Goiânia,,,,88,https://escolaead.com.br/faculdade/ith/
+25716,Faculdade Exame,Exame,,,SP,São Paulo,,,,39,https://escolaead.com.br/faculdade/exame/
+25974,Faculdade Salém,FACSALEM,,,PR,Telêmaco Borba,,,,37,https://escolaead.com.br/faculdade/facsalem/
+26135,Fundação Dom Cabral - Ensino Superior,FDC,,,MG,Nova Lima,,,,33,https://escolaead.com.br/faculdade/fdc/
+26138,Faculdade Alfaunipac de Teófilo Otoni,ALFAUNIPAC,,,MG,Teófilo Otoni,,,,993,https://escolaead.com.br/faculdade/alfaunipac/
+26265,Faculdade Ita Educacional,ITA,,,SP,São Paulo,,,,33,https://escolaead.com.br/faculdade/ita/
+26339,Faculdade J&f,FAC J&F,,,SP,São Paulo,,,,136,https://escolaead.com.br/faculdade/fac-j-f/
+26533,Faculdade Goiás,FACGOIAS,,,GO,Goiânia,,,,200,https://escolaead.com.br/faculdade/facgoias/
+26583,Faculdade Comunidade das Nações,FCN,,,DF,Brasília,,,,53,https://escolaead.com.br/faculdade/fcn/
+26719,Faculdade Hub Educação,HUB,,,SP,São Paulo,,,,251,https://escolaead.com.br/faculdade/hub/
