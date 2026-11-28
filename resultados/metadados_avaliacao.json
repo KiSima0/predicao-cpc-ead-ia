@@ -1,0 +1,78 @@
+{
+    "variavel_alvo": "cpc_continuo",
+    "variaveis_preditivas": [
+        "area",
+        "grau",
+        "ano_avaliacao",
+        "categoria_administrativa",
+        "uf",
+        "organizacao_academica"
+    ],
+    "criterio_selecao": "Menor MAE na validacao",
+    "modelo_selecionado": "regressao_linear",
+    "observacao": "O modelo foi selecionado pelos resultados da validacao. O conjunto de teste foi usado somente para avaliacao final, sem alterar a selecao ou os parametros dos modelos.",
+    "resultados_validacao": [
+        {
+            "modelo": "regressao_linear",
+            "mae": 0.4518737333562875,
+            "rmse": 0.5715169249393521,
+            "r2": 0.013791890123966644,
+            "erro_medio": 0.07654750080756001
+        },
+        {
+            "modelo": "random_forest",
+            "mae": 0.4701727853328293,
+            "rmse": 0.5984656473527846,
+            "r2": -0.08140613758726434,
+            "erro_medio": 0.10376483714439727
+        },
+        {
+            "modelo": "baseline_dummy",
+            "mae": 0.4715466508382294,
+            "rmse": 0.5930029876290931,
+            "r2": -0.061754572686050446,
+            "erro_medio": 0.14301426940952933
+        },
+        {
+            "modelo": "arvore_decisao",
+            "mae": 0.5151979741391506,
+            "rmse": 0.6597156580513879,
+            "r2": -0.3140865227916376,
+            "erro_medio": 0.11281154542625133
+        }
+    ],
+    "resultados_teste": [
+        {
+            "modelo": "baseline_dummy",
+            "mae": 0.4218962885897371,
+            "rmse": 0.5407869164449914,
+            "r2": -0.009849500561975422,
+            "erro_medio": -0.053407832516188775,
+            "selecionado_pela_validacao": false
+        },
+        {
+            "modelo": "regressao_linear",
+            "mae": 0.3967191504672289,
+            "rmse": 0.5189528640194647,
+            "r2": 0.07004886385887787,
+            "erro_medio": -0.07696060011787897,
+            "selecionado_pela_validacao": true
+        },
+        {
+            "modelo": "arvore_decisao",
+            "mae": 0.48120920721658433,
+            "rmse": 0.6226322498338532,
+            "r2": -0.3386514921015815,
+            "erro_medio": -0.07701786906930351,
+            "selecionado_pela_validacao": false
+        },
+        {
+            "modelo": "random_forest",
+            "mae": 0.4281474686853849,
+            "rmse": 0.5534944831220987,
+            "r2": -0.05786657737392353,
+            "erro_medio": -0.0727905862663205,
+            "selecionado_pela_validacao": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+CONSIDERAÇÕES PARA A DISCUSSÃO DO PROJETO
+
+1. Interpretação das previsões
+O modelo estima o CPC contínuo a partir das características
+dos cursos e das instituições. A previsão não representa
+um resultado oficial do MEC/INEP.
+
+2. Generalização
+A separação dos dados por instituição permite avaliar o
+desempenho em instituições que não participaram do treinamento.
+Os resultados devem ser interpretados considerando esse cenário.
+
+3. Limitações dos dados
+A base utilizada contém cursos com CPC contínuo disponível.
+A exclusão dos registros sem CPC pode introduzir viés na amostra.
+Além disso, as variáveis utilizadas não representam todos os
+fatores que podem influenciar a qualidade de um curso.
+
+4. Interpretação das relações
+Os resultados mostram associações preditivas entre as
+características disponíveis e o CPC. Não permitem afirmar
+que uma característica causa aumento ou redução do CPC.
+
+5. Possíveis impactos e uso responsável
+As previsões não devem ser utilizadas isoladamente para
+ranquear, penalizar ou tomar decisões automáticas sobre cursos
+ou instituições. Elas devem ser interpretadas como apoio
+analítico, considerando as limitações dos dados e os erros
+observados.
+
+6. Análise de desempenho por grupos
+A análise por área, grau, UF e categoria administrativa ajuda
+a identificar grupos nos quais os erros são maiores. As
+diferenças devem ser discutidas com cautela, considerando
+também a quantidade de observações em cada grupo.
+
+7. Comparação dos modelos
+O baseline representa uma referência simples. É importante
+verificar se os modelos de regressão realmente apresentam
+melhoria em relação a essa referência, principalmente na
+métrica MAE.
+
+Esses pontos devem ser confrontados com os resultados reais
+obtidos na avaliação antes de serem incorporados ao artigo.
