@@ -1,0 +1,36 @@
+{
+    "variavel_alvo": "cpc_continuo",
+    "variaveis_preditivas": [
+        "area",
+        "grau",
+        "ano_avaliacao",
+        "categoria_administrativa",
+        "uf",
+        "organizacao_academica"
+    ],
+    "coluna_agrupamento": "codigo_ies",
+    "metodo_divisao": "GroupShuffleSplit em duas etapas",
+    "proporcao_grupos_teste": 0.2,
+    "proporcao_grupos_validacao_no_desenvolvimento": 0.25,
+    "semente_teste": 42,
+    "semente_validacao": 43,
+    "quantidade_registros": {
+        "total": 3239,
+        "treinamento": 1946,
+        "validacao": 561,
+        "teste": 732
+    },
+    "quantidade_instituicoes": {
+        "total": 379,
+        "treinamento": 227,
+        "validacao": 76,
+        "teste": 76
+    },
+    "modelos_treinados": [
+        "baseline_dummy",
+        "regressao_linear",
+        "arvore_decisao",
+        "random_forest"
+    ],
+    "observacao": "As proporcoes de registros podem diferir de 60/20/20, pois a divisao e realizada por grupos de instituicoes."
+}

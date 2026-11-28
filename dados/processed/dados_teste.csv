@@ -1,0 +1,733 @@
+codigo_curso,codigo_ies,instituicao,area,grau,ano_avaliacao,categoria_administrativa,uf,organizacao_academica,cpc_continuo
+89302,135,Claretiano - Centro Universitário,Administração,Bacharelado,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.387
+96711,1270,Centro Universitário Estácio de Ribeirão Preto,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.328
+97980,298,Universidade Pitágoras Unopar Anhanguera,Administração,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,1.972
+100766,417,Universidade Cidade de São Paulo,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.406
+105186,568,Universidade Estadual do Maranhão,Administração,Bacharelado,2022,Pública Estadual,MA,Universidade,1.605
+106670,496,Universidade de Franca,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,1.734
+108614,663,Universidade Salgado de Oliveira,Administração,Bacharelado,2022,Privada sem fins lucrativos,RJ,Universidade,2.444
+116378,316,Universidade Nove de Julho,Administração,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.086
+119445,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Administração,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,2.154
+121214,398,Universidade Tiradentes,Administração,Bacharelado,2022,Privada com fins lucrativos,SE,Universidade,2.175
+121297,163,Universidade Estácio de Sá,Administração,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.089
+123852,387,Universidade Católica Dom Bosco,Administração,Bacharelado,2022,Privada sem fins lucrativos,MS,Universidade,2.63
+1130129,585,Universidade Federal de Santa Catarina,Administração,Bacharelado,2022,Pública Federal,SC,Universidade,3.692
+1140612,441,Universidade do Contestado,Administração,Bacharelado,2022,Privada sem fins lucrativos,SC,Universidade,2.497
+1156972,1892,Centro Universitário de Excelência Eniac,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.852
+1191177,1895,Centro Universitário Christus,Administração,Bacharelado,2022,Privada com fins lucrativos,CE,Centro Universitário,4.468
+1261494,1879,Centro Universitário Unifacear,Administração,Bacharelado,2022,Privada com fins lucrativos,PR,Centro Universitário,1.72
+1286550,437,Universidade Paranaense,Administração,Bacharelado,2022,Privada sem fins lucrativos,PR,Universidade,1.631
+1286922,1690,Faculdade de São Vicente,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Faculdade,1.623
+1295340,319,Universidade Brasil,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,1.772
+1353056,17403,Faculdade Ari de Sá,Administração,Bacharelado,2022,Privada com fins lucrativos,CE,Faculdade,2.473
+1354457,17115,Faculdade Três Marias,Administração,Bacharelado,2022,Privada com fins lucrativos,PB,Faculdade,2.293
+1370867,19512,Centro Universitário Imepac - Araguari,Administração,Bacharelado,2022,Privada com fins lucrativos,MG,Centro Universitário,2.486
+1372118,4367,Faculdade Terra Nordeste,Administração,Bacharelado,2022,Privada com fins lucrativos,CE,Faculdade,2.483
+1396028,1042,Universidade Positivo,Administração,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,1.817
+1403977,3371,Centro Universitário de Patos de Minas,Administração,Bacharelado,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.531
+1405773,15133,Faculdade Jardins,Administração,Bacharelado,2022,Privada com fins lucrativos,SE,Faculdade,2.198
+1425185,1078,Centro Universitário Integrado de Campo Mourão,Administração,Bacharelado,2022,Privada com fins lucrativos,PR,Centro Universitário,2.964
+1425230,13,Universidade de Caxias do Sul,Administração,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,2.649
+1438448,176,Universidade Castelo Branco,Administração,Bacharelado,2022,Privada sem fins lucrativos,RJ,Universidade,2.931
+1441610,17628,Faculdade do Maciço do Baturité,Administração,Bacharelado,2022,Privada com fins lucrativos,CE,Faculdade,1.641
+1442867,1273,Centro Universitário Campo Limpo Paulista,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,1.858
+1443887,124,Universidade de Araraquara,Administração,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,1.802
+1457085,670,Universidade São Francisco,Administração,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.294
+1458715,23,Universidade Feevale,Administração,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,3.251
+1483874,5370,Centro Universitário Doctum de Teófilo Otoni,Administração,Bacharelado,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.177
+1484078,420,Universidade de Marília,Administração,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.49
+1516677,482,Universidade do Extremo Sul Catarinense,Administração,Bacharelado,2022,Privada sem fins lucrativos,SC,Universidade,2.615
+5001334,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Administração,Bacharelado,2022,Privada com fins lucrativos,DF,Centro Universitário,1.691
+111502,6,Universidade Federal de Ouro Preto,Administração Pública,Bacharelado,2022,Pública Federal,MG,Universidade,3.803
+1105396,576,Universidade Federal de Juiz de Fora,Administração Pública,Bacharelado,2022,Pública Federal,MG,Universidade,3.317
+1113245,571,Universidade Federal do Paraná,Administração Pública,Bacharelado,2022,Pública Federal,PR,Universidade,4.162
+1113617,1,Universidade Federal de Mato Grosso,Administração Pública,Bacharelado,2022,Pública Federal,MT,Universidade,3.417
+1134434,57,Universidade Estadual de Maringá,Administração Pública,Bacharelado,2022,Pública Estadual,PR,Universidade,2.815
+1143730,568,Universidade Estadual do Maranhão,Administração Pública,Bacharelado,2022,Pública Estadual,MA,Universidade,2.299
+1151651,572,Universidade Federal Fluminense,Administração Pública,Bacharelado,2022,Pública Federal,RJ,Universidade,2.795
+1174241,107,Universidade Federal de São João Del Rei,Administração Pública,Bacharelado,2022,Pública Federal,MG,Universidade,3.375
+1188221,409,Universidade de Pernambuco,Administração Pública,Bacharelado,2022,Pública Estadual,PE,Universidade,3.309
+1262698,830,Universidade Federal do Amapá,Administração Pública,Bacharelado,2022,Pública Federal,AP,Universidade,2.808
+1487665,163,Universidade Estácio de Sá,Administração Pública,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.337
+5001250,43,Fundação Universidade do Estado de Santa Catarina,Administração Pública,Bacharelado,2022,Pública Estadual,SC,Universidade,3.38
+5001295,550,Universidade Estadual da Paraíba,Administração Pública,Bacharelado,2022,Pública Estadual,PB,Universidade,2.121
+1420100,298,Universidade Pitágoras Unopar Anhanguera,Agronomia,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.282
+1427762,437,Universidade Paranaense,Agronomia,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.813
+1443686,319,Universidade Brasil,Agronomia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.386
+1516684,3371,Centro Universitário de Patos de Minas,Agronomia,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,4.061
+1373746,298,Universidade Pitágoras Unopar Anhanguera,Arquitetura e Urbanismo,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.45
+1427608,496,Universidade de Franca,Arquitetura e Urbanismo,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.785
+1427610,417,Universidade Cidade de São Paulo,Arquitetura e Urbanismo,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.62
+1427755,437,Universidade Paranaense,Arquitetura e Urbanismo,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,3.19
+112126,4,Universidade Federal do Amazonas,Artes Visuais,Licenciatura,2021,Pública Federal,AM,Universidade,2.816
+1266926,298,Universidade Pitágoras Unopar Anhanguera,Artes Visuais,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.246
+1314375,417,Universidade Cidade de São Paulo,Artes Visuais,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.52
+1323001,496,Universidade de Franca,Artes Visuais,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.37
+1501312,3294,Centro Universitário Faveni,Artes Visuais,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,0.786
+1331997,135,Claretiano - Centro Universitário,Biomedicina,Bacharelado,2023,Privada sem fins lucrativos,SP,Centro Universitário,2.153
+1404109,298,Universidade Pitágoras Unopar Anhanguera,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.009
+1405341,1042,Universidade Positivo,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,1.864
+1427758,437,Universidade Paranaense,Biomedicina,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.361
+1453286,163,Universidade Estácio de Sá,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,1.587
+1458310,1270,Centro Universitário Estácio de Ribeirão Preto,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,1.983
+1465579,496,Universidade de Franca,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.72
+1468024,417,Universidade Cidade de São Paulo,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.68
+1485392,398,Universidade Tiradentes,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,SE,Universidade,2.101
+1513836,1773,Centro Universitário Fai,Biomedicina,Bacharelado,2023,Privada com fins lucrativos,SC,Centro Universitário,1.429
+1525896,5370,Centro Universitário Doctum de Teófilo Otoni,Biomedicina,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.021
+84705,135,Claretiano - Centro Universitário,Ciência da Computação,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.25
+1132188,576,Universidade Federal de Juiz de Fora,Ciência da Computação,Licenciatura,2021,Pública Federal,MG,Universidade,3.09
+1443998,163,Universidade Estácio de Sá,Ciência da Computação,Bacharelado,2021,Privada com fins lucrativos,RJ,Universidade,2.707
+1468729,1270,Centro Universitário Estácio de Ribeirão Preto,Ciência da Computação,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,1.719
+87222,409,Universidade de Pernambuco,Ciências Biológicas,Licenciatura,2021,Pública Estadual,PE,Universidade,2.727
+104368,4,Universidade Federal do Amazonas,Ciências Biológicas,Licenciatura,2021,Pública Federal,AM,Universidade,2.941
+113459,585,Universidade Federal de Santa Catarina,Ciências Biológicas,Licenciatura,2021,Pública Federal,SC,Universidade,3.069
+123470,135,Claretiano - Centro Universitário,Ciências Biológicas,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.007
+123642,496,Universidade de Franca,Ciências Biológicas,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.526
+150204,57,Universidade Estadual de Maringá,Ciências Biológicas,Licenciatura,2021,Pública Estadual,PR,Universidade,3.008
+1190061,298,Universidade Pitágoras Unopar Anhanguera,Ciências Biológicas,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.442
+1204444,663,Universidade Salgado de Oliveira,Ciências Biológicas,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,2.209
+1314373,417,Universidade Cidade de São Paulo,Ciências Biológicas,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.664
+1323000,496,Universidade de Franca,Ciências Biológicas,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.667
+1427757,437,Universidade Paranaense,Ciências Biológicas,Bacharelado,2021,Privada sem fins lucrativos,PR,Universidade,1.146
+89289,135,Claretiano - Centro Universitário,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.682
+89333,387,Universidade Católica Dom Bosco,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,MS,Universidade,2.714
+95393,1270,Centro Universitário Estácio de Ribeirão Preto,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.662
+97982,298,Universidade Pitágoras Unopar Anhanguera,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,2.129
+106672,496,Universidade de Franca,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.302
+116504,417,Universidade Cidade de São Paulo,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.603
+1115471,163,Universidade Estácio de Sá,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.247
+1141000,441,Universidade do Contestado,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SC,Universidade,2.183
+1164205,4597,Faculdade Futura,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SP,Faculdade,2.672
+1203762,663,Universidade Salgado de Oliveira,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,RJ,Universidade,2.914
+1214948,398,Universidade Tiradentes,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SE,Universidade,2.937
+1322408,437,Universidade Paranaense,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,PR,Universidade,2.767
+1331941,316,Universidade Nove de Julho,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.468
+1353066,17403,Faculdade Ari de Sá,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,CE,Faculdade,2.575
+1354465,17115,Faculdade Três Marias,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,PB,Faculdade,2.242
+1370866,19512,Centro Universitário Imepac - Araguari,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,MG,Centro Universitário,3.637
+1403986,3371,Centro Universitário de Patos de Minas,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.158
+1405343,1042,Universidade Positivo,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,2.337
+1425186,1078,Centro Universitário Integrado de Campo Mourão,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,PR,Centro Universitário,3.109
+1425231,13,Universidade de Caxias do Sul,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,2.726
+1425387,319,Universidade Brasil,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.543
+1438449,176,Universidade Castelo Branco,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,RJ,Universidade,2.024
+1442813,1879,Centro Universitário Unifacear,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,PR,Centro Universitário,2.48
+1442868,1273,Centro Universitário Campo Limpo Paulista,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,1.316
+1443871,124,Universidade de Araraquara,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.514
+1457097,670,Universidade São Francisco,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.603
+1458722,23,Universidade Feevale,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,2.895
+1474624,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,3.223
+1483875,5370,Centro Universitário Doctum de Teófilo Otoni,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.643
+1486123,1892,Centro Universitário de Excelência Eniac,Ciências Contábeis,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,3.332
+1516678,482,Universidade do Extremo Sul Catarinense,Ciências Contábeis,Bacharelado,2022,Privada sem fins lucrativos,SC,Universidade,3.146
+1267982,298,Universidade Pitágoras Unopar Anhanguera,Ciências Econômicas,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,1.989
+1314374,417,Universidade Cidade de São Paulo,Ciências Econômicas,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.144
+1323003,496,Universidade de Franca,Ciências Econômicas,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,1.999
+1444018,163,Universidade Estácio de Sá,Ciências Econômicas,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.074
+1467188,1270,Centro Universitário Estácio de Ribeirão Preto,Ciências Econômicas,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.217
+103340,417,Universidade Cidade de São Paulo,Ciências Sociais,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.867
+1268044,298,Universidade Pitágoras Unopar Anhanguera,Ciências Sociais,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.459
+1292695,496,Universidade de Franca,Ciências Sociais,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.388
+1300004,316,Universidade Nove de Julho,Ciências Sociais,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.254
+115882,135,Claretiano - Centro Universitário,Educação Física,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.969
+122002,4,Universidade Federal do Amazonas,Educação Física,Licenciatura,2021,Pública Federal,AM,Universidade,2.929
+1164982,135,Claretiano - Centro Universitário,Educação Física,Bacharelado,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.873
+1179010,830,Universidade Federal do Amapá,Educação Física,Licenciatura,2021,Pública Federal,AP,Universidade,2.311
+1202407,576,Universidade Federal de Juiz de Fora,Educação Física,Licenciatura,2021,Pública Federal,MG,Universidade,3.167
+1268023,298,Universidade Pitágoras Unopar Anhanguera,Educação Física,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.816
+1343631,417,Universidade Cidade de São Paulo,Educação Física,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.887
+1343825,1042,Universidade Positivo,Educação Física,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.822
+1350102,496,Universidade de Franca,Educação Física,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.857
+1360115,163,Universidade Estácio de Sá,Educação Física,Bacharelado,2021,Privada com fins lucrativos,RJ,Universidade,2.797
+1363704,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Educação Física,Bacharelado,2021,Privada com fins lucrativos,DF,Centro Universitário,2.704
+1364203,1042,Universidade Positivo,Educação Física,Bacharelado,2021,Privada com fins lucrativos,PR,Universidade,2.82
+1374069,298,Universidade Pitágoras Unopar Anhanguera,Educação Física,Bacharelado,2021,Privada com fins lucrativos,PR,Universidade,2.692
+1398155,398,Universidade Tiradentes,Educação Física,Bacharelado,2021,Privada com fins lucrativos,SE,Universidade,2.217
+1425187,1078,Centro Universitário Integrado de Campo Mourão,Educação Física,Licenciatura,2021,Privada com fins lucrativos,PR,Centro Universitário,3.471
+1427759,437,Universidade Paranaense,Educação Física,Bacharelado,2021,Privada sem fins lucrativos,PR,Universidade,1.887
+1428316,437,Universidade Paranaense,Educação Física,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,2.594
+1442128,663,Universidade Salgado de Oliveira,Educação Física,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,3.141
+1481975,316,Universidade Nove de Julho,Educação Física,Bacharelado,2021,Privada sem fins lucrativos,SP,Universidade,2.561
+1481976,316,Universidade Nove de Julho,Educação Física,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.616
+1486129,1892,Centro Universitário de Excelência Eniac,Educação Física,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.435
+1491609,649,Centro Universitário de União da Vitória,Educação Física,Licenciatura,2021,Pública Municipal,PR,Centro Universitário,2.153
+1517570,1892,Centro Universitário de Excelência Eniac,Educação Física,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,1.834
+1576679,3371,Centro Universitário de Patos de Minas,Educação Física,Bacharelado,2021,Privada sem fins lucrativos,MG,Centro Universitário,3.578
+1260581,135,Claretiano - Centro Universitário,Enfermagem,Bacharelado,2023,Privada sem fins lucrativos,SP,Centro Universitário,2.207
+1341021,298,Universidade Pitágoras Unopar Anhanguera,Enfermagem,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.346
+1363705,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Enfermagem,Bacharelado,2023,Privada com fins lucrativos,DF,Centro Universitário,1.448
+1204376,663,Universidade Salgado de Oliveira,Engenharia Ambiental,Bacharelado,2023,Privada sem fins lucrativos,RJ,Universidade,2.366
+1266722,417,Universidade Cidade de São Paulo,Engenharia Ambiental,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.25
+1306679,496,Universidade de Franca,Engenharia Ambiental,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.338
+1516276,1892,Centro Universitário de Excelência Eniac,Engenharia Ambiental,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,3.641
+1203194,163,Universidade Estácio de Sá,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,2.051
+1330047,1270,Centro Universitário Estácio de Ribeirão Preto,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.096
+1331850,1892,Centro Universitário de Excelência Eniac,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.388
+1344490,298,Universidade Pitágoras Unopar Anhanguera,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.073
+1363739,496,Universidade de Franca,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.163
+1363742,417,Universidade Cidade de São Paulo,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.015
+1388598,214,Faculdade de Engenharia de Minas Gerais - Feamig,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,MG,Faculdade,2.357
+1427764,437,Universidade Paranaense,Engenharia Civil,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,3.146
+1481847,1042,Universidade Positivo,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,1.957
+1484092,420,Universidade de Marília,Engenharia Civil,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,3.471
+1496504,5370,Centro Universitário Doctum de Teófilo Otoni,Engenharia Civil,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.878
+1357953,298,Universidade Pitágoras Unopar Anhanguera,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.229
+1363741,496,Universidade de Franca,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.578
+1363743,417,Universidade Cidade de São Paulo,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.653
+1364164,163,Universidade Estácio de Sá,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,2.102
+1364711,1270,Centro Universitário Estácio de Ribeirão Preto,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.291
+1427768,437,Universidade Paranaense,Engenharia Elétrica,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.75
+1430252,663,Universidade Salgado de Oliveira,Engenharia Elétrica,Bacharelado,2023,Privada sem fins lucrativos,RJ,Universidade,2.455
+1481848,1042,Universidade Positivo,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.0
+1483876,5370,Centro Universitário Doctum de Teófilo Otoni,Engenharia Elétrica,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.262
+1484095,420,Universidade de Marília,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.964
+1538996,1892,Centro Universitário de Excelência Eniac,Engenharia Elétrica,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.948
+1357883,298,Universidade Pitágoras Unopar Anhanguera,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.178
+1363740,496,Universidade de Franca,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.741
+1363744,417,Universidade Cidade de São Paulo,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.524
+1427765,437,Universidade Paranaense,Engenharia Mecânica,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.738
+1481850,1042,Universidade Positivo,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.203
+1517075,163,Universidade Estácio de Sá,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,2.566
+1576010,1273,Centro Universitário Campo Limpo Paulista,Engenharia Mecânica,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,1.6
+1427770,437,Universidade Paranaense,Engenharia Química,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.889
+1350245,496,Universidade de Franca,Engenharia de Computação I,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.056
+1363745,417,Universidade Cidade de São Paulo,Engenharia de Computação I,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.231
+1427766,437,Universidade Paranaense,Engenharia de Computação I,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.433
+1486124,1892,Centro Universitário de Excelência Eniac,Engenharia de Computação I,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.247
+1537513,1042,Universidade Positivo,Engenharia de Computação I,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,1.95
+1154048,163,Universidade Estácio de Sá,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,1.957
+1192391,316,Universidade Nove de Julho,Engenharia de Produção,Bacharelado,2023,Privada sem fins lucrativos,SP,Universidade,2.697
+1204441,663,Universidade Salgado de Oliveira,Engenharia de Produção,Bacharelado,2023,Privada sem fins lucrativos,RJ,Universidade,2.474
+1266717,417,Universidade Cidade de São Paulo,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.147
+1296657,496,Universidade de Franca,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,1.938
+1305021,572,Universidade Federal Fluminense,Engenharia de Produção,Bacharelado,2023,Pública Federal,RJ,Universidade,2.656
+1308552,1892,Centro Universitário de Excelência Eniac,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.211
+1322867,298,Universidade Pitágoras Unopar Anhanguera,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.54
+1330049,1270,Centro Universitário Estácio de Ribeirão Preto,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,3.053
+1389025,214,Faculdade de Engenharia de Minas Gerais - Feamig,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,MG,Faculdade,2.24
+1405280,1042,Universidade Positivo,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.179
+1428279,437,Universidade Paranaense,Engenharia de Produção,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,3.178
+1458066,1273,Centro Universitário Campo Limpo Paulista,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,1.454
+1484094,420,Universidade de Marília,Engenharia de Produção,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,3.04
+1404110,298,Universidade Pitágoras Unopar Anhanguera,Farmácia,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.21
+1427771,437,Universidade Paranaense,Farmácia,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,3.014
+1443688,319,Universidade Brasil,Farmácia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.184
+1453296,163,Universidade Estácio de Sá,Farmácia,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,1.634
+1458322,1270,Centro Universitário Estácio de Ribeirão Preto,Farmácia,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.0
+1465580,496,Universidade de Franca,Farmácia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.011
+1468081,417,Universidade Cidade de São Paulo,Farmácia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.357
+1483879,5370,Centro Universitário Doctum de Teófilo Otoni,Farmácia,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.184
+84701,135,Claretiano - Centro Universitário,Filosofia,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.926
+106674,496,Universidade de Franca,Filosofia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.842
+113457,585,Universidade Federal de Santa Catarina,Filosofia,Licenciatura,2021,Pública Federal,SC,Universidade,3.472
+1143719,568,Universidade Estadual do Maranhão,Filosofia,Licenciatura,2021,Pública Estadual,MA,Universidade,2.34
+1179334,437,Universidade Paranaense,Filosofia,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,1.762
+1266738,417,Universidade Cidade de São Paulo,Filosofia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.031
+1306306,107,Universidade Federal de São João Del Rei,Filosofia,Licenciatura,2021,Pública Federal,MG,Universidade,2.861
+1343533,387,Universidade Católica Dom Bosco,Filosofia,Licenciatura,2021,Privada sem fins lucrativos,MS,Universidade,2.741
+1366291,135,Claretiano - Centro Universitário,Filosofia,Bacharelado,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.514
+1404147,163,Universidade Estácio de Sá,Filosofia,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.617
+1455354,298,Universidade Pitágoras Unopar Anhanguera,Filosofia,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,3.046
+1404111,298,Universidade Pitágoras Unopar Anhanguera,Fisioterapia,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,1.784
+1425391,319,Universidade Brasil,Fisioterapia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.391
+1427772,437,Universidade Paranaense,Fisioterapia,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.705
+1458685,496,Universidade de Franca,Fisioterapia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.701
+1468088,417,Universidade Cidade de São Paulo,Fisioterapia,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.209
+1481851,1042,Universidade Positivo,Fisioterapia,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,3.006
+1483880,5370,Centro Universitário Doctum de Teófilo Otoni,Fisioterapia,Bacharelado,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.385
+99482,585,Universidade Federal de Santa Catarina,Física,Licenciatura,2021,Pública Federal,SC,Universidade,3.817
+113527,576,Universidade Federal de Juiz de Fora,Física,Licenciatura,2021,Pública Federal,MG,Universidade,3.369
+121295,57,Universidade Estadual de Maringá,Física,Licenciatura,2021,Pública Estadual,PR,Universidade,2.903
+123641,496,Universidade de Franca,Física,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.263
+1382701,417,Universidade Cidade de São Paulo,Física,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.175
+1382709,496,Universidade de Franca,Física,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.742
+106676,496,Universidade de Franca,Geografia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.943
+108618,663,Universidade Salgado de Oliveira,Geografia,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,3.096
+108846,135,Claretiano - Centro Universitário,Geografia,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.035
+114971,550,Universidade Estadual da Paraíba,Geografia,Licenciatura,2021,Pública Estadual,PB,Universidade,2.541
+123638,496,Universidade de Franca,Geografia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.502
+1129627,1809,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",Geografia,Licenciatura,2021,Pública Federal,PE,"Instituto Federal de Educação, Ciência e Tecnologia",1.731
+1177731,6,Universidade Federal de Ouro Preto,Geografia,Licenciatura,2021,Pública Federal,MG,Universidade,3.203
+1190156,298,Universidade Pitágoras Unopar Anhanguera,Geografia,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.693
+1266741,417,Universidade Cidade de São Paulo,Geografia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.107
+1404087,568,Universidade Estadual do Maranhão,Geografia,Licenciatura,2021,Pública Estadual,MA,Universidade,2.085
+1404146,163,Universidade Estácio de Sá,Geografia,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.86
+1425261,1270,Centro Universitário Estácio de Ribeirão Preto,Geografia,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.278
+1443961,163,Universidade Estácio de Sá,Geografia,Bacharelado,2021,Privada com fins lucrativos,RJ,Universidade,2.1
+1468959,1270,Centro Universitário Estácio de Ribeirão Preto,Geografia,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,2.687
+97986,298,Universidade Pitágoras Unopar Anhanguera,História,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.614
+98399,398,Universidade Tiradentes,História,Licenciatura,2021,Privada com fins lucrativos,SE,Universidade,2.012
+106678,496,Universidade de Franca,História,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.585
+108620,663,Universidade Salgado de Oliveira,História,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,2.592
+108848,135,Claretiano - Centro Universitário,História,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.001
+114238,437,Universidade Paranaense,História,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,2.378
+123637,496,Universidade de Franca,História,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.023
+150205,57,Universidade Estadual de Maringá,História,Licenciatura,2021,Pública Estadual,PR,Universidade,2.64
+1160839,163,Universidade Estácio de Sá,História,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.95
+1266765,417,Universidade Cidade de São Paulo,História,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.696
+1300006,316,Universidade Nove de Julho,História,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.599
+1328972,1270,Centro Universitário Estácio de Ribeirão Preto,História,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.534
+1358039,387,Universidade Católica Dom Bosco,História,Licenciatura,2021,Privada sem fins lucrativos,MS,Universidade,3.671
+1400420,409,Universidade de Pernambuco,História,Licenciatura,2021,Pública Estadual,PE,Universidade,2.864
+1443997,163,Universidade Estácio de Sá,História,Bacharelado,2021,Privada com fins lucrativos,RJ,Universidade,2.179
+1469017,1270,Centro Universitário Estácio de Ribeirão Preto,História,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,1.628
+1427626,417,Universidade Cidade de São Paulo,Jornalismo,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.478
+1427628,496,Universidade de Franca,Jornalismo,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,3.225
+1485753,163,Universidade Estácio de Sá,Jornalismo,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.559
+1487836,1270,Centro Universitário Estácio de Ribeirão Preto,Jornalismo,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.016
+95400,1270,Centro Universitário Estácio de Ribeirão Preto,Letras - Inglês,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.316
+1183559,163,Universidade Estácio de Sá,Letras - Inglês,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.912
+1330539,316,Universidade Nove de Julho,Letras - Inglês,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.72
+84698,135,Claretiano - Centro Universitário,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.038
+89379,298,Universidade Pitágoras Unopar Anhanguera,Letras-português,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.68
+108616,663,Universidade Salgado de Oliveira,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,3.242
+113463,585,Universidade Federal de Santa Catarina,Letras-português,Licenciatura,2021,Pública Federal,SC,Universidade,3.613
+123636,496,Universidade de Franca,Letras-português,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.474
+1125999,163,Universidade Estácio de Sá,Letras-português,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,1.748
+1188228,409,Universidade de Pernambuco,Letras-português,Licenciatura,2021,Pública Estadual,PE,Universidade,2.354
+1204816,572,Universidade Federal Fluminense,Letras-português,Licenciatura,2021,Pública Federal,RJ,Universidade,3.187
+1286548,437,Universidade Paranaense,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,1.916
+1299258,1270,Centro Universitário Estácio de Ribeirão Preto,Letras-português,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.006
+1322945,316,Universidade Nove de Julho,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.684
+1358041,387,Universidade Católica Dom Bosco,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,MS,Universidade,2.027
+1403988,3371,Centro Universitário de Patos de Minas,Letras-português,Licenciatura,2021,Privada sem fins lucrativos,MG,Centro Universitário,4.412
+1454731,15133,Faculdade Jardins,Letras-português,Licenciatura,2021,Privada com fins lucrativos,SE,Faculdade,2.018
+106684,496,Universidade de Franca,Letras-português e Espanhol,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,1.898
+1214122,417,Universidade Cidade de São Paulo,Letras-português e Espanhol,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.64
+103344,417,Universidade Cidade de São Paulo,Letras-português e Inglês,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.086
+106683,496,Universidade de Franca,Letras-português e Inglês,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.661
+116080,135,Claretiano - Centro Universitário,Letras-português e Inglês,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.658
+1147008,57,Universidade Estadual de Maringá,Letras-português e Inglês,Licenciatura,2021,Pública Estadual,PR,Universidade,2.77
+1420105,298,Universidade Pitágoras Unopar Anhanguera,Letras-português e Inglês,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.872
+49324,572,Universidade Federal Fluminense,Matemática,Licenciatura,2021,Pública Federal,RJ,Universidade,3.103
+94692,576,Universidade Federal de Juiz de Fora,Matemática,Licenciatura,2021,Pública Federal,MG,Universidade,3.437
+99460,585,Universidade Federal de Santa Catarina,Matemática,Licenciatura,2021,Pública Federal,SC,Universidade,2.717
+111506,6,Universidade Federal de Ouro Preto,Matemática,Licenciatura,2021,Pública Federal,MG,Universidade,2.58
+117196,578,Universidade Federal da Bahia,Matemática,Licenciatura,2021,Pública Federal,BA,Universidade,3.027
+123356,1809,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",Matemática,Licenciatura,2021,Pública Federal,PE,"Instituto Federal de Educação, Ciência e Tecnologia",2.034
+123472,135,Claretiano - Centro Universitário,Matemática,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.826
+123639,496,Universidade de Franca,Matemática,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,3.1
+1160182,1807,"Instituto Federal de Educação, Ciência e Tecnologia do Ceará",Matemática,Licenciatura,2021,Pública Federal,CE,"Instituto Federal de Educação, Ciência e Tecnologia",2.024
+1160830,163,Universidade Estácio de Sá,Matemática,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.478
+1178954,107,Universidade Federal de São João Del Rei,Matemática,Licenciatura,2021,Pública Federal,MG,Universidade,2.468
+1190159,298,Universidade Pitágoras Unopar Anhanguera,Matemática,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.679
+1266766,417,Universidade Cidade de São Paulo,Matemática,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.497
+1278673,830,Universidade Federal do Amapá,Matemática,Licenciatura,2021,Pública Federal,AP,Universidade,2.617
+1296649,496,Universidade de Franca,Matemática,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.636
+1300008,316,Universidade Nove de Julho,Matemática,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.377
+1330050,1270,Centro Universitário Estácio de Ribeirão Preto,Matemática,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.428
+1382815,437,Universidade Paranaense,Matemática,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,2.144
+1442126,3164,"Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",Matemática,Licenciatura,2021,Pública Federal,MT,"Instituto Federal de Educação, Ciência e Tecnologia",2.141
+1260543,135,Claretiano - Centro Universitário,Música,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.644
+1363754,568,Universidade Estadual do Maranhão,Música,Licenciatura,2021,Pública Estadual,MA,Universidade,1.552
+1366305,135,Claretiano - Centro Universitário,Nutrição,Bacharelado,2023,Privada sem fins lucrativos,SP,Centro Universitário,2.128
+1370855,298,Universidade Pitágoras Unopar Anhanguera,Nutrição,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.44
+1425409,163,Universidade Estácio de Sá,Nutrição,Bacharelado,2023,Privada com fins lucrativos,RJ,Universidade,1.775
+1427625,496,Universidade de Franca,Nutrição,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.056
+1427629,417,Universidade Cidade de São Paulo,Nutrição,Bacharelado,2023,Privada com fins lucrativos,SP,Universidade,2.029
+1427773,437,Universidade Paranaense,Nutrição,Bacharelado,2023,Privada sem fins lucrativos,PR,Universidade,2.693
+1458327,1270,Centro Universitário Estácio de Ribeirão Preto,Nutrição,Bacharelado,2023,Privada com fins lucrativos,SP,Centro Universitário,2.588
+1481852,1042,Universidade Positivo,Nutrição,Bacharelado,2023,Privada com fins lucrativos,PR,Universidade,2.342
+1513834,1773,Centro Universitário Fai,Nutrição,Bacharelado,2023,Privada com fins lucrativos,SC,Centro Universitário,2.991
+41077,571,Universidade Federal do Paraná,Pedagogia,Licenciatura,2021,Pública Federal,PR,Universidade,3.436
+71413,13,Universidade de Caxias do Sul,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,RS,Universidade,3.105
+72243,1043,Centro Universitário da Fundação Herminio Ometto,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.026
+85058,135,Claretiano - Centro Universitário,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Centro Universitário,3.156
+85488,2536,Instituto de Educação e Inovação,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,RR,Faculdade,2.016
+87444,1270,Centro Universitário Estácio de Ribeirão Preto,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.861
+89380,298,Universidade Pitágoras Unopar Anhanguera,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.365
+94363,682,Faculdade do Noroeste de Minas,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,MG,Faculdade,2.883
+95295,496,Universidade de Franca,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.751
+103338,417,Universidade Cidade de São Paulo,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.707
+105652,1,Universidade Federal de Mato Grosso,Pedagogia,Licenciatura,2021,Pública Federal,MT,Universidade,3.058
+111504,6,Universidade Federal de Ouro Preto,Pedagogia,Licenciatura,2021,Pública Federal,MG,Universidade,3.071
+113025,316,Universidade Nove de Julho,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.569
+114089,576,Universidade Federal de Juiz de Fora,Pedagogia,Licenciatura,2021,Pública Federal,MG,Universidade,3.195
+115998,208,Universidade de Ribeirão Preto,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,4.302
+121222,398,Universidade Tiradentes,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SE,Universidade,2.68
+121802,57,Universidade Estadual de Maringá,Pedagogia,Licenciatura,2021,Pública Estadual,PR,Universidade,2.751
+1116879,163,Universidade Estácio de Sá,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,RJ,Universidade,2.917
+1142158,441,Universidade do Contestado,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SC,Universidade,1.801
+1143724,568,Universidade Estadual do Maranhão,Pedagogia,Licenciatura,2021,Pública Estadual,MA,Universidade,2.561
+1153884,4597,Faculdade Futura,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Faculdade,2.066
+1183586,663,Universidade Salgado de Oliveira,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,RJ,Universidade,2.464
+1190683,124,Universidade de Araraquara,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,3.424
+1262336,1879,Centro Universitário Unifacear,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,PR,Centro Universitário,2.267
+1286923,1690,Faculdade de São Vicente,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Faculdade,2.329
+1292694,437,Universidade Paranaense,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,PR,Universidade,2.214
+1308487,1892,Centro Universitário de Excelência Eniac,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.02
+1343142,1042,Universidade Positivo,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,PR,Universidade,2.841
+1350088,17628,Faculdade do Maciço do Baturité,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,CE,Faculdade,2.095
+1358040,387,Universidade Católica Dom Bosco,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,MS,Universidade,2.674
+1403989,3371,Centro Universitário de Patos de Minas,Pedagogia,Licenciatura,2021,Privada sem fins lucrativos,MG,Centro Universitário,3.307
+1438321,578,Universidade Federal da Bahia,Pedagogia,Licenciatura,2021,Pública Federal,BA,Universidade,3.13
+1442869,1273,Centro Universitário Campo Limpo Paulista,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,1.518
+1457902,1078,Centro Universitário Integrado de Campo Mourão,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,PR,Centro Universitário,2.137
+1484388,3294,Centro Universitário Faveni,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,SP,Centro Universitário,2.296
+5001328,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Pedagogia,Licenciatura,2021,Privada com fins lucrativos,DF,Centro Universitário,2.401
+1427622,496,Universidade de Franca,Publicidade e Propaganda,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.033
+1427631,417,Universidade Cidade de São Paulo,Publicidade e Propaganda,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.728
+1427774,437,Universidade Paranaense,Publicidade e Propaganda,Bacharelado,2022,Privada sem fins lucrativos,PR,Universidade,2.594
+1485794,163,Universidade Estácio de Sá,Publicidade e Propaganda,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.77
+1516496,1270,Centro Universitário Estácio de Ribeirão Preto,Publicidade e Propaganda,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,3.145
+1576086,298,Universidade Pitágoras Unopar Anhanguera,Publicidade e Propaganda,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,3.355
+100696,3164,"Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",Química,Licenciatura,2021,Pública Federal,MT,"Instituto Federal de Educação, Ciência e Tecnologia",1.512
+113525,576,Universidade Federal de Juiz de Fora,Química,Licenciatura,2021,Pública Federal,MG,Universidade,4.009
+123640,496,Universidade de Franca,Química,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.655
+1300218,316,Universidade Nove de Julho,Química,Licenciatura,2021,Privada sem fins lucrativos,SP,Universidade,2.459
+1382711,417,Universidade Cidade de São Paulo,Química,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,1.974
+1382712,496,Universidade de Franca,Química,Licenciatura,2021,Privada com fins lucrativos,SP,Universidade,2.854
+1498104,163,Universidade Estácio de Sá,Relações Internacionais,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,1.965
+1516624,496,Universidade de Franca,Relações Internacionais,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.122
+1516642,417,Universidade Cidade de São Paulo,Relações Internacionais,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.852
+1537442,1042,Universidade Positivo,Relações Internacionais,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,2.386
+1487704,163,Universidade Estácio de Sá,Secretariado Executivo,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.834
+1498751,1270,Centro Universitário Estácio de Ribeirão Preto,Secretariado Executivo,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.971
+97990,298,Universidade Pitágoras Unopar Anhanguera,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,1.783
+98847,398,Universidade Tiradentes,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,SE,Universidade,2.083
+1126004,163,Universidade Estácio de Sá,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.091
+1170114,1270,Centro Universitário Estácio de Ribeirão Preto,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.186
+1186821,663,Universidade Salgado de Oliveira,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,RJ,Universidade,2.257
+1266478,417,Universidade Cidade de São Paulo,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.041
+1296698,496,Universidade de Franca,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,1.774
+1372520,4367,Faculdade Terra Nordeste,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,CE,Faculdade,2.777
+1382840,387,Universidade Católica Dom Bosco,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,MS,Universidade,2.509
+1442825,1879,Centro Universitário Unifacear,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,PR,Centro Universitário,2.369
+1443628,124,Universidade de Araraquara,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.412
+1453103,1273,Centro Universitário Campo Limpo Paulista,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,1.315
+1457108,670,Universidade São Francisco,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.541
+1465554,13,Universidade de Caxias do Sul,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,RS,Universidade,3.273
+1481871,1042,Universidade Positivo,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,2.156
+1483877,5370,Centro Universitário Doctum de Teófilo Otoni,Serviço Social,Bacharelado,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.458
+5001329,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Serviço Social,Bacharelado,2022,Privada com fins lucrativos,DF,Centro Universitário,1.784
+1119382,163,Universidade Estácio de Sá,Sistemas de Informação,Bacharelado,2021,Privada com fins lucrativos,RJ,Universidade,2.751
+1292900,316,Universidade Nove de Julho,Sistemas de Informação,Bacharelado,2021,Privada sem fins lucrativos,SP,Universidade,2.713
+1328954,1270,Centro Universitário Estácio de Ribeirão Preto,Sistemas de Informação,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,2.462
+1382883,437,Universidade Paranaense,Sistemas de Informação,Bacharelado,2021,Privada sem fins lucrativos,PR,Universidade,3.005
+1486128,1892,Centro Universitário de Excelência Eniac,Sistemas de Informação,Bacharelado,2021,Privada com fins lucrativos,SP,Centro Universitário,2.755
+1403987,3371,Centro Universitário de Patos de Minas,Tecnologia em Agronegócios,Tecnológico,2023,Privada sem fins lucrativos,MG,Centro Universitário,3.644
+1484080,420,Universidade de Marília,Tecnologia em Agronegócios,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.668
+1485636,4786,"Instituto Federal de Educação, Ciência e Tecnologia do Tocantins",Tecnologia em Agronegócios,Tecnológico,2023,Pública Federal,TO,"Instituto Federal de Educação, Ciência e Tecnologia",2.414
+90651,572,Universidade Federal Fluminense,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Pública Federal,RJ,Universidade,3.257
+111090,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,PR,Universidade,2.593
+115904,135,Claretiano - Centro Universitário,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.511
+116390,316,Universidade Nove de Julho,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,SP,Universidade,2.749
+1119473,163,Universidade Estácio de Sá,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,RJ,Universidade,2.891
+1130274,4077,Faculdade Qi Brasil,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,RS,Faculdade,2.936
+1132259,496,Universidade de Franca,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,2.973
+1135007,3998,Instituto Infnet Rio de Janeiro,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,RJ,Faculdade,2.227
+1204357,663,Universidade Salgado de Oliveira,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,RJ,Universidade,2.454
+1214120,417,Universidade Cidade de São Paulo,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,2.822
+1299253,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,SP,Centro Universitário,2.687
+1308555,1892,Centro Universitário de Excelência Eniac,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,SP,Centro Universitário,1.974
+1333909,398,Universidade Tiradentes,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,SE,Universidade,2.203
+1382884,437,Universidade Paranaense,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,PR,Universidade,2.562
+1405229,1042,Universidade Positivo,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,PR,Universidade,2.998
+1443889,124,Universidade de Araraquara,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,SP,Universidade,2.297
+1457630,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada com fins lucrativos,PR,Centro Universitário,4.127
+1465650,13,Universidade de Caxias do Sul,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,RS,Universidade,2.876
+1483992,23,Universidade Feevale,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,RS,Universidade,3.953
+1525885,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Análise e Desenvolvimento de Sistemas,Tecnológico,2021,Privada sem fins lucrativos,MG,Centro Universitário,1.979
+114403,316,Universidade Nove de Julho,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,3.238
+1177033,163,Universidade Estácio de Sá,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.578
+1328865,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.593
+1382692,496,Universidade de Franca,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.735
+1382694,417,Universidade Cidade de São Paulo,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.754
+1442809,1879,Centro Universitário Unifacear,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.847
+1442862,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.224
+1455357,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.358
+1457361,670,Universidade São Francisco,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.553
+1458723,23,Universidade Feevale,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.946
+1537458,1042,Universidade Positivo,Tecnologia em Comércio Exterior,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.723
+1427612,417,Universidade Cidade de São Paulo,Tecnologia em Design Gráfico,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.196
+1427616,496,Universidade de Franca,Tecnologia em Design Gráfico,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.418
+1537499,1042,Universidade Positivo,Tecnologia em Design Gráfico,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.499
+1576218,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Design Gráfico,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.956
+1374692,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Design de Interiores,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.395
+1427609,496,Universidade de Franca,Tecnologia em Design de Interiores,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.686
+1427754,417,Universidade Cidade de São Paulo,Tecnologia em Design de Interiores,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.428
+1427777,437,Universidade Paranaense,Tecnologia em Design de Interiores,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,1.727
+1497980,1892,Centro Universitário de Excelência Eniac,Tecnologia em Design de Interiores,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.078
+1537495,1042,Universidade Positivo,Tecnologia em Design de Interiores,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,4.006
+1575207,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Design de Interiores,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.408
+1427778,437,Universidade Paranaense,Tecnologia em Design de Moda,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.397
+1562582,496,Universidade de Franca,Tecnologia em Design de Moda,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.739
+1562610,417,Universidade Cidade de São Paulo,Tecnologia em Design de Moda,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.075
+1576063,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Design de Moda,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.86
+1185559,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.045
+1344519,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,1.789
+1405342,1042,Universidade Positivo,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,1.999
+1427775,437,Universidade Paranaense,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada sem fins lucrativos,PR,Universidade,2.648
+1429322,417,Universidade Cidade de São Paulo,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,1.873
+1429325,496,Universidade de Franca,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.023
+1453295,163,Universidade Estácio de Sá,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,RJ,Universidade,1.694
+1455032,12620,Faculdade Sete Lagoas,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,MG,Faculdade,2.705
+1458321,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,2.159
+1485478,398,Universidade Tiradentes,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SE,Universidade,2.322
+1513831,1773,Centro Universitário Fai,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SC,Centro Universitário,1.511
+1523682,420,Universidade de Marília,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.79
+1525895,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.497
+1542856,482,Universidade do Extremo Sul Catarinense,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada sem fins lucrativos,SC,Universidade,2.857
+1556205,1131,Centro Universitário Santo Agostinho,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada com fins lucrativos,PI,Centro Universitário,2.708
+1572920,387,Universidade Católica Dom Bosco,Tecnologia em Estética e Cosmética,Tecnológico,2023,Privada sem fins lucrativos,MS,Universidade,3.163
+1343824,1042,Universidade Positivo,Tecnologia em Gastronomia,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.15
+1382696,417,Universidade Cidade de São Paulo,Tecnologia em Gastronomia,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.029
+1382707,496,Universidade de Franca,Tecnologia em Gastronomia,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,1.909
+1419800,135,Claretiano - Centro Universitário,Tecnologia em Gastronomia,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.204
+1513865,482,Universidade do Extremo Sul Catarinense,Tecnologia em Gastronomia,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.579
+1516389,437,Universidade Paranaense,Tecnologia em Gastronomia,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,1.844
+1523681,420,Universidade de Marília,Tecnologia em Gastronomia,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.181
+1571218,316,Universidade Nove de Julho,Tecnologia em Gastronomia,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.48
+1576071,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gastronomia,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,1.999
+100746,1809,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",Tecnologia em Gestão Ambiental,Tecnológico,2023,Pública Federal,PE,"Instituto Federal de Educação, Ciência e Tecnologia",2.352
+111094,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.651
+1174691,163,Universidade Estácio de Sá,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,RJ,Universidade,1.724
+1266730,417,Universidade Cidade de São Paulo,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.508
+1296692,496,Universidade de Franca,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.423
+1300486,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,3.641
+1335437,420,Universidade de Marília,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.77
+1336903,17401,Faculdade de Tecnologia Cna,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada sem fins lucrativos,DF,Faculdade,2.972
+1349262,316,Universidade Nove de Julho,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada sem fins lucrativos,SP,Universidade,2.899
+1442860,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,2.279
+1452030,3294,Centro Universitário Faveni,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,3.075
+1518971,1042,Universidade Positivo,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.502
+1575208,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Gestão Ambiental,Tecnológico,2023,Privada sem fins lucrativos,MG,Centro Universitário,1.822
+112506,437,Universidade Paranaense,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.752
+114405,316,Universidade Nove de Julho,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.73
+1074817,482,Universidade do Extremo Sul Catarinense,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.709
+1120575,13,Universidade de Caxias do Sul,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.904
+1130462,4077,Faculdade Qi Brasil,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,RS,Faculdade,3.127
+1170115,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.748
+1178366,163,Universidade Estácio de Sá,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.97
+1182180,496,Universidade de Franca,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.377
+1262702,3371,Centro Universitário de Patos de Minas,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.808
+1266725,417,Universidade Cidade de São Paulo,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.644
+1299195,398,Universidade Tiradentes,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SE,Universidade,2.039
+1313196,1042,Universidade Positivo,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.733
+1353153,3294,Centro Universitário Faveni,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.784
+1382839,387,Universidade Católica Dom Bosco,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,MS,Universidade,3.849
+1399519,23,Universidade Feevale,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.852
+1423128,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.643
+1425196,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,3.217
+1442865,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.086
+1457098,670,Universidade São Francisco,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,3.069
+1484082,420,Universidade de Marília,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,3.346
+1486131,1892,Centro Universitário de Excelência Eniac,Tecnologia em Gestão Comercial,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.392
+5001323,568,Universidade Estadual do Maranhão,Tecnologia em Gestão Comercial,Tecnológico,2022,Pública Estadual,MA,Universidade,2.655
+89291,135,Claretiano - Centro Universitário,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.304
+103336,417,Universidade Cidade de São Paulo,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.375
+112522,316,Universidade Nove de Julho,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.319
+1120581,13,Universidade de Caxias do Sul,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.411
+1132362,496,Universidade de Franca,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.204
+1170119,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.603
+1174688,163,Universidade Estácio de Sá,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.274
+1268059,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.268
+1313197,1042,Universidade Positivo,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.315
+1442846,18952,Faculdade Famart,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,MG,Faculdade,2.598
+1442866,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.818
+1443291,1879,Centro Universitário Unifacear,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.289
+1443867,124,Universidade de Araraquara,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.858
+1457100,670,Universidade São Francisco,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.369
+1458725,23,Universidade Feevale,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.856
+1474629,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.848
+1483885,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.512
+1484084,420,Universidade de Marília,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,3.061
+1486133,1892,Centro Universitário de Excelência Eniac,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.195
+1491605,649,Centro Universitário de União da Vitória,Tecnologia em Gestão Financeira,Tecnológico,2022,Pública Municipal,PR,Centro Universitário,2.894
+1516688,3371,Centro Universitário de Patos de Minas,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.542
+1517305,482,Universidade do Extremo Sul Catarinense,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.849
+1521870,5312,Centro Universitário Unifaat,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.401
+1575926,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Financeira,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,1.526
+1150782,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.388
+1174577,163,Universidade Estácio de Sá,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,RJ,Universidade,2.352
+1328869,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,2.719
+1343596,417,Universidade Cidade de São Paulo,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,1.569
+1350243,496,Universidade de Franca,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,1.822
+1457126,670,Universidade São Francisco,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada sem fins lucrativos,SP,Universidade,1.998
+1484085,420,Universidade de Marília,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,3.063
+1518383,316,Universidade Nove de Julho,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada sem fins lucrativos,SP,Universidade,2.771
+1575201,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Gestão Hospitalar,Tecnológico,2023,Privada sem fins lucrativos,MG,Centro Universitário,2.909
+115948,387,Universidade Católica Dom Bosco,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,MS,Universidade,3.086
+123482,135,Claretiano - Centro Universitário,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,3.229
+1108094,398,Universidade Tiradentes,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SE,Universidade,2.606
+1170448,316,Universidade Nove de Julho,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.806
+1175191,163,Universidade Estácio de Sá,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,3.049
+1190157,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.502
+1204354,663,Universidade Salgado de Oliveira,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,RJ,Universidade,2.662
+1317671,417,Universidade Cidade de São Paulo,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.532
+1322404,437,Universidade Paranaense,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.658
+1323006,496,Universidade de Franca,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.377
+1328955,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.132
+1453104,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.66
+1457102,670,Universidade São Francisco,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.312
+1465671,13,Universidade de Caxias do Sul,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.788
+1484086,420,Universidade de Marília,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,3.102
+1519066,1042,Universidade Positivo,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.881
+1575200,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Gestão Pública,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.926
+1580017,352,Centro Universitário de João Pessoa,Tecnologia em Gestão Pública,Tecnológico,2022,Privada com fins lucrativos,PB,Centro Universitário,3.136
+1142604,316,Universidade Nove de Julho,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.567
+1382697,417,Universidade Cidade de São Paulo,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.497
+1382708,496,Universidade de Franca,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.102
+1428312,437,Universidade Paranaense,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.007
+1442818,1879,Centro Universitário Unifacear,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,3.362
+1442863,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.469
+1443967,163,Universidade Estácio de Sá,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.65
+1468851,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.89
+1484083,420,Universidade de Marília,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.889
+1486132,1892,Centro Universitário de Excelência Eniac,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.529
+1497315,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.75
+1497547,670,Universidade São Francisco,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.901
+1504328,124,Universidade de Araraquara,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,3.283
+1518980,1042,Universidade Positivo,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.833
+1576072,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão da Qualidade,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.567
+115902,135,Claretiano - Centro Universitário,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada sem fins lucrativos,SP,Centro Universitário,2.562
+1119481,163,Universidade Estácio de Sá,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada com fins lucrativos,RJ,Universidade,2.92
+1132278,496,Universidade de Franca,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,3.088
+1135072,316,Universidade Nove de Julho,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada sem fins lucrativos,SP,Universidade,2.623
+1170124,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada com fins lucrativos,SP,Centro Universitário,2.724
+1203333,23,Universidade Feevale,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada sem fins lucrativos,RS,Universidade,2.728
+1214121,417,Universidade Cidade de São Paulo,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,2.794
+1382886,437,Universidade Paranaense,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada sem fins lucrativos,PR,Universidade,2.974
+1513683,1773,Centro Universitário Fai,Tecnologia em Gestão da Tecnologia da Informação,Tecnológico,2021,Privada com fins lucrativos,SC,Centro Universitário,2.37
+97992,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.589
+102318,135,Claretiano - Centro Universitário,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,3.14
+103334,417,Universidade Cidade de São Paulo,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.713
+119246,316,Universidade Nove de Julho,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.816
+121958,441,Universidade do Contestado,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.413
+1116776,163,Universidade Estácio de Sá,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.225
+1132491,387,Universidade Católica Dom Bosco,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,MS,Universidade,1.887
+1133074,13,Universidade de Caxias do Sul,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.818
+1156973,1892,Centro Universitário de Excelência Eniac,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.861
+1170122,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.425
+1182205,496,Universidade de Franca,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,1.527
+1204216,319,Universidade Brasil,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,3.163
+1204336,663,Universidade Salgado de Oliveira,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,RJ,Universidade,2.222
+1286545,437,Universidade Paranaense,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.391
+1286924,1690,Faculdade de São Vicente,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Faculdade,1.439
+1313198,1042,Universidade Positivo,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.272
+1315387,398,Universidade Tiradentes,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SE,Universidade,2.648
+1336912,17401,Faculdade de Tecnologia Cna,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,DF,Faculdade,3.151
+1354466,17115,Faculdade Três Marias,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PB,Faculdade,1.525
+1372524,4367,Faculdade Terra Nordeste,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,CE,Faculdade,2.077
+1383418,23,Universidade Feevale,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.511
+1403991,3371,Centro Universitário de Patos de Minas,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,3.057
+1405775,15133,Faculdade Jardins,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SE,Faculdade,2.802
+1408075,22592,Faculdades Integradas da América do Sul,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,GO,Faculdade,2.732
+1425197,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,3.887
+1441333,4077,Faculdade Qi Brasil,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,RS,Faculdade,2.645
+1442859,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.775
+1443888,124,Universidade de Araraquara,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.013
+1457099,670,Universidade São Francisco,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,3.158
+1482728,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.178
+1483881,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.363
+1484090,420,Universidade de Marília,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,3.28
+1495705,1879,Centro Universitário Unifacear,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.934
+1516679,482,Universidade do Extremo Sul Catarinense,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.827
+1521865,4702,Centro Universitário Brasileiro,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PE,Centro Universitário,3.209
+1521869,5312,Centro Universitário Unifaat,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.91
+1576060,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,4.015
+5001218,1446,Centro Universitário Planalto do Distrito Federal - Uniplan,Tecnologia em Gestão de Recursos Humanos,Tecnológico,2022,Privada com fins lucrativos,DF,Centro Universitário,1.393
+102320,135,Claretiano - Centro Universitário,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,3.244
+112524,316,Universidade Nove de Julho,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.808
+120879,417,Universidade Cidade de São Paulo,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.399
+1120580,13,Universidade de Caxias do Sul,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.599
+1124348,163,Universidade Estácio de Sá,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.736
+1159052,1892,Centro Universitário de Excelência Eniac,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.223
+1179153,23,Universidade Feevale,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,3.985
+1190158,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.657
+1204214,319,Universidade Brasil,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.398
+1261498,1879,Centro Universitário Unifacear,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.784
+1286925,1690,Faculdade de São Vicente,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Faculdade,2.113
+1292697,496,Universidade de Franca,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.117
+1303485,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.852
+1313199,1042,Universidade Positivo,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.306
+1322405,437,Universidade Paranaense,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.483
+1335637,12723,Faculdade Finaci,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Faculdade,3.547
+1425199,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.76
+1441549,4077,Faculdade Qi Brasil,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,RS,Faculdade,2.473
+1442856,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.081
+1457103,670,Universidade São Francisco,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.615
+1474630,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.852
+1475644,176,Universidade Castelo Branco,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,RJ,Universidade,2.091
+1483883,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.871
+1484087,420,Universidade de Marília,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.905
+1504336,124,Universidade de Araraquara,Tecnologia em Logística,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,1.797
+1521871,5312,Centro Universitário Unifaat,Tecnologia em Logística,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.578
+97329,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.115
+112504,437,Universidade Paranaense,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.737
+114407,316,Universidade Nove de Julho,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.769
+120881,417,Universidade Cidade de São Paulo,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.394
+1116842,163,Universidade Estácio de Sá,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,1.943
+1133075,13,Universidade de Caxias do Sul,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.931
+1170121,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.946
+1182191,496,Universidade de Franca,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.047
+1286927,1690,Faculdade de São Vicente,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Faculdade,2.248
+1382794,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.481
+1403990,3371,Centro Universitário de Patos de Minas,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,3.362
+1425200,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,3.038
+1425411,398,Universidade Tiradentes,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SE,Universidade,3.048
+1444549,124,Universidade de Araraquara,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.361
+1452572,135,Claretiano - Centro Universitário,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.788
+1457104,670,Universidade São Francisco,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.913
+1483884,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.415
+1484088,420,Universidade de Marília,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.799
+1484399,420,Universidade de Marília,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.986
+1486621,1042,Universidade Positivo,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.31
+1512271,482,Universidade do Extremo Sul Catarinense,Tecnologia em Marketing,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.569
+1517569,1892,Centro Universitário de Excelência Eniac,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.524
+1520974,1042,Universidade Positivo,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.245
+1521873,5312,Centro Universitário Unifaat,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.978
+1533145,496,Universidade de Franca,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.2
+1533155,417,Universidade Cidade de São Paulo,Tecnologia em Marketing,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.567
+97327,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.606
+103332,417,Universidade Cidade de São Paulo,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.498
+111060,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.485
+1102982,1042,Universidade Positivo,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,PR,Universidade,2.199
+1117355,387,Universidade Católica Dom Bosco,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,MS,Universidade,4.176
+1120574,13,Universidade de Caxias do Sul,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.483
+1130465,4077,Faculdade Qi Brasil,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,RS,Faculdade,2.709
+1132366,496,Universidade de Franca,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.353
+1143200,316,Universidade Nove de Julho,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.426
+1147184,23,Universidade Feevale,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.922
+1159051,1892,Centro Universitário de Excelência Eniac,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,3.477
+1161357,163,Universidade Estácio de Sá,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,RJ,Universidade,2.709
+1204213,319,Universidade Brasil,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.244
+1304075,670,Universidade São Francisco,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,SP,Universidade,2.3
+1322406,437,Universidade Paranaense,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,PR,Universidade,2.253
+1328956,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,2.681
+1331048,482,Universidade do Extremo Sul Catarinense,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,SC,Universidade,2.528
+1336908,17401,Faculdade de Tecnologia Cna,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,DF,Faculdade,2.181
+1425201,1078,Centro Universitário Integrado de Campo Mourão,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,PR,Centro Universitário,2.913
+1442861,1273,Centro Universitário Campo Limpo Paulista,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Centro Universitário,1.937
+1483509,532,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,RS,Universidade,2.855
+1483882,5370,Centro Universitário Doctum de Teófilo Otoni,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada sem fins lucrativos,MG,Centro Universitário,2.92
+1484089,420,Universidade de Marília,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SP,Universidade,2.907
+1513844,1773,Centro Universitário Fai,Tecnologia em Processos Gerenciais,Tecnológico,2022,Privada com fins lucrativos,SC,Centro Universitário,1.89
+116456,316,Universidade Nove de Julho,Tecnologia em Radiologia,Tecnológico,2023,Privada sem fins lucrativos,SP,Universidade,2.695
+1453292,163,Universidade Estácio de Sá,Tecnologia em Radiologia,Tecnológico,2023,Privada com fins lucrativos,RJ,Universidade,1.535
+1458326,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Radiologia,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,2.029
+1562661,417,Universidade Cidade de São Paulo,Tecnologia em Radiologia,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.342
+1562717,1042,Universidade Positivo,Tecnologia em Radiologia,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.187
+1576082,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Radiologia,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.26
+114401,316,Universidade Nove de Julho,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada sem fins lucrativos,SP,Universidade,2.624
+1175535,163,Universidade Estácio de Sá,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada com fins lucrativos,RJ,Universidade,2.598
+1427624,417,Universidade Cidade de São Paulo,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,2.625
+1427632,496,Universidade de Franca,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada com fins lucrativos,SP,Universidade,2.997
+1465651,13,Universidade de Caxias do Sul,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada sem fins lucrativos,RS,Universidade,2.89
+1513690,1773,Centro Universitário Fai,Tecnologia em Redes de Computadores,Tecnológico,2021,Privada com fins lucrativos,SC,Centro Universitário,2.017
+1190160,298,Universidade Pitágoras Unopar Anhanguera,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,1.471
+1343589,417,Universidade Cidade de São Paulo,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,1.766
+1350244,496,Universidade de Franca,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,SP,Universidade,2.034
+1487702,163,Universidade Estácio de Sá,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,RJ,Universidade,2.191
+1498782,1270,Centro Universitário Estácio de Ribeirão Preto,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,SP,Centro Universitário,2.035
+1537485,1042,Universidade Positivo,Tecnologia em Segurança no Trabalho,Tecnológico,2023,Privada com fins lucrativos,PR,Universidade,2.428
+102322,135,Claretiano - Centro Universitário,Teologia,Bacharelado,2022,Privada sem fins lucrativos,SP,Centro Universitário,2.45
+1313217,387,Universidade Católica Dom Bosco,Teologia,Bacharelado,2022,Privada sem fins lucrativos,MS,Universidade,3.097
+1382700,417,Universidade Cidade de São Paulo,Teologia,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.5
+1382713,496,Universidade de Franca,Teologia,Bacharelado,2022,Privada com fins lucrativos,SP,Universidade,2.768
+1404145,163,Universidade Estácio de Sá,Teologia,Bacharelado,2022,Privada com fins lucrativos,RJ,Universidade,2.05
+1425258,1270,Centro Universitário Estácio de Ribeirão Preto,Teologia,Bacharelado,2022,Privada com fins lucrativos,SP,Centro Universitário,2.063
+1431907,670,Universidade São Francisco,Teologia,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,3.09
+1455355,298,Universidade Pitágoras Unopar Anhanguera,Teologia,Bacharelado,2022,Privada com fins lucrativos,PR,Universidade,2.458
+1518386,316,Universidade Nove de Julho,Turismo,Bacharelado,2022,Privada sem fins lucrativos,SP,Universidade,2.332
